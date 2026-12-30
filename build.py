@@ -1,6 +1,7 @@
 """Build the localized static portfolio. Python 3.12+; no network needed."""
 from pathlib import Path
 import content as c
+import policies
 import json, os, html, re, base64, mimetypes, shutil
 from xml.sax.saxutils import escape
 from urllib.parse import urlsplit
@@ -20,6 +21,8 @@ for slug,g in GAMES.items():
  title= c.val(g['title'],'ja'); en,desc=GAME_EN[g['id']]
  PAGES['arcade/'+slug]=(title,en,'gamepad')
 MENU=list(c.PAGES)
+PAGES['support']=('開発を支援','Support Development','heart')
+PAGES.update({slug: (*labels, "book") for slug, labels in policies.LABELS.items()})
 c.PAGES=PAGES
 c.name=lambda l,p:PAGES[p][0 if l=='ja' else 1]
 
@@ -52,6 +55,7 @@ def home(l,preview):
  return hero+games(l,preview)+f'<section class="home-section"><div class="shortcuts">{tiles}</div></section>'
 
 def content(l,p,preview=False):
+ if p in policies.LABELS:return policies.render(l,p)
  if p=='home':return home(l,preview)
  h=f'<header class="page-heading"><h1>{e(name(l,p))}</h1></header>'
  if p=='arcade':return h+games(l,preview,False)+support_link(l,preview)
@@ -69,19 +73,23 @@ def support_link(l,preview):return f'<a class="shortcut support-link" href="{hre
 def topbar(l,p,preview=False):
  nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(name(l,k))}</a>' for k in MENU)
  links=''.join(f'<a href="{href(a,p,preview)}" lang="{a}" hreflang="{a}" data-lang-link="{a}"'+(' aria-current="true"' if a==l else '')+f'>{a.upper()}</a>' for a in LANGS)
- return f'<header class="topbar"><a class="brand" href="{href(l,"home",preview)}" aria-label="{tr(l,"ホーム","Home")}"><span class="site-logo" aria-hidden="true"></span></a><nav class="menu" aria-label="{tr(l,"カテゴリ","Categories")}">{nav}</nav><div class="settings"><label class="theme-wrap"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M8 2a6 6 0 0 0 0 12Z" fill="currentColor"/></svg><select data-theme-picker aria-label="{tr(l,"外観","Appearance")}"><option value="system">{tr(l,"自動","Auto")}</option><option value="light">{tr(l,"ライト","Light")}</option><option value="dark">{tr(l,"ダーク","Dark")}</option></select></label><label class="wallpaper-wrap"><select data-wallpaper aria-label="{tr(l,"壁紙","Wallpaper")}"><option value="grid">{tr(l,"格子","Grid")}</option><option value="diagonal">{tr(l,"斜線","Diagonal")}</option><option value="orbit">{tr(l,"軌道","Orbit")}</option><option value="none">{tr(l,"なし","None")}</option></select></label><nav class="lang" aria-label="{tr(l,"言語","Language")}">{links}</nav><time class="clock" lang="{l}"></time></div></header>'
+ return f'<header class="topbar"><a class="brand" href="{href(l,"home",preview)}" aria-label="{tr(l,"ホーム","Home")}"><span class="site-logo" aria-hidden="true"></span></a><nav class="menu" aria-label="{tr(l,"カテゴリ","Categories")}">{nav}</nav><div class="settings"><label class="theme-wrap"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M8 2a6 6 0 0 0 0 12Z" fill="currentColor"/></svg><select data-theme-picker aria-label="{tr(l,"外観","Appearance")}"><option value="system">{tr(l,"自動","Auto")}</option><option value="light">{tr(l,"ライト","Light")}</option><option value="dark">{tr(l,"ダーク","Dark")}</option></select></label><nav class="lang" aria-label="{tr(l,"言語","Language")}">{links}</nav><time class="clock" lang="{l}"></time></div></header>'
 
-def footer(l):return f'<footer class="footer"><span>© Yoshinori TAKESAKO</span><span>{c.ext("https://github.com/takesako","GitHub")} · {c.ext(c.P["source"]["url"],"researchmap")}</span></footer>'
+def policy_nav(l,preview=False,neutral=False):
+ links=''.join(f'<a href="{href("" if neutral else l, key, preview)}">{name(l,key)}</a>' for key in policies.LABELS)
+ return f'<nav class="policy-links" aria-label="{tr(l,"お問い合わせ・規約","Contact and policies")}">{links}</nav>'
+def footer(l,preview=False):return f'<footer class="footer">{policy_nav(l,preview)}<span>© Yoshinori TAKESAKO</span><span>{c.ext("https://github.com/takesako","GitHub")} · {c.ext(c.P["source"]["url"],"researchmap")}</span></footer>'
 def shell(l,p,preview=False):
  attrs=f' data-preview-shell="{l}"'+(' hidden' if l=='en' else '') if preview else ''
  pages=''
  for k in PAGES if preview else [p]:
   pa=f' data-preview-page="{k}" data-title="{e(name(l,k))} | takesako"'+(' hidden' if k!='home' else '') if preview else ''
-  pages+=f'<div class="page"{pa}>{content(l,k,preview)}{footer(l)}</div>'
+  pages+=f'<div class="page"{pa}>{content(l,k,preview)}{footer(l,preview)}</div>'
  # One content tree; PNG is a single CSS background, only on large screens.
  return f'<div class="site-shell"{attrs}><div class="desktop-stage"><div class="screen-canvas">{topbar(l,p,preview)}<main class="viewport" id="main-{l}">{pages}</main></div></div></div>'
 
 DESC={'home':('竹迫良範のポートフォリオ。ゲーム、研究、開発、教育、業績。','Yoshinori Takesako’s portfolio: games, research, development, education and publications.'),'arcade':('竹迫良範の自作ゲーム一覧。','Independent games by Yoshinori Takesako.'),'lab':('竹迫良範の研究・開発・作品。','Research, development and projects by Yoshinori Takesako.'),'library':('竹迫良範の論文、書籍、講演、メディア掲載。','Papers, books, talks and media coverage by Yoshinori Takesako.'),'classroom':('竹迫良範の教育活動と担当授業。','Teaching and educational activities by Yoshinori Takesako.'),'chronicle':('竹迫良範の活動年表。','A timeline of Yoshinori Takesako’s activities.'),'now':('竹迫良範の最近の活動。','Recent activities by Yoshinori Takesako.'),'support':('個人ゲーム開発への任意支援。','Voluntary support for independent game development.'),'about':('竹迫良範のプロフィール、経歴、学歴、受賞。','Yoshinori Takesako’s profile, career, education and awards.')}
+DESC.update(policies.LABELS)
 def desc(l,p):return game_desc(l,GAMES[p.split('/')[1]]) if p.startswith('arcade/') else DESC[p][0 if l=='ja' else 1]
 def alternates(p):return ''.join(f'<link rel="alternate" hreflang="{a}" href="{BASE}{path(a if a!="x-default" else "",p)}">' for a in ('ja','en','x-default'))
 def metadata(l,p):
@@ -97,12 +105,12 @@ def structured(l,p):
   if c.safeurl(g.get('url')):game['sameAs']=[g['url']]
   data['mainEntity']=game
  return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False).replace('<','\\u003c')+'</script>'
-HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/brand/favicon.ico"><link rel="stylesheet" href="/assets/site.css?v=5"><script src="/assets/appearance.js"></script>'
+HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/brand/favicon.ico"><link rel="stylesheet" href="/assets/site.css?v=6"><script src="/assets/appearance.js"></script>'
 def make(l,p):return f'<!doctype html><html lang="{l}"><head>{HEAD}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=5" defer></script></body></html>'
 def gateway(p):
  title='takesako' if p=='home' else e(name('en',p))
  links=''.join(f'<a class="gateway-link" href="{path(l,p)}" data-choose-lang="{l}" lang="{l}" hreflang="{l}"><strong>{"日本語" if l=="ja" else "English"}</strong><span>{e(name(l,p))}</span>{icon("arrow")}</a>' for l in LANGS)
- return f'<!doctype html><html lang="en"><head>{HEAD}{metadata("",p)}</head><body><main class="gateway" data-gateway><span class="site-logo" aria-hidden="true"></span><h1>{title}</h1><div class="gateway-links">{links}</div></main><script src="/assets/site.js?v=5" defer></script><script src="/assets/locale.js" defer></script></body></html>'
+ return f'<!doctype html><html lang="en"><head>{HEAD}{metadata("",p)}</head><body><main class="gateway" data-gateway><span class="site-logo" aria-hidden="true"></span><h1>{title}</h1><div class="gateway-links">{links}</div>{policy_nav("en",neutral=True)}</main><script src="/assets/site.js?v=5" defer></script><script src="/assets/locale.js" defer></script></body></html>'
 def write_page(url,doc):
  dest=PUBLIC/url.lstrip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(doc,encoding='utf-8')
 
@@ -135,6 +143,6 @@ if __name__=='__main__':
   for p in MENU:
    if p!='home':redirects.append(f'/{l}/{p}.html /{l}/{p}/ 301')
  (PUBLIC/'_redirects').write_text('\n'.join(redirects)+'\n')
- (PUBLIC/'404.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><title>404 | takesako</title><h1>404</h1><a href="/ja/">日本語</a> / <a href="/en/">English</a></html>')
+ (PUBLIC/'404.html').write_text(f'<!doctype html><html lang="en"><head>{HEAD}<title>404 | takesako</title></head><body><main class="gateway"><h1>404</h1><a href="/ja/">日本語</a> / <a href="/en/">English</a>{policy_nav("en",neutral=True)}</main></body></html>')
  build_preview()
  print(f'{len(PAGES)*2} localized pages, {len(PAGES)} language selectors; {sum(map(len,c.S.values()))} source records.')

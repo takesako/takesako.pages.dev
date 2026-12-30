@@ -92,10 +92,23 @@ h1,h2,h3{font-weight:700} :lang(ja) :is(h1,h2,h3){letter-spacing:-.02em}
 @media(min-width:901px) and (min-height:631px){.topbar .menu a{font-size:clamp(12px,1vw,19px)}.clock,.topbar .lang,.theme-wrap select,.wallpaper-wrap select{font-size:clamp(11px,.83vw,16px)}}
 .wallpaper-wrap select{font:inherit;font-size:12px;max-width:90px;border:0;border-radius:5px;background:transparent;color:inherit;padding:4px}.wallpaper-wrap option{background:var(--panel);color:var(--ink)}
 html{--wall-line:#5781ae2a;--wall-glow:#a3c7e36b}html[data-theme=dark]{--wall-line:#6aa9e428;--wall-glow:#184a6855}
-html[data-wallpaper=grid] body{background:radial-gradient(ellipse at 50% 0,var(--wall-glow),transparent 68%),linear-gradient(90deg,var(--wall-line) 1px,transparent 1px),linear-gradient(var(--wall-line) 1px,transparent 1px),var(--bg);background-size:auto,64px 64px,64px 64px,auto}
-html[data-wallpaper=diagonal] body{background:repeating-linear-gradient(135deg,transparent 0 34px,var(--wall-line) 35px 36px,transparent 37px 70px),radial-gradient(ellipse at 25% 20%,var(--wall-glow),transparent 70%),var(--bg)}
-html[data-wallpaper=orbit] body{background:repeating-radial-gradient(circle at 50% 30%,transparent 0 45px,var(--wall-line) 46px 47px,transparent 48px 90px),radial-gradient(ellipse at 50% 0,var(--wall-glow),transparent 70%),var(--bg)}
+
+
+
 @media(max-width:1100px){.wallpaper-wrap select{max-width:72px;font-size:11px}}
-html[data-wallpaper=grid] .viewport{background:radial-gradient(ellipse at 50% 0,var(--wall-glow),transparent 68%),linear-gradient(90deg,var(--wall-line) 1px,transparent 1px),linear-gradient(var(--wall-line) 1px,transparent 1px),var(--bg);background-size:auto,64px 64px,64px 64px,auto}
-html[data-wallpaper=diagonal] .viewport{background:repeating-linear-gradient(135deg,transparent 0 34px,var(--wall-line) 35px 36px,transparent 37px 70px),radial-gradient(ellipse at 25% 20%,var(--wall-glow),transparent 70%),var(--bg)}
-html[data-wallpaper=orbit] .viewport{background:repeating-radial-gradient(circle at 50% 30%,transparent 0 45px,var(--wall-line) 46px 47px,transparent 48px 90px),radial-gradient(ellipse at 50% 0,var(--wall-glow),transparent 70%),var(--bg)}
+
+
+
+
+:root{--page-gradient:linear-gradient(135deg, #7F7FD5, #86A8E7, #91EAE4)}
+html[data-theme=dark]{--page-gradient:linear-gradient(135deg, #000428, #004E92)}
+html,body,html[data-theme=dark] body,.screen-canvas .viewport{background:var(--page-gradient)}
+body{min-height:100vh}
+.policy{max-width:76ch;margin:auto;padding:clamp(16px,3vw,36px);border-radius:14px;background:var(--panel);line-height:1.75;overflow-wrap:anywhere}
+.policy h1,.policy h2{line-height:1.35}
+.policy h2{margin:1.6em 0 .5em}
+.policy table{width:100%;border-collapse:collapse;text-align:start}
+.policy th,.policy td{padding:.6em;border-bottom:1px solid currentColor;vertical-align:top;text-align:start}
+.policy th[scope=row]{width:30%}
+.footer{flex-wrap:wrap}
+.policy-links{display:flex;flex-wrap:wrap;gap:.5em 1.2em;width:100%;margin-block:1em}
