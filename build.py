@@ -21,7 +21,7 @@ for slug,g in GAMES.items():
  title= c.val(g['title'],'ja'); en,desc=GAME_EN[g['id']]
  PAGES['arcade/'+slug]=(title,en,'gamepad')
 MENU=list(c.PAGES)
-PAGES['support']=('開発を支援','Support Development','heart')
+PAGES['support']=('開発を応援する','Support Development','heart')
 PAGES.update({slug: (*labels, "book") for slug, labels in policies.LABELS.items()})
 c.PAGES=PAGES
 c.name=lambda l,p:PAGES[p][0 if l=='ja' else 1]
@@ -68,8 +68,8 @@ def content(l,p,preview=False):
   def paragraphs(section):
    return ''.join(f'<p>{e(paragraph)}</p>' for paragraph in section.split('\n\n'))
   author = tr(l, '制作者', 'Created by')
-  label = tr(l, 'Ko-fiでtakesakoを支援する', 'Support takesako on Ko-fi')
-  button = f'<a href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer" aria-label="{label}"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;max-width:100%" alt="{label}"></a>'
+  label = tr(l, 'Ko-fiで応援する', 'Support takesako on Ko-fi')
+  button = f'<a href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer" aria-label="{label}"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;max-width:100%;vertical-align:middle;margin-inline-end:.6em" alt="">{label}</a>'
   return h+f'<article class="policy">{paragraphs(story)}<p>{author} <span class="site-logo" style="display:inline-block;width:1.3em;height:1.3em;vertical-align:middle" aria-hidden="true"></span> takesako</p><hr>{paragraphs(appeal)}{button}</article>'
  if p=='now':
   items=sorted([(k,r) for k in c.S for r in c.S[k] if c.date(r).startswith('2026')],key=lambda item:c.date(item[1]),reverse=True)[:12]
@@ -78,7 +78,7 @@ def content(l,p,preview=False):
 def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
 
 def topbar(l,p,preview=False):
- nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(name(l,k))}</a>' for k in MENU)
+ nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(tr(l,"応援","Support") if k=="support" else name(l,k))}</a>' for k in MENU)
  links=''.join(f'<a href="{href(a,p,preview)}" lang="{a}" hreflang="{a}" data-lang-link="{a}"'+(' aria-current="true"' if a==l else '')+f'>{a.upper()}</a>' for a in LANGS)
  return f'<header class="topbar"><a class="brand" href="{href(l,"home",preview)}" aria-label="{tr(l,"ホーム","Home")}"><span class="site-logo" aria-hidden="true"></span></a><nav class="menu" aria-label="{tr(l,"カテゴリ","Categories")}">{nav}</nav><div class="settings"><label class="theme-wrap"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M8 2a6 6 0 0 0 0 12Z" fill="currentColor"/></svg><select data-theme-picker aria-label="{tr(l,"外観","Appearance")}"><option value="system">{tr(l,"自動","Auto")}</option><option value="light">{tr(l,"ライト","Light")}</option><option value="dark">{tr(l,"ダーク","Dark")}</option></select></label><nav class="lang" aria-label="{tr(l,"言語","Language")}">{links}</nav><time class="clock" lang="{l}"></time></div></header>'
 
