@@ -74,8 +74,14 @@ def content(l,p,preview=False):
    return ''.join((f'<h2>{e(paragraph[3:])}</h2>' if paragraph.startswith('## ') else f'<p>{e(paragraph)}</p>') for paragraph in section.split('\n\n'))
   author = tr(l, '制作者', 'Created by')
   label = tr(l, 'Ko-fiで応援する', 'Support takesako on Ko-fi')
-  button = f'<a href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer" aria-label="{label}"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;max-width:100%;vertical-align:middle;margin-inline-end:.6em" alt="">{label}</a>'
-  return h+f'<article class="policy">{paragraphs(story)}<p>{author} <span class="site-logo" style="display:inline-block;width:1.3em;height:1.3em;vertical-align:middle" aria-hidden="true"></span> takesako</p><hr>{paragraphs(appeal)}{button}</article>'
+  rhythm, gagaku = story.split('\n\n## ')
+  def feature(text, slugs):
+   art = ''.join(f'<a href="{href(l,"arcade/"+slug,preview)}" aria-label="{e(game_title(l,GAMES[slug]))}">{game_art(GAMES[slug],l)}</a>' for slug in slugs)
+   return f'<section class="feature"><div class="covers">{art}</div>{paragraphs(text)}</section>'
+  stories = feature(rhythm, ('hexagon3d','tanpopops')) + feature('## '+gagaku, ('tenchiku',))
+  signature = f'<p class="creator">{author} <span class="site-logo" aria-hidden="true"></span><strong>takesako</strong></p>'
+  button = f'<a class="tip" href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer">{icon("heart")}{label}</a>'
+  return f'<article class="support-story">{h}<div class="features">{stories}</div>{signature}<section class="appeal"><div>{paragraphs(appeal)}</div>{button}</section></article>'
  return c.content(l,p,preview)
 def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
 
@@ -115,7 +121,9 @@ def structured(l,p):
   data['mainEntity']=game
  return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False).replace('<','\\u003c')+'</script>'
 HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/brand/favicon.ico"><link rel="stylesheet" href="/assets/site.css?v=6"><script src="/assets/appearance.js"></script>'
-def make(l,p):return f'<!doctype html><html lang="{l}"><head>{HEAD}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=5" defer></script></body></html>'
+def make(l,p):
+ head = HEAD.replace('site.css?v=6', 'site.css?v=7') if p=='support' else HEAD
+ return f'<!doctype html><html lang="{l}"><head>{head}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=5" defer></script></body></html>'
 def gateway(p):
  title='takesako' if p=='home' else e(name('en',p))
  links=''.join(f'<a class="gateway-link" href="{path(l,p)}" data-choose-lang="{l}" lang="{l}" hreflang="{l}"><strong>{"日本語" if l=="ja" else "English"}</strong><span>{e(name(l,p))}</span>{icon("arrow")}</a>' for l in LANGS)
