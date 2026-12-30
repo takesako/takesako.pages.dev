@@ -1,3 +1,13 @@
+## How Hexagon 3D and TANPO POPS came about
+
+I started programming in high school, making games I could play myself. With help from AI, I can now get a game into playable shape in a few days when it used to take me half a year.
+
+That’s how Hexagon 3D and TANPO POPS came about. In Hexagon 3D, you follow the beat as you dodge obstacles on a rotating 3D course. In TANPO POPS, you place dandelions on passing trays of sashimi in time with the music.
+
+In one game you dodge walls. In the other you put flowers on sashimi. As different as they look, I made both with the same idea in mind: a new kind of rhythm game where your fingers start moving and, before you know it, you’re moving with the music too.
+
+## Why I made TEN・CHI・KU
+
 I started learning gagaku, Japan’s court music, on December 29, 2026. I struggled to make sense of the material I found, so I kept opening the scores again and listening to performance after performance.
 
 How do the sounds on a single page come to life, and how do they fit together? When I got stuck, I asked more experienced gagaku musicians to help me understand. I made TEN・CHI・KU from my own reading of what I learned. I’m still learning, and what you hear here is one interpretation among many.
@@ -8,6 +18,8 @@ I hope the sounds you make here leave you curious to hear a live performance som
 
 ---
 
-TEN・CHI・KU is free to play.
+## Support the games
 
-If you’ve enjoyed the game or would like to support what I make next, you’re welcome to leave a tip. Your support helps me maintain the game and continue developing it.
+TEN・CHI・KU, Hexagon 3D, and TANPO POPS are all free to play.
+
+If you’ve found a game you enjoy, you’re welcome to leave a tip on Ko-fi. Tips are entirely optional. Your support helps me keep these games running and make the next one.

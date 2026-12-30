@@ -25,11 +25,11 @@ for f in PUBLIC.rglob('index.html'):
   assert soup.html['lang']==url.split('/')[1]
   other='en' if soup.html['lang']=='ja' else 'ja'
   assert soup.select_one(f'[data-lang-link="{other}"]')['href']=='/'+other+'/'+url.split('/',2)[2]
-assert len(urls)==48
+assert len(urls)==42
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 locs=[n.text for n in ET.parse(PUBLIC/'sitemap.xml').findall('s:url/s:loc',ns)]
 assert set(locs)=={'https://takesako.pages.dev'+u for u in urls}
-print('48 routes, canonical/hreflang, assets, internal links and sitemap passed.')
+print('42 routes, canonical/hreflang, assets, internal links and sitemap passed.')
 server=subprocess.Popen([sys.executable,'-m','http.server','8765','--bind','127.0.0.1','--directory',str(PUBLIC)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 try:
  time.sleep(.4)

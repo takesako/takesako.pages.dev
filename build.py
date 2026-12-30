@@ -11,8 +11,9 @@ PUBLIC=ROOT/'public'
 BASE=os.environ.get('SITE_URL','https://takesako.pages.dev').rstrip('/')
 LANGS=('ja','en')
 # Keep the canonical slugs stable, even when display names change.
-PAGES={**c.PAGES}
-PAGES.update({'arcade':('ゲーム','Arcade','gamepad'),'lab':('研究・開発','Research','lab'),'library':('業績','Publications','book'),'now':('最近','Now','activity'),'about':('プロフィール','About','user')})
+RETIRED=('chronicle','now')
+PAGES={key:value for key,value in c.PAGES.items() if key not in RETIRED}
+PAGES.update({'arcade':('ゲーム','Arcade','gamepad'),'lab':('研究・開発','Research','lab'),'library':('業績','Publications','book'),'about':('プロフィール','About','user')})
 SLUGS={'hexagon-3d':'hexagon3d','tanpo-pops':'tanpopops','ten-chi-ku':'tenchiku'}
 # UI translations added separately; publication titles retain their original language when no translation is supplied.
 GAME_EN={'hexagon-3d':('Hexagon 3D','A 3D rhythm action game.'),'tanpo-pops':('TANPO POPS','A rhythm game about placing edible chrysanthemums on sashimi.'),'ten-chi-ku':('TEN・CHI・KU','A game for experiencing gagaku, Japanese court music.')}
@@ -20,7 +21,7 @@ GAMES={SLUGS[g['id']]:g for g in c.P['games'] if g['id'] in SLUGS}
 for slug,g in GAMES.items():
  title= c.val(g['title'],'ja'); en,desc=GAME_EN[g['id']]
  PAGES['arcade/'+slug]=(title,en,'gamepad')
-MENU=list(c.PAGES)
+MENU=[key for key in c.PAGES if key not in RETIRED]
 PAGES['support']=('開発を応援する','Support Development','heart')
 PAGES.update({slug: (*labels, "book") for slug, labels in policies.LABELS.items()})
 c.PAGES=PAGES
@@ -47,12 +48,16 @@ def games(l,preview=False,heading=True):
   cards.append(f'<article class="game-card"><a class="game-art" href="{detail}" aria-label="{title}">{game_art(g,l)}</a><div class="game-info"><h3><a href="{detail}">{title}</a></h3><p>{desc}</p><div class="game-foot"><span class="date">{e(g.get("year",""))}</span>{link}</div></div></article>')
  return '<section class="home-section">'+(f'<div class="section-head"><h2><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></h2></div>' if heading else '')+'<div class="games">'+''.join(cards)+'</div></section>'
 
+def recent(l):
+ items=sorted([(k,r) for k in c.S for r in c.S[k] if c.date(r).startswith('2026')],key=lambda item:c.date(item[1]),reverse=True)[:12]
+ return f'<section class="group"><div class="group-title"><h2>{tr(l,"最近の活動","Recent activity")}</h2></div><div class="records">'+''.join(c.record(l,k,r,True) for k,r in items)+'</div></section>'
+
 def home(l,preview):
  title=tr(l,'竹迫 良範','Yoshinori TAKESAKO')
  aff=tr(l,'株式会社リクルート / 神山まるごと高等専門学校','Recruit Co., Ltd. / Kamiyama Marugoto College')
- hero=f'<section class="hero"><div><h1>{title}</h1><p>{aff}</p><div class="hero-links">{c.ext("https://github.com/takesako","GitHub")}{c.ext(c.P["source"]["url"],"researchmap")}</div></div></section>'
- tiles=''.join(f'<a class="shortcut" href="{href(l,p,preview)}">{icon(PAGES[p][2])}<strong>{name(l,p)}</strong>{icon("arrow")}</a>' for p in ('lab','library','classroom','chronicle','now','support','about'))
- return hero+games(l,preview)+f'<section class="home-section"><div class="shortcuts">{tiles}</div></section>'
+ hero=f'<section class="hero"><div><h1>{title}</h1><p>{aff}</p><div class="hero-links">{c.ext("https://github.com/takesako","GitHub")}{c.ext(c.P["source"]["url"],"researchmap")}{c.ext("https://x.com/takesako","X (@takesako)")}</div></div></section>'
+ tiles=''.join(f'<a class="shortcut" href="{href(l,p,preview)}">{icon(PAGES[p][2])}<strong>{name(l,p)}</strong>{icon("arrow")}</a>' for p in ('lab','library','classroom','support','about'))
+ return hero+games(l,preview)+recent(l)+f'<section class="home-section"><div class="shortcuts">{tiles}</div></section>'
 
 def content(l,p,preview=False):
  if p in policies.LABELS:return policies.render(l,p)
@@ -66,14 +71,11 @@ def content(l,p,preview=False):
   source = ROOT / 'source' / tr(l, 'support.md', 'support.en.md')
   story, appeal = source.read_text().strip().split('\n\n---\n\n')
   def paragraphs(section):
-   return ''.join(f'<p>{e(paragraph)}</p>' for paragraph in section.split('\n\n'))
+   return ''.join((f'<h2>{e(paragraph[3:])}</h2>' if paragraph.startswith('## ') else f'<p>{e(paragraph)}</p>') for paragraph in section.split('\n\n'))
   author = tr(l, '制作者', 'Created by')
   label = tr(l, 'Ko-fiで応援する', 'Support takesako on Ko-fi')
   button = f'<a href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer" aria-label="{label}"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;max-width:100%;vertical-align:middle;margin-inline-end:.6em" alt="">{label}</a>'
   return h+f'<article class="policy">{paragraphs(story)}<p>{author} <span class="site-logo" style="display:inline-block;width:1.3em;height:1.3em;vertical-align:middle" aria-hidden="true"></span> takesako</p><hr>{paragraphs(appeal)}{button}</article>'
- if p=='now':
-  items=sorted([(k,r) for k in c.S for r in c.S[k] if c.date(r).startswith('2026')],key=lambda item:c.date(item[1]),reverse=True)[:12]
-  return h+games(l,preview)+f'<section class="group"><div class="group-title"><h2>{tr(l,"2026年の活動","2026 activities")}</h2></div><div class="records">'+''.join(c.record(l,k,r,True) for k,r in items)+'</div></section>'
  return c.content(l,p,preview)
 def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
 
@@ -146,6 +148,12 @@ if __name__=='__main__':
  (PUBLIC/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
  (PUBLIC/'_headers').write_text('/assets/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n')
  redirects=[]
+ for l in ('', *LANGS):
+  for slug in RETIRED:
+   old=path(l,slug)
+   (PUBLIC/old.strip('/')/'index.html').unlink(missing_ok=True)
+   for alias in (old, old.rstrip('/'), old.rstrip('/')+'.html'):
+    redirects.append(f'{alias} {path(l,"home")} 301')
  for l in LANGS:
   for p in MENU:
    if p!='home':redirects.append(f'/{l}/{p}.html /{l}/{p}/ 301')
