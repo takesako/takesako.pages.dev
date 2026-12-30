@@ -1,0 +1,140 @@
+"""Build the localized static portfolio. Python 3.12+; no network needed."""
+from pathlib import Path
+import content as c
+import json, os, html, re, base64, mimetypes, shutil
+from xml.sax.saxutils import escape
+from urllib.parse import urlsplit
+
+ROOT=Path(__file__).resolve().parent
+PUBLIC=ROOT/'public'
+BASE=os.environ.get('SITE_URL','https://takesako.pages.dev').rstrip('/')
+LANGS=('ja','en')
+# Keep the canonical slugs stable, even when display names change.
+PAGES={**c.PAGES}
+PAGES.update({'arcade':('ゲーム','Arcade','gamepad'),'lab':('研究・開発','Research','lab'),'library':('業績','Publications','book'),'now':('最近','Now','activity'),'about':('プロフィール','About','user')})
+SLUGS={'hexagon-3d':'hexagon3d','tanpo-pops':'tanpopops','ten-chi-ku':'tenchiku'}
+# UI translations added separately; publication titles retain their original language when no translation is supplied.
+GAME_EN={'hexagon-3d':('Hexagon 3D','A 3D rhythm action game.'),'tanpo-pops':('TANPO POPS','A rhythm game about placing edible chrysanthemums on sashimi.'),'ten-chi-ku':('TEN・CHI・KU','A game for experiencing gagaku, Japanese court music.')}
+GAMES={SLUGS[g['id']]:g for g in c.P['games'] if g['id'] in SLUGS}
+for slug,g in GAMES.items():
+ title= c.val(g['title'],'ja'); en,desc=GAME_EN[g['id']]
+ PAGES['arcade/'+slug]=(title,en,'gamepad')
+MENU=list(c.PAGES)
+c.PAGES=PAGES
+c.name=lambda l,p:PAGES[p][0 if l=='ja' else 1]
+
+def path(l,p):return '/'+(l+'/' if l else '')+('' if p=='home' else p+'/')
+def href(l,p,preview=False):return '#'+l+'/'+p if preview else path(l,p)
+c.href=href
+
+def tr(l,ja,en):return ja if l=='ja' else en
+def e(s):return html.escape(str(s),quote=True)
+def name(l,p):return c.name(l,p)
+def icon(n):return c.icon(n)
+def game_title(l,g):return c.val(g['title'],'ja') if l=='ja' else GAME_EN[g['id']][0]
+def game_desc(l,g):return c.val(g['description'],'ja') if l=='ja' else GAME_EN[g['id']][1]
+def game_image(g):return '/assets/games/'+g['id']+'.svg'
+def game_art(g,l):return f'<img src="{game_image(g)}" alt="" width="400" height="225" decoding="async">'
+def games(l,preview=False,heading=True):
+ cards=[]
+ for slug,g in GAMES.items():
+  detail=href(l,'arcade/'+slug,preview)
+  title=e(game_title(l,g)); desc=e(game_desc(l,g))
+  link=c.ext(g['url'],tr(l,'遊ぶ','Play')) if c.safeurl(g.get('url')) else f'<span class="status">{tr(l,"開発中","In development")}</span>'
+  cards.append(f'<article class="game-card"><a class="game-art" href="{detail}" aria-label="{title}">{game_art(g,l)}</a><div class="game-info"><h3><a href="{detail}">{title}</a></h3><p>{desc}</p><div class="game-foot"><span class="date">{e(g.get("year",""))}</span>{link}</div></div></article>')
+ return '<section class="home-section">'+(f'<div class="section-head"><h2><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></h2></div>' if heading else '')+'<div class="games">'+''.join(cards)+'</div></section>'
+
+def home(l,preview):
+ title=tr(l,'竹迫 良範','Yoshinori TAKESAKO')
+ aff=tr(l,'株式会社リクルート / 神山まるごと高等専門学校','Recruit Co., Ltd. / Kamiyama Marugoto College')
+ hero=f'<section class="hero"><div><h1>{title}</h1><p>{aff}</p><div class="hero-links">{c.ext("https://github.com/takesako","GitHub")}{c.ext(c.P["source"]["url"],"researchmap")}</div></div></section>'
+ tiles=''.join(f'<a class="shortcut" href="{href(l,p,preview)}">{icon(PAGES[p][2])}<strong>{name(l,p)}</strong>{icon("arrow")}</a>' for p in ('lab','library','classroom','chronicle','now','support','about'))
+ return hero+games(l,preview)+f'<section class="home-section"><div class="shortcuts">{tiles}</div></section>'
+
+def content(l,p,preview=False):
+ if p=='home':return home(l,preview)
+ h=f'<header class="page-heading"><h1>{e(name(l,p))}</h1></header>'
+ if p=='arcade':return h+games(l,preview,False)+support_link(l,preview)
+ if p.startswith('arcade/'):
+  g=GAMES[p.split('/')[1]];play=c.ext(g['url'],tr(l,'ゲームを遊ぶ','Play game')) if c.safeurl(g.get('url')) else f'<span class="status">{tr(l,"開発中","In development")}</span>'
+  return f'<div class="breadcrumbs"><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></div>'+h+f'<article class="game-detail"><div class="game-art">{game_art(g,l)}</div><p>{e(game_desc(l,g))}</p><div class="hero-links">{play}<a href="{href(l,"support",preview)}">{name(l,"support")}</a></div></article>'
+ if p=='support':
+  return h+f'<section class="support-panel"><p>{tr(l,"個人で制作しているゲームの開発を応援するためのページです。","Support my independent game development.")}</p><p>{tr(l,"支援は開発環境、素材制作、サーバー運用、動作検証に活用する予定です。","Support is intended to cover development tools, assets, hosting and testing.")}</p><p>{tr(l,"支援の受付は準備中です。現在、決済はできません。","Support payments are not yet available.")}</p><div class="hero-links"><a href="{href(l,"arcade",preview)}">{tr(l,"ゲームを見る","View games")}{icon("arrow")}</a></div></section>'
+ if p=='now':
+  items=sorted([(k,r) for k in c.S for r in c.S[k] if c.date(r).startswith('2026')],key=lambda item:c.date(item[1]),reverse=True)[:12]
+  return h+games(l,preview)+f'<section class="group"><div class="group-title"><h2>{tr(l,"2026年の活動","2026 activities")}</h2></div><div class="records">'+''.join(c.record(l,k,r,True) for k,r in items)+'</div></section>'
+ return c.content(l,p,preview)
+def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
+
+def topbar(l,p,preview=False):
+ nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(name(l,k))}</a>' for k in MENU)
+ links=''.join(f'<a href="{href(a,p,preview)}" lang="{a}" hreflang="{a}" data-lang-link="{a}"'+(' aria-current="true"' if a==l else '')+f'>{a.upper()}</a>' for a in LANGS)
+ return f'<header class="topbar"><a class="brand" href="{href(l,"home",preview)}" aria-label="{tr(l,"ホーム","Home")}"><span class="site-logo" aria-hidden="true"></span></a><nav class="menu" aria-label="{tr(l,"カテゴリ","Categories")}">{nav}</nav><div class="settings"><label class="theme-wrap"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M8 2a6 6 0 0 0 0 12Z" fill="currentColor"/></svg><select data-theme-picker aria-label="{tr(l,"外観","Appearance")}"><option value="system">{tr(l,"自動","Auto")}</option><option value="light">{tr(l,"ライト","Light")}</option><option value="dark">{tr(l,"ダーク","Dark")}</option></select></label><label class="wallpaper-wrap"><select data-wallpaper aria-label="{tr(l,"壁紙","Wallpaper")}"><option value="grid">{tr(l,"格子","Grid")}</option><option value="diagonal">{tr(l,"斜線","Diagonal")}</option><option value="orbit">{tr(l,"軌道","Orbit")}</option><option value="none">{tr(l,"なし","None")}</option></select></label><nav class="lang" aria-label="{tr(l,"言語","Language")}">{links}</nav><time class="clock" lang="{l}"></time></div></header>'
+
+def footer(l):return f'<footer class="footer"><span>© Yoshinori TAKESAKO</span><span>{c.ext("https://github.com/takesako","GitHub")} · {c.ext(c.P["source"]["url"],"researchmap")}</span></footer>'
+def shell(l,p,preview=False):
+ attrs=f' data-preview-shell="{l}"'+(' hidden' if l=='en' else '') if preview else ''
+ pages=''
+ for k in PAGES if preview else [p]:
+  pa=f' data-preview-page="{k}" data-title="{e(name(l,k))} | takesako"'+(' hidden' if k!='home' else '') if preview else ''
+  pages+=f'<div class="page"{pa}>{content(l,k,preview)}{footer(l)}</div>'
+ # One content tree; PNG is a single CSS background, only on large screens.
+ return f'<div class="site-shell"{attrs}><div class="desktop-stage"><div class="screen-canvas">{topbar(l,p,preview)}<main class="viewport" id="main-{l}">{pages}</main></div></div></div>'
+
+DESC={'home':('竹迫良範のポートフォリオ。ゲーム、研究、開発、教育、業績。','Yoshinori Takesako’s portfolio: games, research, development, education and publications.'),'arcade':('竹迫良範の自作ゲーム一覧。','Independent games by Yoshinori Takesako.'),'lab':('竹迫良範の研究・開発・作品。','Research, development and projects by Yoshinori Takesako.'),'library':('竹迫良範の論文、書籍、講演、メディア掲載。','Papers, books, talks and media coverage by Yoshinori Takesako.'),'classroom':('竹迫良範の教育活動と担当授業。','Teaching and educational activities by Yoshinori Takesako.'),'chronicle':('竹迫良範の活動年表。','A timeline of Yoshinori Takesako’s activities.'),'now':('竹迫良範の最近の活動。','Recent activities by Yoshinori Takesako.'),'support':('個人ゲーム開発への任意支援。','Voluntary support for independent game development.'),'about':('竹迫良範のプロフィール、経歴、学歴、受賞。','Yoshinori Takesako’s profile, career, education and awards.')}
+def desc(l,p):return game_desc(l,GAMES[p.split('/')[1]]) if p.startswith('arcade/') else DESC[p][0 if l=='ja' else 1]
+def alternates(p):return ''.join(f'<link rel="alternate" hreflang="{a}" href="{BASE}{path(a if a!="x-default" else "",p)}">' for a in ('ja','en','x-default'))
+def metadata(l,p):
+ localized=l in LANGS; title=(name(l,p)+' | takesako') if localized else ('takesako' if p=='home' else name('en',p)+' | takesako')
+ description=desc(l if localized else 'en',p); url=BASE+path(l,p)
+ return f'<title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{url}">{alternates(p)}<meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}/assets/images/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="{"ja_JP" if l=="ja" else "en_US"}"><meta name="twitter:card" content="summary_large_image">'
+def structured(l,p):
+ person={'@type':'Person','@id':BASE+'/#person','name':'Yoshinori Takesako','alternateName':['竹迫 良範','takesako'],'url':BASE+'/','sameAs':['https://github.com/takesako',c.P['source']['url']]}
+ data={'@context':'https://schema.org','@type':'WebPage','name':name(l,p),'url':BASE+path(l,p),'inLanguage':l,'description':desc(l,p)}
+ if p in ('home','about'):data.update({'@type':'ProfilePage','mainEntity':person})
+ if p.startswith('arcade/'):
+  g=GAMES[p.split('/')[1]]; game={'@type':'VideoGame','name':game_title(l,g),'description':game_desc(l,g),'author':person,'image':BASE+game_image(g),'url':BASE+path(l,p)}
+  if c.safeurl(g.get('url')):game['sameAs']=[g['url']]
+  data['mainEntity']=game
+ return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False).replace('<','\\u003c')+'</script>'
+HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/brand/favicon.ico"><link rel="stylesheet" href="/assets/site.css?v=5"><script src="/assets/appearance.js"></script>'
+def make(l,p):return f'<!doctype html><html lang="{l}"><head>{HEAD}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=5" defer></script></body></html>'
+def gateway(p):
+ title='takesako' if p=='home' else e(name('en',p))
+ links=''.join(f'<a class="gateway-link" href="{path(l,p)}" data-choose-lang="{l}" lang="{l}" hreflang="{l}"><strong>{"日本語" if l=="ja" else "English"}</strong><span>{e(name(l,p))}</span>{icon("arrow")}</a>' for l in LANGS)
+ return f'<!doctype html><html lang="en"><head>{HEAD}{metadata("",p)}</head><body><main class="gateway" data-gateway><span class="site-logo" aria-hidden="true"></span><h1>{title}</h1><div class="gateway-links">{links}</div></main><script src="/assets/site.js?v=5" defer></script><script src="/assets/locale.js" defer></script></body></html>'
+def write_page(url,doc):
+ dest=PUBLIC/url.lstrip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(doc,encoding='utf-8')
+
+def build_preview():
+ # Offline preview only: embed each shared asset once in CSS variables. Production uses normal files.
+ css=(PUBLIC/'assets/site.css').read_text(); script=(PUBLIC/'assets/site.js').read_text(); appearance=(PUBLIC/'assets/appearance.js').read_text();
+ raw=''.join(shell(l,'home',True) for l in LANGS)
+ # Replace image tags with shared CSS-backed previews; avoid base64 copies per card.
+ assets={}
+ def uri(s):
+  f=PUBLIC/s.lstrip('/');return 'data:'+mimetypes.guess_type(f)[0]+';base64,'+base64.b64encode(f.read_bytes()).decode()
+ for g in GAMES.values():
+  a=game_image(g); ident=g['id']; raw=raw.replace(f'<img src="{a}" alt="" width="400" height="225" decoding="async">',f'<span class="preview-game-art art-{ident}" aria-hidden="true"></span>');assets[ident]=uri(a)
+ for a in ['/assets/images/macbook-frame.png','/assets/brand/logo.svg']:
+  css=css.replace(a,uri(a))
+ css+='\n.preview-game-art{display:block;width:100%;height:100%;background-size:cover;background-position:center;}'+''.join(f'.art-{k}{{background-image:url("{v}")}}' for k,v in assets.items())
+ preview='<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>takesako</title><script>'+appearance+'</script><style>'+css+'</style></head><body data-preview="true">'+raw+'<script>'+script+'</script></body></html>'
+ (ROOT/'preview.html').write_text(preview,encoding='utf-8')
+
+if __name__=='__main__':
+ for l in LANGS:
+  for p in PAGES:write_page(path(l,p),make(l,p))
+ for p in PAGES:write_page(path('',p),gateway(p))
+ urls=[BASE+path(l,p) for p in PAGES for l in ('','ja','en')]
+ (PUBLIC/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{escape(u)}</loc></url>\n' for u in urls)+'</urlset>\n')
+ (PUBLIC/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
+ (PUBLIC/'_headers').write_text('/assets/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n')
+ redirects=[]
+ for l in LANGS:
+  for p in MENU:
+   if p!='home':redirects.append(f'/{l}/{p}.html /{l}/{p}/ 301')
+ (PUBLIC/'_redirects').write_text('\n'.join(redirects)+'\n')
+ (PUBLIC/'404.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><title>404 | takesako</title><h1>404</h1><a href="/ja/">日本語</a> / <a href="/en/">English</a></html>')
+ build_preview()
+ print(f'{len(PAGES)*2} localized pages, {len(PAGES)} language selectors; {sum(map(len,c.S.values()))} source records.')
