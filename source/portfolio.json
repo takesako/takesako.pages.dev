@@ -1,0 +1,5271 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "researchmap",
+    "export_date": "2026-12-30",
+    "url": "https://researchmap.jp/takesako"
+  },
+  "profile": {
+    "permalink": "takesako",
+    "family_name": {
+      "ja": "竹迫",
+      "ja-Kana": "タケサコ",
+      "en": "Takesako"
+    },
+    "given_name": {
+      "ja": "良範",
+      "ja-Kana": "ヨシノリ",
+      "en": "Yoshinori"
+    },
+    "display_name_kana": "disclosed",
+    "display_nickname": "disclosed",
+    "image": "https://researchmap.jp/takesako/avatar.jpg",
+    "display_image": "disclosed",
+    "display_contact_point": "disclosed",
+    "affiliations": [
+      {
+        "affiliation_type": "company",
+        "affiliation": {
+          "ja": "株式会社リクルート",
+          "en": "Recruit Co., Ltd."
+        },
+        "section": {
+          "ja": "データ推進室"
+        },
+        "job_class": "research_admin",
+        "display_affiliation": "disclosed",
+        "display_job": "disclosed"
+      }
+    ],
+    "degrees": [
+      {
+        "degree": {
+          "ja": "学士(情報工学)",
+          "en": "Bachelor of Engineering"
+        },
+        "degree_institution": {
+          "ja": "広島市立大学",
+          "en": "Hiroshima City University"
+        },
+        "degree_date": "2002-03",
+        "display_degree": "disclosed"
+      }
+    ],
+    "display_profile": "disclosed",
+    "display_url": "disclosed",
+    "identifiers": {
+      "j_global_id": [
+        "202401013404918613"
+      ]
+    },
+    "display_erad_id": "closed",
+    "display_orc_id": "closed",
+    "display_researcher_id": "disclosed",
+    "display_j_global_id": "disclosed",
+    "see_also": [
+      {
+        "label": "j_global",
+        "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202401013404918613"
+      }
+    ]
+  },
+  "sections": {
+    "research_experience": [
+      {
+        "id": "55109902",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2026-10",
+        "to_date": "9999",
+        "affiliation": {
+          "ja": "横浜国立大学",
+          "en": "Yokohama National University"
+        },
+        "section": {
+          "ja": "総合学術高等研究院サイバーセキュリティ実践教育研究センター",
+          "en": "SPIRAL: Center for Security Practice, Intelligence, Research, and Advanced Learning"
+        },
+        "job": {
+          "ja": "非常勤講師"
+        },
+        "job_class": "lecturer",
+        "job_title": {
+          "ja": "IMS客員研究員",
+          "en": "IMS Visiting Researcher"
+        },
+        "address_country": "JPN"
+      },
+      {
+        "id": "48025709",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2024-10",
+        "to_date": "9999",
+        "affiliation": {
+          "ja": "神山まるごと高等専門学校",
+          "en": "Kamiyama Marugoto College of Design, Engineering and Entrepreneurship"
+        },
+        "section": {
+          "ja": "デザイン・エンジニアリング学科",
+          "en": "Department of Design Engineering"
+        },
+        "job": {
+          "ja": "教授",
+          "en": "professor"
+        },
+        "job_class": "prof_lv",
+        "address_country": "JPN"
+      },
+      {
+        "id": "49615073",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2020-04",
+        "to_date": "9999",
+        "affiliation": {
+          "ja": "株式会社リクルート",
+          "en": "Recruit Co., Ltd."
+        },
+        "section": {
+          "ja": "データ推進室"
+        },
+        "job_class": "research_admin"
+      },
+      {
+        "id": "46307041",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2019-04",
+        "to_date": "9999",
+        "affiliation": {
+          "ja": "東京都立産業技術高等専門学校",
+          "en": "Tokyo Metropolitan College of Industrial Technology"
+        },
+        "section": {
+          "ja": "創造工学専攻",
+          "en": "Department of Creative Engineering"
+        },
+        "job": {
+          "ja": "客員教授",
+          "en": "Visiting Professor"
+        },
+        "job_class": "prof_lv",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46271036",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2018-10",
+        "to_date": "9999",
+        "affiliation": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        },
+        "section": {
+          "ja": "大学院情報科学研究科",
+          "en": "Graduate School of Information Science and Technology"
+        },
+        "job": {
+          "ja": "招聘教員",
+          "en": "Guest Lecturer"
+        },
+        "job_class": "lecturer"
+      },
+      {
+        "id": "46271039",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2018-04",
+        "to_date": "9999",
+        "affiliation": {
+          "ja": "高知工業高等専門学校",
+          "en": "National Institute of Technology, Kochi College"
+        },
+        "section": {
+          "ja": "ソーシャルデザイン工学科",
+          "en": "Department of Social Design Engineering"
+        },
+        "job": {
+          "ja": "客員教授",
+          "en": "Visiting Professor"
+        },
+        "job_class": "prof_lv",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46316849",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2016-06",
+        "to_date": "9999",
+        "affiliation": {
+          "ja": "独立行政法人情報処理推進機構",
+          "en": "Information-technology Promotion Agency,Japan"
+        },
+        "section": {
+          "ja": "産業サイバーセキュリティセンター サイバー技術研究室",
+          "en": "Industrial Cyber Security Center of Excellence"
+        },
+        "job": {
+          "ja": "非常勤嘱託"
+        },
+        "job_class": "r_d_engineer",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46306063",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2016-04",
+        "to_date": "9999",
+        "affiliation": {
+          "ja": "独立行政法人情報処理推進機構",
+          "en": "Information-technology Promotion Agency,Japan"
+        },
+        "section": {
+          "ja": "未踏IT人材発掘・育成事業"
+        },
+        "job": {
+          "ja": "プロジェクトマネージャー"
+        },
+        "job_class": "research_admin",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46316801",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2019-04",
+        "to_date": "2025-03",
+        "affiliation": {
+          "ja": "株式会社リクルート",
+          "en": "Recruit Co., Ltd."
+        },
+        "section": {
+          "ja": "アドバンスドテクノロジーラボ",
+          "en": "Advanced Technology Lab"
+        },
+        "job": {
+          "ja": "所長",
+          "en": "Manager"
+        },
+        "job_class": "research_admin",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46316866",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2020-06",
+        "to_date": "2024-06",
+        "affiliation": {
+          "ja": "株式会社Scalar",
+          "en": "Scalar, Inc."
+        },
+        "job": {
+          "ja": "技術顧問",
+          "en": "technical advisor"
+        },
+        "address_country": "JPN"
+      },
+      {
+        "id": "46306037",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2020-04",
+        "to_date": "2024-03",
+        "affiliation": {
+          "ja": "株式会社リクルート",
+          "en": "Recruit Co., Ltd."
+        },
+        "section": {
+          "ja": "データ推進室 データプロダクトユニット"
+        },
+        "job": {
+          "ja": "ユニット長",
+          "en": "Division Officer"
+        },
+        "job_class": "executive",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46307114",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2020-10",
+        "to_date": "2021-03",
+        "affiliation": {
+          "ja": "東京都立産業技術大学院大学",
+          "en": "Advanced Institute of Industrial Technology"
+        },
+        "section": {
+          "ja": "情報アーキテクチャ専攻"
+        },
+        "job": {
+          "ja": "非常勤講師"
+        },
+        "job_class": "lecturer",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46305975",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2018-04",
+        "to_date": "2021-03",
+        "affiliation": {
+          "ja": "株式会社リクルートテクノロジーズ",
+          "en": "Recruit Technologies Co.,Ltd."
+        },
+        "job": {
+          "ja": "執行役員",
+          "en": "Division Officer"
+        },
+        "job_class": "executive",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46307200",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2018-08",
+        "to_date": "2020-03",
+        "affiliation": {
+          "ja": "国立研究開発法人情報通信研究機構",
+          "en": "National Institute of Information and Communications Technology"
+        },
+        "section": {
+          "ja": "ナショナルサイバートレーニングセンター"
+        },
+        "job": {
+          "ja": "協力研究員"
+        },
+        "job_class": "research_assistance",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46306014",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2015-09",
+        "to_date": "2020-03",
+        "affiliation": {
+          "ja": "株式会社リクルートマーケティングパートナーズ",
+          "en": "Recruit Marketing Partners Co., Ltd."
+        },
+        "job": {
+          "ja": "技術フェロー",
+          "en": "Technical Fellow"
+        },
+        "job_class": "executive",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46305994",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2017-08",
+        "to_date": "2019-05",
+        "affiliation": {
+          "ja": "株式会社メルカリ",
+          "en": "Mercari, Inc."
+        },
+        "job": {
+          "ja": "技術顧問",
+          "en": "Technical Advisor"
+        },
+        "job_class": "expert_etc",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46322526",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2015-09",
+        "to_date": "2018-03",
+        "affiliation": {
+          "ja": "高知工業高等専門学校",
+          "en": "National Institute of Technology, Kochi College"
+        },
+        "job": {
+          "ja": "客員准教授"
+        },
+        "job_class": "associate_prof_lecturer_lv",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46316856",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2016-08",
+        "to_date": "2017-09",
+        "affiliation": {
+          "ja": "首都大学東京"
+        },
+        "section": {
+          "ja": "システムデザイン学部"
+        },
+        "job": {
+          "ja": "非常勤講師"
+        },
+        "job_class": "lecturer",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46307123",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2005-11",
+        "to_date": "2015-08",
+        "affiliation": {
+          "ja": "サイボウズ・ラボ株式会社",
+          "en": "Cybozu Labs"
+        },
+        "job_class": "r_d_engineer",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46307141",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2002-02",
+        "to_date": "2005-10",
+        "affiliation": {
+          "ja": "株式会社ドリームアーツ",
+          "en": "DreamArts"
+        },
+        "job_class": "r_d_engineer",
+        "address_country": "JPN"
+      }
+    ],
+    "research_interests": [
+      {
+        "id": "46524705",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "プログラミング言語処理系",
+          "en": "programming language processing system"
+        }
+      },
+      {
+        "id": "46316921",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "情報検索",
+          "en": "Information retrieval"
+        }
+      },
+      {
+        "id": "46316920",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "自然言語処理",
+          "en": "natural language processing"
+        }
+      },
+      {
+        "id": "46316314",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "ネットワークセキュリティ",
+          "en": "network security"
+        }
+      },
+      {
+        "id": "46316915",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "IoT",
+          "en": "internet of things"
+        }
+      },
+      {
+        "id": "46316914",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "AI",
+          "en": "artificial intelligence"
+        }
+      },
+      {
+        "id": "46524713",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "ビッグデータ",
+          "en": "Big data"
+        }
+      },
+      {
+        "id": "46316916",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "DX",
+          "en": "digital transformation"
+        }
+      },
+      {
+        "id": "46316892",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "組織開発",
+          "en": "organization development"
+        }
+      },
+      {
+        "id": "46316812",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "イノベーション",
+          "en": "innovation"
+        }
+      },
+      {
+        "id": "46316900",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "人材マネジメント",
+          "en": "human resources management"
+        }
+      },
+      {
+        "id": "46316307",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "プログラミング教育",
+          "en": "programming education"
+        }
+      },
+      {
+        "id": "46316316",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "ソフトウェア工学",
+          "en": "software engineering"
+        }
+      },
+      {
+        "id": "46316910",
+        "display": "disclosed",
+        "major_achievement": false,
+        "keyword": {
+          "ja": "国際標準化",
+          "en": "international standardization"
+        }
+      }
+    ],
+    "research_areas": [
+      {
+        "id": "46316337",
+        "display": "disclosed",
+        "major_achievement": false,
+        "discipline_number": "A289",
+        "item_number": "A60070",
+        "discipline": {
+          "ja": "情報通信",
+          "en": "Informatics"
+        },
+        "research_field": {
+          "ja": "情報セキュリティ",
+          "en": "Information security"
+        }
+      },
+      {
+        "id": "46352482",
+        "display": "disclosed",
+        "major_achievement": false,
+        "discipline_number": "A289",
+        "item_number": "A60080",
+        "discipline": {
+          "ja": "情報通信",
+          "en": "Informatics"
+        },
+        "research_field": {
+          "ja": "データベース",
+          "en": "Database science"
+        }
+      },
+      {
+        "id": "46322497",
+        "display": "disclosed",
+        "major_achievement": false,
+        "discipline_number": "A289",
+        "item_number": "A60050",
+        "discipline": {
+          "ja": "情報通信",
+          "en": "Informatics"
+        },
+        "research_field": {
+          "ja": "ソフトウェア",
+          "en": "Software"
+        }
+      }
+    ],
+    "education": [
+      {
+        "id": "46306264",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "1995-04",
+        "to_date": "2002-03",
+        "affiliation": {
+          "ja": "広島市立大学",
+          "en": "Hiroshima City University"
+        },
+        "department": {
+          "ja": "情報科学部",
+          "en": "Faculty of Information Science"
+        },
+        "course": {
+          "ja": "情報機械システム工学科",
+          "en": "Department of Information Mechanical Systems Engineering"
+        },
+        "address_country": "JPN"
+      },
+      {
+        "id": "46332000",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "1992-04",
+        "to_date": "1995-03",
+        "affiliation": {
+          "ja": "広島県立廿日市高等学校"
+        },
+        "course": {
+          "ja": "普通科"
+        },
+        "address_country": "JPN"
+      }
+    ],
+    "committee_memberships": [
+      {
+        "id": "46331981",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2014-04",
+        "to_date": "9999",
+        "committee_name": {
+          "ja": "U-22プログラミング・コンテスト 審査委員"
+        },
+        "association": {
+          "ja": "一般社団法人ソフトウェア協会"
+        }
+      },
+      {
+        "id": "46332427",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2014-01",
+        "to_date": "9999",
+        "committee_name": {
+          "ja": "Board Member",
+          "en": "Board Member"
+        },
+        "association": {
+          "ja": "OWASP Japan Chapter",
+          "en": "OWASP Japan Chapter"
+        },
+        "description": {
+          "ja": "OWASP - Open Worldwide Application Security Project とは、Webをはじめとするソフトウェアのセキュリティ環境の現状、またセキュアなソフトウェア開発を促進する技術・プロセスに関する情報共有と普及啓発を目的としたプロフェッショナルの集まる、オープンソース・ソフトウェアコミュニティです。The OWASP Foundationは、NPO団体として全世界のOWASPの活動を支えています。\n\nOWASP Japanチャプターは、首都圏のみならず、国内全域における、チャプター設立支援や、特にチャプターのない地域での普及啓発など全国でのセキュリティ啓発活動を行なっています。また、全国でお使いになれる成果物、すなわち各種翻訳プロジェクトなど、グローバルのOWASPコミュニティと連携しています。成果物は、政府・行政機関、教育機関、企業・団体などで活用いただいています。OWASP Japanには、どの地域にお住まいの方もご参加いただけます。\nhttps://owasp.org/www-chapter-japan/",
+          "en": "The OWASP® Foundation works to improve the security of software through its community-led open source software projects, hundreds of chapters worldwide, tens of thousands of members, and by hosting local and global conferences."
+        }
+      },
+      {
+        "id": "46332318",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2013-11",
+        "to_date": "9999",
+        "committee_name": {
+          "ja": "Review board／実行委員"
+        },
+        "association": {
+          "ja": "サイバーセキュリティ国際会議CODE BLUE"
+        },
+        "description": {
+          "ja": "CODE BLUEは、ネットワーク社会の安全かつ健全な発展のために関心を持つ者に対して議論の場に『招集』をかけるために2013年に生まれました。情報通信技術の発達に伴い日々刻々と変化する情報セキュリティをめぐる環境の中、CODE BLUEでは情報セキュリティに関する「革新的」で「創意工夫」あふれるみなさんの研究発表を広く募集し、社会へ提供してまいりました。今年も情報セキュリティの技術面に加え、社会との関わりをも含めて、法的、政策的、経済学的、心理学的その他の観点からの優れたリサーチも歓迎します。レビューボードはCODE BLUE に応募された論文を査読します。"
+        }
+      },
+      {
+        "id": "49107638",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2024-12",
+        "to_date": "2026-11",
+        "committee_name": {
+          "ja": "アンバサダー",
+          "en": "ambassador"
+        },
+        "association": {
+          "ja": "ログミーBusiness",
+          "en": "logmi Business"
+        },
+        "description": {
+          "ja": "「ログミー」は、「世界をログする。世界を変える。」というミッションを掲げ、さまざまな“場”での発信を正しい意図をもってノンフィルターで記録し、ビジネスに関わるすべての人に伝える＝「ログする」プロダクトです。\nイベントや説明会、インタビュー、ネット配信などから生まれた情報を公平に届けるフェアネスの思想のもと、人々の知識と教養を高め、新たな可能性を引き出すことで、世界をよりよいものに変えていくことを目指しています。\n中でも「ログミーBusiness」は、「ビジネスの生の声を届ける、学びと共感の発信地」をタグラインとして、学び続ける次世代ビジネスリーダーたちに、明日を変える挑戦者たちの生の声を届けることをメディアミッションとして持っています。\n\nこのたび、「ログミーBusiness」はさらに多くの読者に情報を届けるためにリブランディングを行っており、その一環としてエンジニアを含めたビジネスパーソンにとって指針となるような9名の方々に、メディアのブランドアンバサダーとして就任いただきました。\nログミーは創業より10年を迎え、今後はアンバサダーの方々に「ログミーBusiness」の情報発信や企画等にご協力いただきながら、読者のみなさまが求める情報をいつでもキャッチでき、一歩踏み出すきっかけと出会えるようなメディア運営に取り組んで参ります。\n\nhttps://logmi.jp/news/detail/31"
+        }
+      },
+      {
+        "id": "46306302",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2021-04",
+        "to_date": "2025-03",
+        "committee_name": {
+          "ja": "データベースシステム研究会運営委員会 運営委員"
+        },
+        "association": {
+          "ja": "情報処理学会"
+        },
+        "committee_type": "society"
+      },
+      {
+        "id": "46317308",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2023-11",
+        "to_date": "2024-12",
+        "committee_name": {
+          "ja": "アンバサダー",
+          "en": "ambassador"
+        },
+        "association": {
+          "ja": "ログミーTech",
+          "en": "logmi Tech"
+        },
+        "description": {
+          "ja": "「ログミー」は、「世界をログする。世界を変える。」というミッションを掲げ、さまざまな“場”での発信を正しい意図をもってノンフィルターで記録し、ビジネスに関わるすべての人に伝える＝「ログする」プロダクトです。イベントや説明会、インタビュー、ネット配信などから生まれた情報を公平に届けるフェアネスの思想のもと、人々の知識と教養を高め、新たな可能性を引き出すことで、世界をよりよいものに変えていくことを目指しています。中でも「ログミーBiz」は、変化を求めるビジネスパーソンの「知りたい」に応え、挑戦の後押しをすることを目的とし、「ログミーTech」は、知的好奇心の高いエンジニアに良質な情報を「ログ」で届けて“エンジニア力”を次のレベルへ引き上げることを目的としたメディアです。\nこのたび、「ログミーBiz」「ログミーTech」はさらに多くの読者に情報を届けるためにリブランディングを行っており、その一環としてビジネスパーソンやエンジニアにとって指針となるような6名の方々に、メディアのブランドアンバサダーとして就任いただきました。\n\nhttps://prtimes.jp/main/html/rd/p/000000018.000022022.html"
+        }
+      },
+      {
+        "id": "46317338",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2022-01",
+        "to_date": "2024-09",
+        "committee_name": {
+          "ja": "セキュリティ・キャンプ 講師総合主査"
+        },
+        "association": {
+          "ja": "セキュリティ・キャンプ協議会"
+        }
+      },
+      {
+        "id": "46333432",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2022-09",
+        "to_date": "2024-03",
+        "committee_name": {
+          "ja": "サイト構築・制作ディレクション"
+        },
+        "association": {
+          "ja": "東京大学メタバース工学部"
+        },
+        "description": {
+          "ja": "東京大学「メタバース工学部」が開設する予定の「メタバース工学部サイト」の構築・制作ディレクション支援をIT人材育成で実績のある当社アドバンスドテクノロジーラボ所長の竹迫 良範が担当します。同サイトでは、進路を決定する前の中高生や、工学の知見を活かしたキャリア形成を考える工学部生を主な対象として、世の中に不足している工学キャリアに関する情報をまとめて発信する予定です。工学への興味・関心を高めるコンテンツ開発を目指し、東京大学と共に検討を進めています。工学の面白さ・魅力や、ロールモデルが少ない女性工学キャリアの情報を伝えることで、工学分野におけるDEIの推進に貢献します。\n\nhttps://www.recruit.co.jp/newsroom/pressrelease/2022/0909_11599.html"
+        }
+      },
+      {
+        "id": "46331894",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2019-04",
+        "to_date": "2021-03",
+        "committee_name": {
+          "ja": "若手セキュリティイノベーター育成プログラム「SecHack365」実行委員"
+        },
+        "association": {
+          "ja": "情報通信研究機構"
+        },
+        "committee_type": "government"
+      },
+      {
+        "id": "46316088",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2019-04",
+        "to_date": "2021-03",
+        "committee_name": {
+          "ja": "JSONデータ交換フォーマットJIS原案作成委員会 幹事"
+        },
+        "association": {
+          "ja": "情報規格調査会"
+        },
+        "committee_type": "society"
+      },
+      {
+        "id": "46316093",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2015-04",
+        "to_date": "2018-03",
+        "committee_name": {
+          "ja": "SC 22/ECMAScript Ad Hoc エキスパート"
+        },
+        "association": {
+          "ja": "情報規格調査会"
+        },
+        "committee_type": "society"
+      },
+      {
+        "id": "46317293",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2012-02",
+        "to_date": "2018-03",
+        "committee_name": {
+          "ja": "SECCON実行委員長",
+          "en": "chairman of SECCON"
+        },
+        "association": {
+          "ja": "日本ネットワークセキュリティ協会",
+          "en": "Japan Network Security Association"
+        }
+      },
+      {
+        "id": "46323219",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2014-02",
+        "to_date": "2017-03",
+        "committee_name": {
+          "ja": "科学技術動向研究センター 専門調査員"
+        },
+        "association": {
+          "ja": "文部科学省 科学技術・学術政策研究所"
+        },
+        "committee_type": "government"
+      },
+      {
+        "id": "46316077",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2015",
+        "to_date": "2015",
+        "committee_name": {
+          "ja": "SC 22専門委員会 専門委員"
+        },
+        "association": {
+          "ja": "情報規格調査会"
+        },
+        "committee_type": "society"
+      },
+      {
+        "id": "46316072",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2013",
+        "to_date": "2015",
+        "committee_name": {
+          "ja": "SC 22/C#, CLI, スクリプト系言語SG エキスパート"
+        },
+        "association": {
+          "ja": "情報規格調査会"
+        },
+        "committee_type": "society"
+      },
+      {
+        "id": "46316060",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2010-11",
+        "to_date": "2013-10",
+        "committee_name": {
+          "ja": "W3C Invited Expert"
+        },
+        "association": {
+          "ja": "HTML5 Working Group"
+        },
+        "committee_type": "society"
+      },
+      {
+        "id": "46331966",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2008",
+        "to_date": "2013",
+        "committee_name": {
+          "ja": "U-20プログラミング・コンテスト 実行委員"
+        },
+        "association": {
+          "ja": "経済産業省"
+        },
+        "committee_type": "government"
+      },
+      {
+        "id": "46316053",
+        "display": "disclosed",
+        "major_achievement": false,
+        "from_date": "2009-11",
+        "to_date": "2011-03",
+        "committee_name": {
+          "ja": "SC 22/ECMAScript Ad Hoc エキスパート"
+        },
+        "association": {
+          "ja": "情報規格調査会"
+        },
+        "committee_type": "society"
+      }
+    ],
+    "awards": [
+      {
+        "id": "49107643",
+        "display": "disclosed",
+        "major_achievement": false,
+        "award_name": {
+          "ja": "第21回情報セキュリティ文化賞"
+        },
+        "association": {
+          "ja": "情報セキュリティ大学院大学"
+        },
+        "description": {
+          "ja": "竹迫良範（たけさこよしのり）氏\n［株式会社リクルート アドバンスドテクノロジーラボ 所長］\n表彰理由： SECCON実行委員長を初代から7年間にわたって務め、日本にCTF（Capture The Flag）文化を根付かせ、多数の若手をセキュリティ業界に惹きつけることに大きく寄与されたことに加え、経済産業省のU-20プログラミング・コンテスト実行委員、IPAの未踏IT人材発掘・育成事業のプロジェクトマネージャー、NICTのSecHack365のトレーナー等、長年にわたりセキュリティ分野およびIT分野における数々の若手人材発掘・育成プロジェクトに参画している他、複数の高専で教員として教育活動に取り組む等、我が国のセキュリティ人材育成とセキュリティ文化の向上に多大な貢献をされていること。"
+        },
+        "award_date": "2025-01",
+        "award_type": "publisher",
+        "address_country": "JPN",
+        "see_also": [
+          {
+            "@id": "https://www.iisec.ac.jp/news/20250121culsec_21st.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46306126",
+        "display": "disclosed",
+        "major_achievement": false,
+        "award_name": {
+          "ja": "平成29年度サイバーセキュリティに関する総務大臣奨励賞"
+        },
+        "winners": {
+          "ja": [
+            {
+              "name": "SECCON実行委員会(実行委員長:竹迫良範)"
+            }
+          ]
+        },
+        "association": {
+          "ja": "総務省"
+        },
+        "award_date": "2017-06"
+      },
+      {
+        "id": "46306139",
+        "display": "disclosed",
+        "major_achievement": false,
+        "award_name": {
+          "ja": "平成28年度情報化促進貢献個人等表彰「経済産業大臣表彰」個人部門"
+        },
+        "association": {
+          "ja": "経済産業省"
+        },
+        "award_date": "2016-10"
+      },
+      {
+        "id": "46306156",
+        "display": "disclosed",
+        "major_achievement": false,
+        "award_name": {
+          "ja": "コンピュータセキュリティシンポジウム2013 CSS×2.0一等星"
+        },
+        "association": {
+          "ja": "情報処理学会"
+        },
+        "award_date": "2013-10"
+      },
+      {
+        "id": "46306162",
+        "display": "disclosed",
+        "major_achievement": false,
+        "award_name": {
+          "ja": "山内奨励賞"
+        },
+        "award_title": {
+          "ja": "x86 JITコンパイラ上で任意のコードを実行する方法"
+        },
+        "association": {
+          "ja": "情報処理学会"
+        },
+        "award_date": "2013-01"
+      },
+      {
+        "id": "46306169",
+        "display": "disclosed",
+        "major_achievement": false,
+        "award_name": {
+          "ja": "Microsoft MVP Award",
+          "en": "Microsoft MVP Award"
+        },
+        "award_title": {
+          "ja": "Developer Security",
+          "en": "Developer Security"
+        },
+        "award_date": "2008-07"
+      }
+    ],
+    "published_papers": [
+      {
+        "id": "46316236",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "オンラインCTF の運営の裏側～問題作成と攻撃対処～",
+          "en": "How to Manage the Online CTF (Capture the Flag)"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "秋山 卓巳"
+            },
+            {
+              "name": "前田 優人"
+            },
+            {
+              "name": "矢倉 大夢"
+            },
+            {
+              "name": "森越 友祐"
+            },
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publication_date": "2016-10-04",
+        "publication_name": {
+          "ja": "コンピュータセキュリティシンポジウム2016論文集"
+        },
+        "volume": "2016",
+        "number": "2",
+        "starting_page": "52",
+        "ending_page": "52",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_na_id": [
+            "170000173661"
+          ],
+          "cinii_cr_id": [
+            "1050292572147117824"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_research",
+            "@id": "https://cir.nii.ac.jp/crid/1050292572147117824?lang=ja",
+            "is_downloadable": false
+          },
+          {
+            "@id": "http://id.nii.ac.jp/1001/00175675/",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46271054",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "x86 JITコンパイラ上で任意コードを実行する方法",
+          "en": "How to execute arbitrary code on x86 JIT Compiler"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ],
+          "en": [
+            {
+              "name": "Yoshinori Takesako"
+            }
+          ]
+        },
+        "description": {
+          "ja": "近年WebブラウザはJavaScriptの実行速度を向上させるためにx86JITエンジンを搭載しているが、これらのJITエンジンには任意のx86コードを実行されてしまう脆弱性が存在する。JITエンジンは自分自身で生成したコードを実行するため、書き込み可能なメモリ領域を確保し、実行フラグを立てる。最近のWindowsOSでは、DEP(データ実行防止)機能があり、スタックやヒープ領域でx86コードが実行されることを防いでいる。さらにASLR(アドレス空間配置のランダム化)では、DEPやASLRを突破する新しい攻撃として、Return-Oriented ProgrammingやJIT-Sprayingと呼ばれる手法が知られるようになった。本発表では実際にJavaScriptのJITエンジンを使って任意のx86コードを実行する方法を解説し、このようなx86 JITコンパイラの脆弱性を保護する安全なコード生成手法について考察する。",
+          "en": "The modern Web browsers have own x86 JIT engine, in order to make high-speed JavaScript possible. However, they have some arbitrary code execution vulnerabilities. Because the JIT engine allocates sections of memory and marks them as executable. The modern Windows operating system has security features. DEP (Data Execution Prevention) prevents the stack and heap memory areas from being executable. ASLR (Address Space Layout Randomization) helps to prevent certain exploits from succeeding by making it more diﬃcult for an attacker to predict target addresses. But the Return-Oriented Programming and the JIT Spraying are known as few method of breaking through DEP and ASLR. I explain how to generate arbitrary x86 codes from JavaScript by controlling a JIT engine. I would like to discuss together how to protect vulnerability issues with x86 JIT compiler."
+        },
+        "publisher": {
+          "ja": "情報処理学会",
+          "en": "Information Processing Society of Japan"
+        },
+        "publication_date": "2012-01-06",
+        "publication_name": {
+          "ja": "第53回プログラミング･シンポジウム予稿集"
+        },
+        "volume": "2012",
+        "starting_page": "129",
+        "ending_page": "136",
+        "languages": [
+          "jpn"
+        ],
+        "referee": false,
+        "invited": false,
+        "published_paper_type": "symposium",
+        "identifiers": {
+          "cinii_na_id": [
+            "170000071260"
+          ],
+          "cinii_cr_id": [
+            "1050292572137716224"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_research",
+            "@id": "https://cir.nii.ac.jp/crid/1050292572137716224?lang=ja",
+            "is_downloadable": false
+          },
+          {
+            "@id": "http://id.nii.ac.jp/1001/00082701/",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      },
+      {
+        "id": "46316741",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "Web型グループウェア開発における技術標準動向と人材育成の課題"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publication_date": "2012-01",
+        "publication_name": {
+          "ja": "画像電子学会 第9回国際標準化教育研究会－事業化と標準化教育－"
+        },
+        "languages": [
+          "jpn"
+        ],
+        "referee": false,
+        "published_paper_type": "symposium",
+        "is_international_collaboration": false,
+        "see_also": [
+          {
+            "@id": "https://www.iieej.org/public/committees/std/confs/std9/std9-2.pdf",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      },
+      {
+        "id": "46316270",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "「不自然言語処理コンテスト」第1回開催報告"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "萩原正人"
+            },
+            {
+              "name": "大原一輝"
+            },
+            {
+              "name": "水野貴明"
+            },
+            {
+              "name": "橋本泰一"
+            },
+            {
+              "name": "荒牧英治"
+            },
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2011",
+        "publication_name": {
+          "ja": "言語処理学会年次大会発表論文集"
+        },
+        "volume": "17th (CD-ROM)",
+        "identifiers": {
+          "j_global_id": [
+            "201202205865173324"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201202205865173324",
+            "is_downloadable": false
+          }
+        ]
+      }
+    ],
+    "misc": [
+      {
+        "id": "52252937",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "未踏の第31期スーパークリエータたち"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹内 郁雄"
+            },
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "情報処理学会"
+        },
+        "publication_date": "2025-09",
+        "publication_name": {
+          "ja": "情報処理"
+        },
+        "volume": "66",
+        "number": "10",
+        "starting_page": "e49",
+        "ending_page": "e50",
+        "languages": [
+          "jpn"
+        ],
+        "referee": false,
+        "invited": false,
+        "misc_type": "introduction_scientific_journal",
+        "is_international_journal": false,
+        "see_also": [
+          {
+            "@id": "https://ipsj.ixsq.nii.ac.jp/records/2004434",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "52253019",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "未踏の第30期スーパークリエータたち"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹内 郁雄, 五十嵐 悠紀, 稲見 昌彦, 岡 瑞起, 落合 陽一, 曾川 景介, 田中 邦裕, 竹迫 良範"
+            }
+          ]
+        },
+        "description": {
+          "ja": "TEEを用いたセキュアかつ高性能なデータベースシステム\n空間を奏でる電子楽器phonoma\nPythonにトランスパイル可能な静的型付け言語Erg"
+        },
+        "publisher": {
+          "ja": "情報処理学会"
+        },
+        "publication_date": "2024-09-15",
+        "publication_name": {
+          "ja": "情報処理"
+        },
+        "volume": "65",
+        "number": "10",
+        "starting_page": "512",
+        "ending_page": "513",
+        "languages": [
+          "jpn"
+        ],
+        "misc_type": "book_review",
+        "see_also": [
+          {
+            "@id": "https://note.com/ipsj/m/m34b4ce8fba0f",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316759",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "未踏の第29期スーパークリエータたち",
+          "en": "29th-generation Mitou Super Creators"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹内 郁雄"
+            },
+            {
+              "name": "五十嵐 悠紀"
+            },
+            {
+              "name": "稲見 昌彦"
+            },
+            {
+              "name": "首藤 一幸"
+            },
+            {
+              "name": "藤井 彰人"
+            },
+            {
+              "name": "岡 瑞起"
+            },
+            {
+              "name": "田中 邦裕"
+            },
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "情報処理学会"
+        },
+        "publication_date": "2023-11-15",
+        "publication_name": {
+          "ja": "情報処理"
+        },
+        "volume": "64",
+        "number": "12",
+        "starting_page": "e54",
+        "ending_page": "e109",
+        "languages": [
+          "jpn"
+        ],
+        "is_international_journal": false,
+        "identifiers": {
+          "doi": [
+            "10.20729/00229375"
+          ],
+          "cinii_nc_id": [
+            "AN00116625"
+          ],
+          "cinii_cr_id": [
+            "1390579675966324736"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.20729/00229375",
+            "is_downloadable": false
+          },
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/AN00116625",
+            "is_downloadable": false
+          },
+          {
+            "label": "cinii_research",
+            "@id": "https://cir.nii.ac.jp/crid/1390579675966324736?lang=ja",
+            "is_downloadable": false
+          },
+          {
+            "@id": "http://id.nii.ac.jp/1001/00229375/",
+            "label": "url",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://note.com/ipsj/n/nd02a46efb75b",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      },
+      {
+        "id": "46322463",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "SECCON2015横浜大会開催報告：Androidアプリのセキュリティ診断"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹腰 開"
+            },
+            {
+              "name": "桑原 悠太"
+            },
+            {
+              "name": "国田 将人"
+            },
+            {
+              "name": "本巣 賢史"
+            },
+            {
+              "name": "薄井 千春"
+            },
+            {
+              "name": "吉村 優"
+            },
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publication_date": "2015-10",
+        "publication_name": {
+          "ja": "情報処理学会マルウェア対策研究人材育成ワークショップ"
+        },
+        "languages": [
+          "jpn"
+        ],
+        "misc_type": "meeting_report"
+      },
+      {
+        "id": "46342336",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "組織の「攻撃」と「防御」脆弱性だらけの「Webアプリ教材」を使う"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "description": {
+          "ja": "[特集]\nハッカー ー「能力」と「守備範囲」\nクラッカー ー「手口」と「対策」\n 「ハッカー」とは、本来コンピュータや電気に深い知識をもち、普通の人間が不可能と思うような部分に切り込む（ハックできる）人を指していました。\n 世界的なITの普及により、「サイバー攻撃」は、金銭目当ての個人的な脅迫ばかりでなく、「諜報」「破壊活動」を目的とした「官公庁」や「軍」などを狙った、国家規模の攻撃へとシフトしています。\n 日本でも、「年金機構」の「情報流出問題」などは、記憶に新しいところです。\n これらの攻撃に対して一般的な「対策」や「技術」はもちろん必要ですが、何より、「ハッカー」水準の人を要所に配置する必要があります。\n\nハッカー\n 一般の技術者とは異なる「ハッカー」の「能力」と「守備範囲」について、特集します。\nクラッカー\n 「DNS攻撃」や「クラッカーの手口」では、具体的な対処方法を紹介します。"
+        },
+        "publisher": {
+          "ja": "工学社"
+        },
+        "publication_date": "2015-07-18",
+        "publication_name": {
+          "ja": "I/O 2015年8月号"
+        },
+        "number": "466",
+        "starting_page": "45",
+        "ending_page": "47",
+        "languages": [
+          "jpn"
+        ],
+        "misc_type": "introduction_commerce_magazine"
+      },
+      {
+        "id": "46322585",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "おとなラズパイリレー 第11回「Raspberry Pi 2を大人買いしてLinuxクラスタを作ろう(前編)」"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publication_date": "2015",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "299",
+        "languages": [
+          "jpn"
+        ],
+        "misc_type": "introduction_commerce_magazine",
+        "see_also": [
+          {
+            "@id": "https://gihyo.jp/magazine/SD/archive/2015/201509",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46322556",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "おとなラズパイリレー 最終回「Raspberry Pi 2を大人買いしてLinuxクラスタを作ろう(後編)」"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publication_date": "2015",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "300",
+        "languages": [
+          "jpn"
+        ],
+        "misc_type": "introduction_commerce_magazine",
+        "see_also": [
+          {
+            "@id": "https://gihyo.jp/magazine/SD/archive/2015/201510",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46342349",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "「ハッカー」とは 「クラッカー」とは"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "description": {
+          "ja": "[特集]ハッカー vs. クラッカー--技術＆手口をチェック\n\n 最近、ビットコインの不正アクセスやスマホのバックドアの発見など、一般マスコミでも「ハッカー」「クラッカー」が話題になっています。しかし、「ハッカー」の意味は、誤用されたままです。\n そこで今月は、「ハッカー」や「クラッカー」を今一度おさらいするとともに、実際に使われている技術をチェックします。"
+        },
+        "publication_date": "2014-04-18",
+        "publication_name": {
+          "ja": "I/O 2014年5月号"
+        },
+        "number": "451",
+        "languages": [
+          "jpn"
+        ],
+        "misc_type": "introduction_commerce_magazine",
+        "see_also": [
+          {
+            "@id": "https://www.kohgakusha.co.jp/books/detail/4253",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46322469",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "夏のプログラミング・シンポジウム2013報告"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "中山心太"
+            },
+            {
+              "name": "竹迫良範"
+            },
+            {
+              "name": "比戸将平"
+            },
+            {
+              "name": "多田好克"
+            }
+          ]
+        },
+        "publication_date": "2014-01-10",
+        "publication_name": {
+          "ja": "夏のプログラミング・シンポジウム2013「ビューティフルデータ」報告集"
+        },
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_na_id": [
+            "170000092864"
+          ],
+          "cinii_cr_id": [
+            "1572543027947162240"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_research",
+            "@id": "https://cir.nii.ac.jp/crid/1572543027947162240?lang=ja",
+            "is_downloadable": false
+          },
+          {
+            "label": "url",
+            "@id": "http://id.nii.ac.jp/1001/00112964/",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316288",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "ここからはじめるデータ分析学習 3 数式を使わなくても学べる!?機械学習を学習するための手引き"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2013",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "273",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201302288330116070"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201302288330116070",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316289",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "欲しいしくみは今すぐ実現 エンジニアだからできるハック 第1章 素早いハックで済ます仕事術 君も「ハッカー」になろう!"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2012",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "257",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201202256229369069"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201202256229369069",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46322855",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "企業は（学生｜大学）に何を期待しているのか？"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publication_date": "2011-03-11",
+        "publication_name": {
+          "ja": "言語処理学会第17回年次大会(NLP2011)ワークショップ「自然言語処理における企業と大学と学生の関係」"
+        },
+        "languages": [
+          "jpn"
+        ],
+        "see_also": [
+          {
+            "@id": "https://nlp.cs.nyu.edu/gengo2011ws/",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      },
+      {
+        "id": "46316292",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第9回 Webブラウザの脆弱性とXSS,CSRF対策"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2011",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "243",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201102273833582131"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201102273833582131",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316291",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 最終回 JavaScriptで作るプログラミング言語の未来"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2011",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "246",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201102237076327530"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201102237076327530",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316290",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第11回 User JavaScriptで自分好みにブラウザをカスタマイズ"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2011",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "245",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201102240647150854"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201102240647150854",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316287",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第10回 XULRunnerで簡単!? 30分で作るWebブラウザ自作入門"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2011",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "244",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201102226717211861"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201102226717211861",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316302",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Twitter/iPhone/クラウド時代を生き抜くためのシステム基盤の[新]常識 スマートフォン 分散化 検索技術 仮想化 大規模化 第2章 これからのエンジニアに求められるスキル ポリモフィズム,LL,並列プログラミング...鍵はスピード"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "235",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002204186393047"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002204186393047",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316301",
+        "display": "disclosed",
+        "major_achievement": true,
+        "paper_title": {
+          "ja": "Twitter/iPhone/クラウド時代を生き抜くためのシステム基盤の[新]常識 スマートフォン 分散化 検索技術 仮想化 大規模化 第1章 今,ソフトウェア技術の世界で起きていること 高速化競争はCPUからJavaScriptエンジンへ"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "235",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002210538516144"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002210538516144",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316300",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第1回 HTML5最新動向とCanvas API"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "235",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002258225787158"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002258225787158",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316299",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第2回 JavaScriptで疑似マルチスレッド?非同期プログラミングとWeb Workers"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "236",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002279216602720"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002279216602720",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316298",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第3回~軽量なデータ交換フォーマット~JSON再入門"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "237",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002235881140225"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002235881140225",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316297",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第4回 WebブラウザのセキュリティモデルとJSONPによるマッシュアップ"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "238",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002213171574389"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002213171574389",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316296",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第5回 JavaScriptソースコードの圧縮，最適化，難読化，顔文字化 (^_^:？"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "239",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002287722492730"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002287722492730",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316295",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第6回 最新ECMAScript 5th Edition言語仕様と各WebブラウザのJavaScriptエンジンの実装状況"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "240",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002202216693471"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002202216693471",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316294",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第7回 JavaScriptオブジェクト指向プログラミング"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "241",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002235936588000"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002235936588000",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316293",
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Ajax/JavaScriptハッカー養成講座 第8回 JavaScriptパフォーマンスチューニング"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫良範"
+            }
+          ]
+        },
+        "publication_date": "2010",
+        "publication_name": {
+          "ja": "Software Design"
+        },
+        "number": "242",
+        "identifiers": {
+          "issn": [
+            "0916-6297"
+          ],
+          "j_global_id": [
+            "201002238408283930"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "j_global",
+            "@id": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201002238408283930",
+            "is_downloadable": false
+          }
+        ]
+      }
+    ],
+    "books_etc": [
+      {
+        "id": "54421557",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "バイナリファイル解析ハンズオン : ツールだけに頼らない実践力レベルアップ"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "大坪, 雄平"
+            },
+            {
+              "name": "碓井, 利宣"
+            },
+            {
+              "name": "黒米, 祐馬"
+            },
+            {
+              "name": "竹迫, 良範"
+            },
+            {
+              "name": "羽田, 大樹"
+            },
+            {
+              "name": "萬谷, 暢崇"
+            },
+            {
+              "name": "三村, 聡志"
+            },
+            {
+              "name": "大塚, 玲"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "科学情報出版"
+        },
+        "publication_date": "2026-02",
+        "total_page": "xv, 474p",
+        "languages": [
+          "jpn"
+        ],
+        "book_type": "textbook",
+        "identifiers": {
+          "isbn": [
+            "9784910558646"
+          ],
+          "cinii_nc_id": [
+            "BD14915760"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BD14915760",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://www.amazon.co.jp/dp/4910558640",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316143",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "ストレンジコード : 難解プログラミング言語を巡る不思議な旅"
+        },
+        "book_owner_role": "supervisor",
+        "authors": {
+          "ja": [
+            {
+              "name": "Kneusel Ronald T"
+            },
+            {
+              "name": "水野 貴明"
+            },
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "秀和システム"
+        },
+        "publication_date": "2024-02",
+        "total_page": "xxviii, 575p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BD05797186"
+          ],
+          "isbn": [
+            "9784798069746"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BD05797186",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46306183",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "サイバーセキュリティレッドチーム実践ガイド"
+        },
+        "book_owner_role": "joint_translation",
+        "authors": {
+          "ja": [
+            {
+              "name": "Kim Peter"
+            },
+            {
+              "name": "竹迫 良範"
+            },
+            {
+              "name": "廣田 一貴"
+            },
+            {
+              "name": "保要 隆明"
+            },
+            {
+              "name": "前田 優人"
+            },
+            {
+              "name": "三村 聡志"
+            },
+            {
+              "name": "美濃 圭佑"
+            },
+            {
+              "name": "八木橋 優"
+            },
+            {
+              "name": "渡部 裕"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "マイナビ出版"
+        },
+        "publication_date": "2019-01",
+        "total_page": "xix, 337p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB27679225"
+          ],
+          "isbn": [
+            "9784839967574"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB27679225",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46317521",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "セキュリティコンテストのためのCTF問題集"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "清水 祐太郎"
+            },
+            {
+              "name": "竹迫 良範"
+            },
+            {
+              "name": "新穂 隼人"
+            },
+            {
+              "name": "長谷川 千広"
+            },
+            {
+              "name": "広田 一貴"
+            },
+            {
+              "name": "保要 隆明"
+            },
+            {
+              "name": "美濃 圭佑"
+            },
+            {
+              "name": "三村 聡志"
+            },
+            {
+              "name": "森田 浩平"
+            },
+            {
+              "name": "八木橋 優"
+            },
+            {
+              "name": "渡部 裕"
+            },
+            {
+              "name": "SECCON実行委員会"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "マイナビ出版"
+        },
+        "publication_date": "2017-07",
+        "total_page": "viii, 231p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB24149553"
+          ],
+          "isbn": [
+            "9784839962135"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB24149553",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46306184",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "セキュリティコンテストチャレンジブック : CTFで学ぼう!情報を守るための戦い方"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "碓井 利宣"
+            },
+            {
+              "name": "竹迫 良範"
+            },
+            {
+              "name": "廣田 一貴"
+            },
+            {
+              "name": "保要 隆明"
+            },
+            {
+              "name": "前田 優人"
+            },
+            {
+              "name": "美濃 圭佑"
+            },
+            {
+              "name": "三村 聡志"
+            },
+            {
+              "name": "八木橋 優"
+            },
+            {
+              "name": "SECCON実行委員会"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "マイナビ出版"
+        },
+        "publication_date": "2015-09",
+        "total_page": "255p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB19639305"
+          ],
+          "isbn": [
+            "9784839956486"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB19639305",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316138",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "フロントエンド開発徹底攻略（Web+DB Pressプラスシリーズ）"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "cho45"
+            },
+            {
+              "name": "五十嵐 啓人"
+            },
+            {
+              "name": "伊野 亘輝"
+            },
+            {
+              "name": "須藤 耕平"
+            },
+            {
+              "name": "片山 育美"
+            },
+            {
+              "name": "池田 拓司"
+            },
+            {
+              "name": "高津戸 壮"
+            },
+            {
+              "name": "石本 光司"
+            },
+            {
+              "name": "竹迫 良範"
+            },
+            {
+              "name": "伊藤 直也"
+            },
+            {
+              "name": "若原 祥正"
+            },
+            {
+              "name": "沢渡 真雪"
+            }
+          ]
+        },
+        "book_owner_range": {
+          "ja": "特集5 安全・堅牢なWebサイトの作り方 HTML5時代に知っておきたい脅威と対策"
+        },
+        "publisher": {
+          "ja": "技術評論社"
+        },
+        "description": {
+          "ja": "HTML5とその関連技術が整備されつつあります。それにより実際にHTML5を利用したWebサービスも徐々に増えており，今後もより一層の普及が見込まれています。ブラウザ側でできることも増えましたが，それと同時に新しい脆弱性のリスクもまた生まれようとしています。単純なXSSやCSRF，SQLインジェクション脆弱性は10年以上前から対策が進んでいますが，HTML5の脆弱性に対してはまだ対策の知見が溜まっていない状況です。本特集ではHTML5時代に考えるべきセキュリティ脅威とその対策の最新状況を解説します。"
+        },
+        "publication_date": "2014-08",
+        "total_page": "188p",
+        "rep_page": "125-160",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB17353083"
+          ],
+          "isbn": [
+            "9784774166148"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB17353083",
+            "is_downloadable": false
+          },
+          {
+            "is_downloadable": false,
+            "@id": "https://gihyo.jp/book/2014/978-4-7741-6614-8",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46306187",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "0と1のコンピュータ世界バイナリで遊ぼう!"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "坂井 弘亮"
+            },
+            {
+              "name": "坂井 丈泰"
+            },
+            {
+              "name": "愛甲 健二"
+            },
+            {
+              "name": "竹迫 良範"
+            },
+            {
+              "name": "松田 和樹"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "マイナビ出版"
+        },
+        "publication_date": "2014-04",
+        "total_page": "xi, 243p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB15619452"
+          ],
+          "isbn": [
+            "9784839951023"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB15619452",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46306186",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "31バイトでつくるアセンブラプログラミング : アセンブラ短歌の世界"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "坂井 弘亮"
+            },
+            {
+              "name": "愛甲 健二"
+            },
+            {
+              "name": "松田 和樹"
+            },
+            {
+              "name": "坂井 丈泰"
+            },
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "マイナビ出版"
+        },
+        "publication_date": "2014-01",
+        "total_page": "viii, 262p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB16722581"
+          ],
+          "isbn": [
+            "9784839949464"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB16722581",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316135",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "ECMA-262 Edition5.1を読む : ECMAScript Standard"
+        },
+        "book_owner_role": "single_translation",
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "秀和システム"
+        },
+        "publication_date": "2013-10",
+        "total_page": "xxx, 384p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB14295592"
+          ],
+          "isbn": [
+            "9784798038926"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB14295592",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46322704",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "WEB+DB PRESS Vol.71 特集1 安全・堅牢なWebサイトの作り方"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            },
+            {
+              "name": "Jxck"
+            },
+            {
+              "name": "はまちや"
+            },
+            {
+              "name": "相澤 歩"
+            },
+            {
+              "name": "柴田 博志"
+            },
+            {
+              "name": "池田 尚史"
+            },
+            {
+              "name": "梅澤 雄一郎"
+            },
+            {
+              "name": "九岡 佑介"
+            },
+            {
+              "name": "近藤 宇智朗"
+            },
+            {
+              "name": "佐藤 鉄平"
+            },
+            {
+              "name": "mala"
+            },
+            {
+              "name": "川添 貴生"
+            },
+            {
+              "name": "じょさん"
+            },
+            {
+              "name": "後藤 秀宣"
+            },
+            {
+              "name": "藤原 俊一郎"
+            },
+            {
+              "name": "奥野 幹也"
+            },
+            {
+              "name": "堤 智代"
+            },
+            {
+              "name": "森田 創"
+            },
+            {
+              "name": "中島 聡"
+            },
+            {
+              "name": "A-Listers"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "技術評論社"
+        },
+        "publication_date": "2012-11",
+        "total_page": "200p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB27903464"
+          ],
+          "isbn": [
+            "9784774153209"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB27903464",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46306182",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "パターン認識と機械学習の学習"
+        },
+        "book_owner_role": "editor",
+        "authors": {
+          "ja": [
+            {
+              "name": "光成 滋生"
+            },
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "暗黒通信団"
+        },
+        "publication_date": "2012-07",
+        "total_page": "115p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB10654150"
+          ],
+          "isbn": [
+            "9784873101668"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB10654150",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46316153",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "スキル向上のためのHTML5テクニカルレビュー : Web標準の進化系(Web to Go)"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "慶応義塾大学SFC研究所 World Wide Web"
+            },
+            {
+              "name": "Consortium"
+            },
+            {
+              "name": "深見 嘉明"
+            },
+            {
+              "name": "外山 真"
+            },
+            {
+              "name": "池田 拓司"
+            },
+            {
+              "name": "小松 健作"
+            },
+            {
+              "name": "竹迫 良範"
+            },
+            {
+              "name": "浅野 紀予"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "リックテレコム"
+        },
+        "publication_date": "2012-03",
+        "total_page": "xii, 259p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB09174828"
+          ],
+          "isbn": [
+            "9784897978932"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB09174828",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46317368",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "情報化白書 2012 激動の時代の情報化"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "日本情報経済社会推進協会"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "翔泳社"
+        },
+        "publication_date": "2011-11",
+        "total_page": "xxv, 298p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BB07415093"
+          ],
+          "isbn": [
+            "9784798125121"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BB07415093",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46341917",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "ずばりわかる!Webプログラミング2.0 : Web API,Ajaxから最新フレームワークまで"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "日経ソフトウエア"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "日経BP社,日経BP出版センター (発売)"
+        },
+        "description": {
+          "ja": "Part1 正しいPerl/CGIの書き方 Webプログラミング初心者からの脱出の手引き\n\nCGIといえばPerl。そんな風にいわれていた時期もありました。レンタル・サーバーのCGIで手軽にPerlが使えたこともあり，ちょっとした掲示板のスクリプトやアクセス・カウンタなど，CGIプログラムの多くがPerlで書かれていました。このためPerlが爆発的に普及したのです。Perlは日本のインターネット黎明期を支えたプログラミング言語として，広くその名が知られています。その半面，Perlで書かれたプログラムの保守性に悩む声も聞かれるようになりました。事実，Perlのプログラミング経験が少ない人にとって，他人の書いたPerlプログラムは大変読みにくいものでした。それゆえ「Perlは汚いプログラミング言語だから駄目なんだ」と揶揄（やゆ）される場面も多くなりました。しかし，よく考えてみてください。「匿名掲示板に汚い書き込みが多いから，インターネット全体が悪だ」という主張をたまに見かけますが，はたしてそれは正しい指摘でしょうか。\n筆者は，今のPerlもそれと同じ状況にあるのではないかと考えます。日本語は，優れた文学作品を書くことにも使えるし，罵倒の言葉を浴びせることにも使えます。ツールや言語を正しく使うかどうかは，結局それを使う人の側の問題であることが多いのです。\n そこでこの記事では，昔の古いPerl/CGIプログラムの書き方を卒業して，Perlで今どきのWebプログラミングを身に付ける方法について解説したいと思います。まず，Perlの正しいコーディング・スタイルを解説し，次に，CGIの歴史を振り返りながら現在お勧めの書き方を紹介したいと思います。"
+        },
+        "publication_date": "2007-05",
+        "total_page": "186p",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "cinii_nc_id": [
+            "BA82129126"
+          ],
+          "isbn": [
+            "9784822228415"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BA82129126",
+            "is_downloadable": false
+          },
+          {
+            "is_downloadable": false,
+            "@id": "https://xtech.nikkei.com/it/article/COLUMN/20071011/284280/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46322663",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "まるごとPerl! Vol.1: Web 2.0をプログラミングしよう"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "小飼 弾"
+            },
+            {
+              "name": "宮川達彦"
+            },
+            {
+              "name": "伊藤直也"
+            },
+            {
+              "name": "川合孝典"
+            },
+            {
+              "name": "水野貴明"
+            },
+            {
+              "name": "加藤 敦"
+            },
+            {
+              "name": "石垣憲一"
+            },
+            {
+              "name": "栗原由樹"
+            },
+            {
+              "name": "まかまか"
+            },
+            {
+              "name": "池邉智洋"
+            },
+            {
+              "name": "ma.la"
+            },
+            {
+              "name": "竹迫良範"
+            },
+            {
+              "name": "ささだこういち"
+            },
+            {
+              "name": "可知豊"
+            },
+            {
+              "name": "秋山隆道"
+            },
+            {
+              "name": "久保元治"
+            },
+            {
+              "name": "滝澤隆史"
+            },
+            {
+              "name": "歌代和正"
+            }
+          ]
+        },
+        "book_owner_range": {
+          "ja": "特集2 最新のPerl 5.∞ ≒ Perl 6.0 を追いかける"
+        },
+        "publisher": {
+          "ja": "インプレス"
+        },
+        "description": {
+          "ja": "Perl と言えば CPAN や Pugs の成長に目を見張るものがありますが、Perl 5 の CORE の開発も進んでいます。まだ Perl 5.9.x を使ったことがない人がいれば、ぜひ開発途中の最新の Perl を触って Perl 5.10 の新しい世界を体験してみてください。Perl 6 のリリースまで待てない方もぜひ。"
+        },
+        "publication_date": "2006-09-11",
+        "total_page": "231",
+        "rep_page": "214-221",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "ean": [
+            "9784844322894"
+          ],
+          "cinii_nc_id": [
+            "BA78995950"
+          ],
+          "isbn": [
+            "4844322893"
+          ],
+          "asin": [
+            "4844322893"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BA78995950",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://www.amazon.co.jp/dp/4844322893?linkCode=osi&th=1&psc=1",
+            "label": "amazon"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51FB39GH11L._SL75_.jpg",
+            "label": "amazon_small_image"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51FB39GH11L._SL160_.jpg",
+            "label": "amazon_medium_image"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51FB39GH11L._SL500_.jpg",
+            "label": "amazon_large_image"
+          }
+        ]
+      },
+      {
+        "id": "46322592",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "LDAP Super Expert : 最新ディレクトリサービス活用情報"
+        },
+        "book_owner_role": "joint_work",
+        "authors": {
+          "ja": [
+            {
+              "name": "技術評論社"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "技術評論社"
+        },
+        "publication_date": "2006-04-11",
+        "total_page": "176",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "ean": [
+            "9784774127415"
+          ],
+          "cinii_nc_id": [
+            "BA76452273"
+          ],
+          "isbn": [
+            "4774127418"
+          ],
+          "asin": [
+            "4774127418"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BA76452273",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://www.amazon.co.jp/dp/4774127418?linkCode=osi&th=1&psc=1",
+            "label": "amazon"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/5109MF80NBL._SL75_.jpg",
+            "label": "amazon_small_image"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/5109MF80NBL._SL160_.jpg",
+            "label": "amazon_medium_image"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/5109MF80NBL._SL500_.jpg",
+            "label": "amazon_large_image"
+          }
+        ]
+      },
+      {
+        "id": "46322740",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "Perlクックブック 第2版 VOLUME 1"
+        },
+        "book_owner_role": "supervisor",
+        "authors": {
+          "ja": [
+            {
+              "name": "Shibuya Perl Mongers"
+            }
+          ]
+        },
+        "originators": {
+          "ja": [
+            {
+              "name": "Tom Christiansen"
+            },
+            {
+              "name": "Nathan Torkington"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "オライリージャパン"
+        },
+        "publication_date": "2004-09-01",
+        "total_page": "705",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "ean": [
+            "9784873112022"
+          ],
+          "cinii_nc_id": [
+            "BA68454240"
+          ],
+          "isbn": [
+            "4873112028"
+          ],
+          "asin": [
+            "4873112028"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BA68454240",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://www.amazon.co.jp/dp/4873112028?linkCode=osi&th=1&psc=1",
+            "label": "amazon"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51FHW5B8GQL._SL75_.jpg",
+            "label": "amazon_small_image"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51FHW5B8GQL._SL160_.jpg",
+            "label": "amazon_medium_image"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51FHW5B8GQL._SL500_.jpg",
+            "label": "amazon_large_image"
+          }
+        ]
+      },
+      {
+        "id": "46322723",
+        "display": "disclosed",
+        "major_achievement": false,
+        "book_title": {
+          "ja": "Perlクックブック 第2版 VOLUME 2"
+        },
+        "book_owner_role": "supervisor",
+        "authors": {
+          "ja": [
+            {
+              "name": "Shibuya Perl Mongers"
+            }
+          ]
+        },
+        "originators": {
+          "ja": [
+            {
+              "name": "Tom Christiansen"
+            },
+            {
+              "name": "Nathan Torkington"
+            }
+          ]
+        },
+        "publisher": {
+          "ja": "オライリージャパン"
+        },
+        "publication_date": "2004-09-01",
+        "total_page": "1130",
+        "languages": [
+          "jpn"
+        ],
+        "identifiers": {
+          "ean": [
+            "9784873112039"
+          ],
+          "cinii_nc_id": [
+            "BA68454240"
+          ],
+          "isbn": [
+            "4873112036"
+          ],
+          "asin": [
+            "4873112036"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_books",
+            "@id": "http://ci.nii.ac.jp/ncid/BA68454240",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://www.amazon.co.jp/dp/4873112036?linkCode=osi&th=1&psc=1",
+            "label": "amazon"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51X9DRSJ2GL._SL75_.jpg",
+            "label": "amazon_small_image"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51X9DRSJ2GL._SL160_.jpg",
+            "label": "amazon_medium_image"
+          },
+          {
+            "@id": "https://m.media-amazon.com/images/I/51X9DRSJ2GL._SL500_.jpg",
+            "label": "amazon_large_image"
+          }
+        ]
+      }
+    ],
+    "presentations": [
+      {
+        "id": "46323033",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "第14回データベース工学 特別講義"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "喜連川 優"
+            },
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "東京大学大学院 情報理工学系研究科"
+        },
+        "publication_date": "2020-07-14",
+        "invited": true,
+        "presentation_type": "public_discourse",
+        "see_also": [
+          {
+            "is_downloadable": false,
+            "@id": "https://catalog.he.u-tokyo.ac.jp/detail?code=4840-1005&year=2020",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46323078",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "科学・技術の創造プロセス【情報理工学院】特別講義"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "東京工業大学 情報理工学院"
+        },
+        "publication_date": "2020-07-07",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse",
+        "see_also": [
+          {
+            "is_downloadable": false,
+            "@id": "https://www.ocw.titech.ac.jp/index.php?module=General&action=T0300&JWC=202023935",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46322976",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "ICT産業における機械学習と自動ロボット技術の応用"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "東京大学大学院 経済学研究科 社内イノベーター特論「ICTと産業」"
+        },
+        "publication_date": "2020-05-26",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse"
+      },
+      {
+        "id": "50524113",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "IoTプロダクトの品質とセキュリティテスト、未知の脅威に対応する開発体制とは"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "＠IT ソフトウェア品質向上セミナー 2019 冬～不確実性が高まるDX時代のソフトウェアテスト／品質保証はどうあるべきか"
+        },
+        "publication_date": "2019-11-19",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse",
+        "promoter": {
+          "ja": "＠IT編集部"
+        },
+        "location": {
+          "ja": "富士ソフト アキバプラザ"
+        },
+        "address_country": "JPN",
+        "description": {
+          "ja": "IoT機器で「できてはいけないこと、想定外のことができてしまう」という状況を防ぐために、どのような体制や取り組みが必要かを紹介"
+        },
+        "see_also": [
+          {
+            "is_downloadable": false,
+            "@id": "https://atmarkit.itmedia.co.jp/ait/articles/1912/19/news005.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46323185",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "企業連携プログラム「連携講座２」セキュリティとハッキング"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "立命館大学 情報理工学部 情報システム学科 企業連携講座"
+        },
+        "publication_date": "2015-12-25",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse"
+      },
+      {
+        "id": "46342697",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Backdooring MS Office documents with secret master keys"
+        },
+        "event": {
+          "ja": "SECUINSIDE conference 2015"
+        },
+        "publication_date": "2015-07-16",
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "oral_presentation",
+        "address_country": "KOR",
+        "description": {
+          "ja": "Recent MS Office documents are normally encrypted very strongly, making them difficult to brute force. However, there are techniques an attacker can use to secretly backdoor these encrypted documents to make them trivial to decrypt. Cloud environments may be more dangerous than thought as it is not possible for users to confirm the security of their encryption and it would be easy for cloud providers (or advanced attackers with access to those cloud providers) to backdoor encryption in undetectable ways. I believe that this is a serious problem that the security industry needs to consider."
+        },
+        "is_international_presentation": true,
+        "see_also": [
+          {
+            "is_downloadable": true,
+            "@id": "https://web.archive.org/web/20160327092704/http://secuinside.com/archive/2015/2015-1-9.pdf",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46322941",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "高専生が知っておきたいサイボウズの決断"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "第3回 高専プロコン連携シンポジウム2015"
+        },
+        "publication_date": "2015-04-24",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "東京工業高等専門学校"
+        },
+        "address_country": "JPN",
+        "description": {
+          "ja": "グループウェアで知られているサイボウズでは、クラウドの波を予測し、２０１１年から大幅な業態変換を行いました。クラウド化に対応するためには多額の投資が必要です．なぜサイボウズは決断できたのか，そこで出会ったものは何か，これから何が求められるかを解説していただきます．"
+        },
+        "see_also": [
+          {
+            "is_downloadable": false,
+            "@id": "https://togetter.com/li/812334",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46339427",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "サイバーセキュリティ分野における人材育成"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "警察大学校 サイバーセキュリティ対策研究・研修センター サイバー犯罪対策応用専科"
+        },
+        "from_event_date": "2014",
+        "to_event_date": "2015",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse",
+        "address_country": "JPN"
+      },
+      {
+        "id": "46323184",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "企業連携プログラム「連携講座２」機械学習とビッグデータ"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "立命館大学 情報理工学部 知能情報学科 企業連携講座"
+        },
+        "publication_date": "2014-06",
+        "from_event_date": "2014-06-06",
+        "to_event_date": "2014-06-13",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse"
+      },
+      {
+        "id": "46342673",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Secure Escaping method for the age of HTML 5",
+          "en": "Secure Escaping method for the age of HTML 5"
+        },
+        "event": {
+          "ja": "OWASP AppSec APAC 2014"
+        },
+        "publication_date": "2014-03-20",
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "oral_presentation",
+        "description": {
+          "ja": "HTML5 Syntaxの登場と普及によって現実的解決策となったコンテキスト依存の自動エスケープ手法について紹介する。\n\nXSSは、OWASP Top 10で常に指摘されている脅威である。従来に比べDOM based XSSなど新たな脅威も検出されている。\nHTMLとJavaScriptとCSSが混在する現代のWebアプリではすべての出力箇所においてコンテキストに応じた適切なエスケープ処理を開発者が間違いなく行なう必要がある。\nたとえば、HTMLテンプレート内で以下のx1～x7を出力するときは、それぞれ異なるエスケープを行なう必要があるが、人間は間違いを犯すもので、ケアレスミスも起きやすい。\n\n<a href=\"\"{ { x1 } }\"\" onmouseover=\"\"{ { x2 } }\"\">{ { x3 } }</a>\n<script>\n var x = '{ { x4 } }';\n var y = { { x5 } };\n</script>\n<style>\n body { background:url(/path?q={ { x6 } }); }\n div { font-family: \"\"{ { x7 } }\"\"; }\n</style>\n\n本発表では、先進的なWebアプリケーションフレームワークで近年採用が進んでいる「Contextual auto-escape」について詳細を解説する。本手法が実用段階になった背景にはHTML5 SyntaxとECMA-262の仕様策定により、各ブラウザのHTMLパーサの挙動やJavaScriptの文法の違いがなくなり、サーバサイドでHTMLのコンテキストを安定的に解析できることになったことが大きい。Googleの開発するClosureTemplatesやAngularJSなどではこれらの手法が実際に応用されており、エスケープのミスが起きにくいシステムの構築方法とその限界点についても考察する。",
+          "en": "I will explain the automatic escape method that became a realistic solution to context dependence with the introduction and promulgation of HTML5 Syntax.\n\nXSS is a threat consistently listed in the OWASP Top 10. Compared to the past, DOM based XSS and other new threats have been detected. With current web applications and the mixture of HTML, JavaScript and CSS, it is necessary for developers to deal with context-appropriate escape processing for all outputs. \nFor instance, if you output x1 to x7 using the following HTML template, although it is necessary to conduct various different escapes, human error can easily lead to careless mistakes.\n\n<a href=\"\"{ { x1 } }\"\" onmouseover=\"\"{ { x2 } }\"\">{ { x3 } }</a>\n<script>\n var x = '{ { x4 } }';\n var y = { { x5 } };\n</script>\n<style>\n body { background:url(/path?q={ { x6 } }); }\n div { font-family: \"\"{ { x7 } }\"\"; }\n</style>\n\nThis presentation will explain the details of “contextual auto-escape”, an advanced application framework that in recent years is being implemented more and more. The background that lead to this method actually being used is the settling of specifications for HTML5 Syntax and ECMA-262 which lead to the elimination of JavaScript synstax differences and HTML Parser behavior as well as the stable parsing of HTML context on the server side. This method is applied in the Closure templates and Angular JS developed by Google and is being studied as the threshold for methods of developing systems where escape errors become less likely."
+        },
+        "see_also": [
+          {
+            "is_downloadable": false,
+            "@id": "https://owaspappsecapac2014.sched.com/event/1bskEfA/html5-daelh-secure-escaping-method-for-the-age-of-html-5",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46323189",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "プログラミング言語の変遷と技術トレンド"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "産業技術大学院大学 IT特論（第4学期・正規科目）"
+        },
+        "publication_date": "2013-12-04",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse",
+        "description": {
+          "ja": "機械語、FORTRAN、COBOL、BASIC、C、C++、Pascal、Java、Perl、Ruby、Python、JavaScript、PHPなど数々のプログラミング言語が登場してきた背景とITシステム調達における注意事項について整理する。また、手続き型、構造化、オブジェクト指向、排他制御、マルチスレッド、イベント駆動、関数型プログラミングなどの技術トレンドがどのように生まれ、現実のITシステムの開発の現場でどのように導入されたのか紹介する。"
+        },
+        "see_also": [
+          {
+            "is_downloadable": false,
+            "@id": "https://www.facebook.com/aiit.ac.jp/posts/529311707154586/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "50353136",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "機械学習が企業で役立っている分野"
+        },
+        "event": {
+          "ja": "広島市立大学 情報科学研究科 知能工学概論"
+        },
+        "publication_date": "2012",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse"
+      },
+      {
+        "id": "46339668",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Disassemble Flash Lite 3.0 SWF File"
+        },
+        "event": {
+          "ja": "HITCON 2011 Hacks in Taiwan Conference"
+        },
+        "publication_date": "2011-07-23",
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "oral_presentation",
+        "address_country": "TWN",
+        "description": {
+          "ja": "How to protect your ActionScript source code."
+        },
+        "is_international_presentation": true,
+        "see_also": [
+          {
+            "is_downloadable": false,
+            "@id": "https://hitcon.org/hit2011/en/session.html#s010",
+            "label": "url"
+          },
+          {
+            "is_downloadable": true,
+            "@id": "https://hitcon.org/2011/downloads/10_FlashLite.pdf",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46323084",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Polyglotプログラミング"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "竹迫 良範"
+            }
+          ]
+        },
+        "event": {
+          "ja": "奈良先端科学技術大学院大学 情報科学研究科・ゼミナール講演"
+        },
+        "publication_date": "2009-06-26",
+        "invited": true,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "public_discourse",
+        "description": {
+          "ja": "Polyglotとは複数の言語処理系で実行できる一つのプログラムのことです。例えば print\"Hello \",0?\"Ruby\":\"Perl\",\"!\\n\" の1行プログラムは PerlとRubyでそれぞれ異なる出力結果を返します。これは各言語における真偽値の扱い方の違いを利用しています。 C/C++、Perl、Ruby、Python、PHP、JavaScript、Shell、BAT、x86など... 世の中にはたくさんのプログラミング言語が存在します。学生のうちにどんなプログラミング言語を勉強すれば将来に役立つのか、いくつかの Polyglotを読み解きながらセキュリティ・Web業界への応用を考察します"
+        },
+        "see_also": [
+          {
+            "is_downloadable": false,
+            "@id": "https://library.naist.jp/opac/volume/61971",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46342724",
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "mod_perl における C10K Problem",
+          "en": "mod_perl C10K Problem"
+        },
+        "event": {
+          "ja": "Shibuya.m Technical Talks #5"
+        },
+        "publication_date": "2005-10-18",
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "oral_presentation",
+        "address_country": "JPN",
+        "description": {
+          "ja": "大規模 Web アプリケーションを mod_perl で構築した事例をもとに10,000クライアント同時接続問題 (C10K problem) の技術的解説とオープンソースによる実践ソリューションを紹介する。\nキーワード: MaxClients、KeepAlive、Reverse Proxy、負荷分散。"
+        },
+        "see_also": [
+          {
+            "is_downloadable": true,
+            "@id": "http://shibuya.pm.org/slides/200310/takesako.ppt",
+            "label": "url"
+          },
+          {
+            "is_downloadable": false,
+            "@id": "http://shibuya.pm.org/blosxom/techtalks/techtalks_200310.html",
+            "label": "url"
+          }
+        ]
+      }
+    ],
+    "teaching_experience": [
+      {
+        "id": "55063523",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "デザイン・エンジニアリング実践"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2026-10",
+        "to_date": "9999"
+      },
+      {
+        "id": "52256615",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "コンピュータアーキテクチャ"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2026-04",
+        "to_date": "9999"
+      },
+      {
+        "id": "52256613",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "デザイン・エンジニアリング演習"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2026-04",
+        "to_date": "9999"
+      },
+      {
+        "id": "52256604",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "WebプログラミングⅡ"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2026-04",
+        "to_date": "9999"
+      },
+      {
+        "id": "49107650",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "応用プログラミング"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2025-04",
+        "to_date": "9999"
+      },
+      {
+        "id": "55063516",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "プログラミング演習Ⅱ"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2024-10",
+        "to_date": "9999"
+      },
+      {
+        "id": "49107646",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "プログラミング演習Ⅰ"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2024-10",
+        "to_date": "9999"
+      },
+      {
+        "id": "46307030",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "情報セキュリティ特別演習 I",
+          "en": "Information Security Special Exercises I"
+        },
+        "institution_name": {
+          "ja": "東京都立産業技術高等専門学校",
+          "en": "Tokyo Metropolitan College of Industrial Technology"
+        },
+        "from_date": "2019-04",
+        "to_date": "9999"
+      },
+      {
+        "id": "49107648",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "基礎プログラミングⅡ"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2024-10",
+        "to_date": "2026-03"
+      },
+      {
+        "id": "49107644",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "情報工学基礎"
+        },
+        "institution_name": {
+          "ja": "神山まるごと高等専門学校"
+        },
+        "from_date": "2024-10",
+        "to_date": "2026-03"
+      },
+      {
+        "id": "46306980",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "セキュアプログラミング特論",
+          "en": "Advanced Secure Programming"
+        },
+        "institution_name": {
+          "ja": "東京都立産業技術大学院大学",
+          "en": "Advanced Institute of Industrial Technology"
+        },
+        "from_date": "2020-10",
+        "to_date": "2021-03"
+      },
+      {
+        "id": "46322906",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "ネットワーク工学演習",
+          "en": "Network engineering exercises"
+        },
+        "institution_name": {
+          "ja": "高知工業高等専門学校",
+          "en": "National Institute of Technology, Kochi College"
+        },
+        "from_date": "2015-10",
+        "to_date": "2018-12"
+      },
+      {
+        "id": "46323205",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "情報通信特別講義"
+        },
+        "institution_name": {
+          "ja": "首都大学東京 システムデザイン学部"
+        },
+        "from_date": "2016-09",
+        "to_date": "2017-09",
+        "description": {
+          "ja": "首都大学東京 システムデザイン学部 情報通信システムコース\n情報通信特別講義「IT業界における機械学習と自動ロボット技術」"
+        }
+      },
+      {
+        "id": "46332220",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "学び方のデザイン"
+        },
+        "institution_name": {
+          "ja": "京都大学サマーデザインスクール"
+        },
+        "from_date": "2014-09",
+        "description": {
+          "ja": "■実施者\n西尾 泰和（サイボウズ・ラボ株式会社）\n竹迫 良範（サイボウズ・ラボ株式会社）\n\n■課題内容\n変化の激しい現代の社会では，環境に適応するために常に「学ぶ」ことが必要です．しかし，学校での学びと違い，環境に適応するための学びは「教科書に正解が書いてある」ものではありません． 一体どうやって学べばよいのでしょうか？\nみなさんは「学び」という言葉から「一人で机に向かって教科書の問題を解く」というイメージを連想するかもしれません． しかし教科書のない学びでは「盲点に気づく」ことが重要です．「あなたの物の見方」では見落としてしまっているものがあります．それが盲点です． 他者とのコミュニケーションで，別の物の見方を知り，自分の「まだ学んでいないもの」に気づくこと，これが学びの第一歩です．\n本ワークショップの目的は，参加者各個人が自分の学び方を振り返り，問題点と盲点を見つけ，改善案を考案すること，つまり「学び方のデザイン」です．そのため， まず最初の一歩として，参加者の皆さんが以下の3点を組み合わせ，繰り返すことで自分自身の盲点に気づくことを目指します．\n\n・ 参加者が自分自身の過去の学び方を振り返り，解決すべき問題が何であるかを考える\n・ 認知心理学・脳科学・科学哲学などの研究が提供する知見を学ぶことで視野を広げる\n・ 思考を書き出し，バックグラウンドの異なる他の参加者と共有することで，盲点に気づく\n\nその後，得られた盲点の気付きを元に，各個人が自分の学び方をどうすれば改善できるかを考え，成果報告会で発表します．\n\n■教育目標\nまず，以下の3点を組み合わせ，繰り返す．\n\n・ 参加者が自分自身の過去の学び方を振り返り，解決すべき問題が何であるかについて考える\n・ 認知心理学・脳科学・科学哲学などの研究が提供する知見を学ぶことで視野を広げる\n・ 思考の過程を書き出し，バックグラウンドの異なる他の参加者と共有することで，盲点に気づく\n\nその後，盲点の気づきを元に，各個人の学び方の改善方法を考える．\nこの一連の流れを通じて，抽象物をデザインする方法を体験し，デザイン能力を身につける．\n\n■デザイン理論\n参考文献は以下の通り．講義形式で下記の理論を学習する．\n・ 川喜田二郎のKJ法・中山正和のNM法\n・ 野中郁次郎のSECIモデル\n・ トーマス・H・ダベンポート, ローレンス・プルサック “ワーキング・ナレッジ 「知」を活かす経営”\n・ C・オットー・シャーマー \"U理論\"\n・ Dave Gray, et. al. “ゲームストーミング 会議，チーム，プロジェクトを成功へと導く87のゲーム”"
+        },
+        "address_country": "JPN",
+        "see_also": [
+          {
+            "@id": "http://nhiro.org/kuds2014/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46332080",
+        "display": "disclosed",
+        "major_achievement": false,
+        "subject_name": {
+          "ja": "チームワークのデザイン"
+        },
+        "institution_name": {
+          "ja": "京都大学サマーデザインスクール"
+        },
+        "from_date": "2013-09",
+        "description": {
+          "ja": "■実施者\n西尾 泰和（サイボウズ・ラボ株式会社）\n竹迫 良範（サイボウズ・ラボ株式会社）\n\n■教育目標\nバックグラウンドの異なる参加者とともに、過去の研究が提供する視座を学び、また、ブレインストーミング、KJ法による断片的情報の構造化、取捨選択、 プレゼンテーションという一連の流れを経験することで、チームとして成果を出す方法論と、それを状況に合わせてデザインすることができる能力を身につける。\n\n■一日目\n座学\n・ オリエンテーション\n・ このプロジェクトの目的の確認\n・ 「理想、現実、ギャップ、解決方法」のフレームワーク\n・ 「書いてから考えよう」(貼り出し法)\n・ 「断片的情報の構造化」(KJ法の生まれた経緯、方法)\n・ 「外部の知識を取り入れる」（ゲートキーパー、組織の吸収能力）\n・ 「モチベーションをかきたてるには？」（マクレランドの欲求理論）\n・ 「言語化されていない知識」（暗黙知の次元、SECIモデル）\n・ 「知識の正しさ」（プラグマティズムの生まれた経緯）\n演習\n・ アイスブレーキング（共通点探しゲーム）\n・ タイムトライアルアイデア書き出し演習(貼り出し法)\n・ KJ法A型、KJ法B型\n\n■ニ日目\n座学\n・ 「実現可能性について」\n・ 「実行に必要なリソースについて」\n・ 「効果の測定について」\n演習\n・ 提案のタイムトライアルアイデア書き出し(貼り出し法)\n・ ディスカッション、ブレインストーミング、KJ法A型\n・ KJ法B型で提案文章にまとめる\n\n■三日目\n演習\n・ プレゼンテーション実践\n・ 「どうすればより伝わりやすくなるか」についてディスカッション\n・ 発表資料のブラッシュアップ"
+        },
+        "address_country": "JPN",
+        "see_also": [
+          {
+            "@id": "http://www.design.kyoto-u.ac.jp/summer-school2013/ja/01_takesako.html",
+            "label": "url"
+          }
+        ]
+      }
+    ],
+    "association_memberships": [
+      {
+        "id": "46272769",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_society_name": {
+          "ja": "情報処理学会",
+          "en": "Information Processing Society of Japan"
+        },
+        "from_date": "2021-04",
+        "to_date": "9999",
+        "see_also": [
+          {
+            "@id": "https://www.ipsj.or.jp/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46272804",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_society_name": {
+          "ja": "ACM SIGMOD日本支部",
+          "en": "Japan Association for Computing Machinery Special Interest Group on Management of Data"
+        },
+        "from_date": "2006-11",
+        "to_date": "9999",
+        "see_also": [
+          {
+            "@id": "http://www.sigmodj.org/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46272780",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_society_name": {
+          "ja": "日本データベース学会",
+          "en": "The Database Society of Japan"
+        },
+        "from_date": "2006-11",
+        "to_date": "9999",
+        "see_also": [
+          {
+            "@id": "https://dbsj.org/",
+            "label": "url"
+          }
+        ]
+      }
+    ],
+    "works": [
+      {
+        "id": "55062093",
+        "display": "disclosed",
+        "major_achievement": false,
+        "work_title": {
+          "ja": "PerlOS"
+        },
+        "work_type": "software",
+        "from_date": "2026-09-26",
+        "to_date": "9999",
+        "description": {
+          "ja": "組み込み向けPerl言語処理系「microperl」を自作OSに組み込み、起動するとPerlシェルが使える「PerlOS」を構築した。\n\nまずQEMU上で、C言語数十行の最小OSを作成し、printfすら存在しないBare Metal環境のため、文字出力やmallocなどの簡易libcも自作し、その上でmicroperlを動作させた。さらにXSUBを組み込み、PerlからメモリマップドI/Oを直接操作できる仕組みを実装した。これにより、UARTによる文字出力やGPIO制御など、通常はC言語で記述するデバイスドライバの処理までPerlで記述できるようにした。\n\n最終的にはRaspberry Pi Pico 2の実機で動作させた。RP2350のCortex-M33に合わせ、Perlの数値型をdoubleからハードウェアFPUで処理できるfloatへ変更し、限られたRAMでも動作するようmallocの省メモリ化も行った。\n\n普段はOSが提供している機能を一つずつ自分の手で作り、Perl処理系までBare Metal環境に載せることで、コンピュータの内部で何が起きているのかを手触り感を持って体験できる。"
+        },
+        "see_also": [
+          {
+            "@id": "https://github.com/takesako/perlos",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      },
+      {
+        "id": "55062154",
+        "display": "disclosed",
+        "major_achievement": false,
+        "work_title": {
+          "ja": "alpine-mini",
+          "en": "alpine-mini"
+        },
+        "work_type": "software",
+        "from_date": "2026-08-01",
+        "to_date": "9999",
+        "description": {
+          "ja": "最小構成の Alpine Linux を QEMU 上で起動するためのスクリプトです。\n小さな initramfs から起動し、読み取り専用の Alpine ユーザーランド root.squashfs に、書き込み可能な overlay.qcow2 を OverlayFS として重ねます。 演習・検証用途を想定し、構成を単純に保ちながら、パッケージ追加、永続化、 ホストとのファイル共有、USB パススルーを利用できるようにしています。",
+          "en": "A tiny Alpine Linux environment for QEMU with a minimal initramfs, a read-only SquashFS userland, a persistent OverlayFS, swap, and VVFAT host sharing."
+        },
+        "see_also": [
+          {
+            "@id": "https://github.com/takesako/alpine-mini",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      },
+      {
+        "id": "55062202",
+        "display": "disclosed",
+        "major_achievement": false,
+        "work_title": {
+          "ja": "99行で作るOS自作"
+        },
+        "work_type": "software",
+        "from_date": "2026-06-25",
+        "to_date": "9999",
+        "description": {
+          "ja": "普段書いているC言語のプログラムで疑問に思ったことはないでしょうか？\n\n#include <stdio.h>で使われる標準ライブラリの実体は、どこにあるのか？\nmain関数が呼ばれるまで、誰がどんなことをしているのか？\nprintf関数は、どうやって文字を画面に出しているのか？\nRISC-VというCPU向けの小さなOSを作り、QEMU上で実際にOSを起動して最初のプログラムを実行します。入力待ち、タイマー待ち、終了処理を実装して、最低限のOSを完成させます。"
+        },
+        "see_also": [
+          {
+            "@id": "https://github.com/takesako/os99",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      },
+      {
+        "id": "46342466",
+        "display": "disclosed",
+        "major_achievement": false,
+        "work_title": {
+          "ja": "alpine-packer"
+        },
+        "work_type": "software",
+        "from_date": "2023-07-18",
+        "to_date": "9999",
+        "location": {
+          "ja": "Vagrant Cloud boxes"
+        },
+        "description": {
+          "ja": "alpine-packer is the packer build script for making Alpine Linux boxes (x86_64/aarch64) by virtualbox-iso, vmware-iso."
+        },
+        "see_also": [
+          {
+            "@id": "https://github.com/takesako/alpine-packer",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46342807",
+        "display": "disclosed",
+        "major_achievement": false,
+        "work_title": {
+          "ja": "Acme::MineChan",
+          "en": "Acme::MineChan"
+        },
+        "work_type": "software",
+        "from_date": "2011-10-15",
+        "to_date": "9999",
+        "location": {
+          "ja": "YAPC::Asia Tokyo 2011"
+        },
+        "description": {
+          "ja": "Win32::GuiTest や Win32::Screenshot などのモジュールを利用して、Windows上で動作するゲームを自動でプレイするPerlプログラム",
+          "en": "the Perl bot program which plays automatically games on Windows using some modules such as Win32::GuiTest and Win32::Screenshot."
+        },
+        "see_also": [
+          {
+            "@id": "https://yapcasia.org/2011/talk/32.html",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46341857",
+        "display": "disclosed",
+        "major_achievement": false,
+        "work_title": {
+          "ja": "ppencode",
+          "en": "ppencode"
+        },
+        "work_type": "software",
+        "from_date": "2005-08-27",
+        "to_date": "9999",
+        "location": {
+          "ja": "Lightweight Language Day and Night",
+          "en": "Lightweight Language Day and Night"
+        },
+        "description": {
+          "ja": "ppencode is a subset of Perl who restricts source code to have only Perl keywords, defined by Yoshino TAKESAKO in 2005, a Perl program to generate a ppencode program that outputs a given string or an encoding method to represent a text with ppencode program written by Yoshino TAKESAKO in 2005.",
+          "en": "ppencode is a subset of Perl who restricts source code to have only Perl keywords, defined by Yoshino TAKESAKO in 2005, a Perl program to generate a ppencode program that outputs a given string or an encoding method to represent a text with ppencode program written by Yoshino TAKESAKO in 2005."
+        },
+        "see_also": [
+          {
+            "@id": "https://esolangs.org/wiki/Ppencode",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      },
+      {
+        "id": "46342835",
+        "display": "disclosed",
+        "major_achievement": false,
+        "work_title": {
+          "ja": "Namazu for Win32"
+        },
+        "work_type": "software",
+        "from_date": "2000",
+        "to_date": "2005",
+        "location": {
+          "ja": "Namazu Project"
+        },
+        "description": {
+          "ja": "Namazu for Win32バージョン2.0.6～2.0.14まで竹迫がメンテナンスを担当。\nUNIXベースに開発が進められてきた全文検索システム Namazu をWindows95/98/Me/NT/2000/XP/2003 Server/Vista/7 でも動くようにしたものです。Namazu は Version 2.0 から Namazu Project による共同開発と言う形になりました。"
+        },
+        "see_also": [
+          {
+            "@id": "http://www.namazu.org/windows/",
+            "label": "url",
+            "is_downloadable": true
+          },
+          {
+            "@id": "http://www.namazu.org/ml/namazu-win32-users-ja/msg00904.html",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      }
+    ],
+    "media_coverage": [
+      {
+        "id": "55663795",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "金融犯罪被害を防ぐアプリ 神山まるごと高専が開発へ"
+        },
+        "publisher": {
+          "ja": "読売新聞"
+        },
+        "publication_date": "2026-12-15",
+        "media_coverage_type": "paper",
+        "description": {
+          "ja": "神山まるごと高専（神山町）の学生が、三菱ＵＦＪ銀行（東京）、県警と協力し、特殊詐欺など金融犯罪の被害を防ぐ啓発アプリを開発する。３年生の一部がアプリを作り、審査に合格したものは今年度中に一般に使ってもらえるようにする。\n\n 若い世代にも広がっている詐欺被害を防ごうと、同行が高専と県警に協力を依頼した。高専の３年生は例年「応用プログラミング」の授業でスマートフォン向けアプリを開発しており、今年は金融犯罪防止のアプリを開発することにした。\n\n ３日には銀行と県警の講師による特別授業があり、３年生約４０人が金融犯罪の特徴や対策を学んだ。銀行の担当者は、特殊詐欺の手口のうち「ニセ警察詐欺」の被害者は３０歳代が最多（２０２５年）だったと紹介。ＳＮＳを通じた口座売買などで、金融犯罪に加担する可能性があると注意も促した。\n\n 県警の担当者は、ＳＮＳで表示されるもうけ話を取り上げ、著名人をかたるアカウントへの注意や、ダイレクトメッセージなどで接触してくるケースが増えていることを説明した。\n\n 授業を受けた学生の約半数がアプリ作りに参加する。特殊詐欺の手口は、家族になりすます「オレオレ詐欺」やマッチングアプリなどを通じて知り合った相手に恋愛感情を抱かせて金銭をだまし取る「ＳＮＳ型ロマンス詐欺」など多様化しており、学生たちは手口別に狙われやすい年代にインタビューをするなどし、アプリの開発に生かすという。来年１月には完成させ、銀行のホームページで紹介する。\n\n 授業を受けた女子学生（１８）は、ＳＮＳで商品購入を巡って代金をだまし取られた経験がある。「若い人でも感情を揺さぶられるとだまされる。少しでも被害者を減らせるようなアプリを作りたい」と意気込んだ。\n\n 県警生活安全企画課の行天康平・課長補佐は「若い人にも自分のこととして捉えてもらい、連携して対策のヒントを得ていきたい」と述べ、同行の鈴木大輔・国内金融犯罪対策室次長は「アプリには学生らしいアイデアを詰め込んでほしい」と期待を寄せた。"
+        },
+        "see_also": [
+          {
+            "@id": "https://www.yomiuri.co.jp/local/tokushima/news/20261214-GYTNT00070/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "55663790",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "実践で学ぶ！ネットワークの仕組み"
+        },
+        "publisher": {
+          "ja": "テレビトクシマ"
+        },
+        "event": {
+          "ja": "ステップ"
+        },
+        "publication_date": "2026-12-09",
+        "media_coverage_type": "media_report",
+        "description": {
+          "ja": "昨今、話題となっているサイバー攻撃や通信障害に対応すべく、\n学生たちがインターネットの基礎を体験的に学びました。"
+        },
+        "see_also": [
+          {
+            "@id": "https://www.youtube.com/watch?v=OYE6kjqL3IY",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "55663802",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "金融犯罪防ぐスマホアプリ開発へ 神山まるごと高専で出前授業"
+        },
+        "publisher": {
+          "ja": "四国放送"
+        },
+        "event": {
+          "ja": "JRT NEWS"
+        },
+        "publication_date": "2026-12-03",
+        "media_coverage_type": "media_report",
+        "description": {
+          "ja": "金融犯罪を防ぐスマートフォンアプリの開発に向けて、神山町の神山まるごと高専で12月3日、警察と銀行による出前授業が行われました。\n\n授業に参加しているのは、神山まるごと高専の3年生39人です。\n\nこの授業は、学生が身につけたプログラミングの技術を使ってスマートフォンアプリを開発し、金融犯罪の解決につなげようと行われています。\n\n3日は、三菱UFJ銀行の担当者が「フィッシング」と「口座売買」の手口を説明、続いて県警生活安全企画課の担当者が「ニセ警察詐欺」の被害事例を紹介しました。\n\n（県警生活安全企画課・行天康平 課長補佐）\n「99.1％、電話から始まっています」\n「あなた名義の携帯電話とか、口座犯罪に使われていますよ。このままだと、あなた逮捕されますよ」\n「出頭を促される、東京行けない、じゃあLINEでテレビ電話しようみたいな流れで、LINEに誘導される」\n\n県内では、2026年1月から10月末までに特殊詐欺が146件確認されていて、被害総額は約10億7773万円にのぼっています。\n\nそのうち、ニセ警察詐欺が45件、約4億8566万円と最も多くなっています。\n\n（神山まるごと高専3年生）\n「好きなアイドルグループのグッズを買う際、代わりに現場で購入してもらう（約束をした）時」\n「実は買ってなくて、だまされた経験があったので、若い人にも危険性が分かる、届くようなアプリにしたい」\n「少しでも私みたいな人が減ったらいいなと」\n\n（三菱UFJ銀行 国内金融犯罪対策室・鈴木大輔 次長）\n「学生の目線でアプリの開発に、自分らしい発想で取り組んでいただくことで、学生さん同士でも広がるでしょうし」\n「社会の課題解決に繋がってくと思うので、期待しています」\n\n学生らは今後、AIを活用してチームでアプリを開発。\n\n12月、完成させる予定だということです。"
+        },
+        "see_also": [
+          {
+            "@id": "https://news.ntv.co.jp/n/jrt/category/society/jrc081a62488cd4a528587e2de8d3fa8fd",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "55109948",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "横浜国立大学、サイバーセキュリティの新拠点「SPIRAL」設立。大学発の国産サイバーインテリジェンス提供"
+        },
+        "publisher": {
+          "ja": "インプレス"
+        },
+        "event": {
+          "ja": "INTERNET Watch"
+        },
+        "publication_date": "2026-10-01",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "横浜国立大学は10月1日、サイバーセキュリティに関する研究・教育・実践を一体的に推進する「サイバーセキュリティ実践教育研究センター」（SPIRAL：Center for SecurityPractice, Intelligence, Research, and Advanced Learning）」を設立した。吉岡克成教授がセンター長に就任し、84名の研究者・実務者が参画する。\n\nSPIRALは、実際のサイバー空間における攻撃の実態を観測・分析し続けて収集してきた実データを基盤に、未知の脅威の発見、攻撃手法の分析・予測、対策技術の開発につなげ、大学発の国産サイバーインテリジェンスとして社会に提供することを目指す。\n\n同大学の研究者のほか、国立研究開発法人情報通信研究機構（NICT）、国立研究開発法人産業技術総合研究所（産総研）などの公的研究機関や民間企業に所属する国内外の研究者、セキュリティ専門家、実務者など総勢84名が参画。「サイバーセキュリティ研究実践ラボ」「次世代暗号ラボ」「先進実践教育ラボ」「社会共創ラボ」の4つのラボを中心に活動する。\n\n先進実践教育ラボ ：CyAPEX Lab サイエイペックスラボ\n(Cybersecurity Advanced Practical Education and eXpertise Lab)\n最先端の研究成果を活用した実践的な学習と、学内外の知見を融合した教育課程を通じて、高度な知識と実践力を備えたサイバーセキュリティ人材の育成を推進します。産学連携、サイバー演習、CTF（Capture The Flag）などを通じた人材育成に長年取り組んできた第一線のリーダーにも参画いただき、実践の現場で求められる知識・技術・判断力を身につけるための人材育成を追求します。"
+        },
+        "see_also": [
+          {
+            "@id": "https://internet.watch.impress.co.jp/docs/news/2144807.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "55061695",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "竹迫良範氏に聞く、これからのエンジニア教育のあり方とは？「AIの出力に1回で満足しない」基礎力が鍵に"
+        },
+        "publisher": {
+          "ja": "翔泳社"
+        },
+        "event": {
+          "ja": "DeveloperZine"
+        },
+        "publication_date": "2026-09-08",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "AIコーディングが急速に普及し、ソフトウェア開発の現場は大きく変化した。企業のエンジニア採用では即戦力となるリーダー・マネージャークラスのニーズが高まる一方、育成コストがかかるジュニア層や新卒の採用を抑制する動きも見られる。しかし、コードを書く作業が自動化されたからといって、人間のエンジニアや若手育成の価値が失われたわけではない。これからのエンジニアには、どのような能力が求められ、企業はAI時代の若手教育にどう向き合うべきなのか。本記事では、神山まるごと高等専門学校（以下、神山まるごと高専）の教授で、IPAの未踏事業や株式会社リクルートでの実務にも携わる竹迫良範氏に取材を実施。OSS開発やセキュリティ、未踏事業、そして学校教育と民間企業の現場の双方を知る同氏に、AI時代のエンジニアに必要な能力と、企業の教育担当者が持つべきマインドセットについて話を伺った。"
+        },
+        "see_also": [
+          {
+            "@id": "https://codezine.jp/article/detail/29224",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "53587749",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "プログラミングで大事なのは「技術力」より「国語力」？ 話題の学校「神山まるごと高専」が育てる“伝える力”とは"
+        },
+        "writer_myself": "other_than_myself",
+        "publisher": {
+          "ja": "朝日新聞出版"
+        },
+        "event": {
+          "ja": "AERA with Kids＋"
+        },
+        "publication_date": "2026-05-06",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "テクノロジー、デザイン、起業家精神——。徳島県神山町にある 神山まるごと高専が掲げる教育方針だ。どれも今の時代に必要な言葉だとわかっていても、いざ「わが子を通わせる」と想像すると、「理系が得意な子じゃないと難しそう」「小さい頃からプログラミングをやっていないと無理なのでは」と身構えてしまう親は少なくないだろう。教育エディターの江口祐子さんがそんな不安を抱える“アナログ親代表”として、神山まるごと高専でプログラミングを教える 竹迫良範 さんに、本音のところを聞いた。"
+        },
+        "see_also": [
+          {
+            "@id": "https://dot.asahi.com/aerakids/articles/-/280154",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "53110701",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "品質をめぐる冒険：デザインとプログラミングが交差する実践的カリキュラムとは？ ～徳島県 神山まるごと高専"
+        },
+        "publisher": {
+          "ja": "ベリサーブ"
+        },
+        "event": {
+          "ja": "HQW!"
+        },
+        "publication_date": "2026-03-27",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "ソフトウェア品質や技術検証の領域が複雑化する中で、未来の産業を担うエンジニアやものづくりに携わる人にとって、創造性と実装力を往復できる学びの場が求められています。ソフトウェアの品質向上支援のパイオニアであるベリサーブにとって、その未来を支える人材がどのように育まれるのかは、単なる教育テーマではなく、産業基盤そのものに関わる重要領域です。\n\nベリサーブが運営するオウンドメディア「HQW!」では、これまで品質・安全性の裏側を支える人や研究の最先端、試行錯誤の道のりについてインタビューを行ってきましたが、今回はその“源流”とも言える、次世代エンジニア、デザイナー、起業家を育成する学び舎にフォーカスしました。\n\n2023年、神山まるごと高専は、人口約4,500人の徳島県神山町に開設されました。文科省認可としては19年ぶりの高専の新設校で、Sansan株式会社代表取締役社長の寺田親弘氏が中心となり、発足しました。\n\n起業家精神を養う教育を目的とし、実践力を養成するためのテクノロジー×デザインを学ぶカリキュラムが組まれ、設立に際しても、多くの企業や起業家精神あふれるクリエイターら、地域住民が関わるなど、ユニークさが際立つ教育機関であると言えます。\n\nそんな神山まるごと高専で教鞭を執る、プログラミングとUI/UXデザインの分野でそれぞれキャリアを築いてきたお二人の授業スタッフに、実践的学びの最前線を伺いました。"
+        },
+        "see_also": [
+          {
+            "@id": "https://www.veriserve.co.jp/helloqualityworld/media/20260327001/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "52579582",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "｢未成年のサイバー犯罪｣背景に3つの格差､倫理教育で闇落ち防ぐには？ ｢ホワイトハッカーに転身させろ｣で解決しない訳"
+        },
+        "writer_myself": "myself",
+        "publisher": {
+          "ja": "株式会社東洋経済新報社"
+        },
+        "event": {
+          "ja": "東洋経済オンライン"
+        },
+        "publication_date": "2026-03-06",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "「ホワイトハッカーに転身させろ」未成年のサイバー犯罪が起きるたびにSNSではこうした声が出ます。しかし問題は若者が“闇落ち”する社会構造があることです。未成年のサイバー犯罪を生む情報格差、所得格差、承認格差の3つの格差の問題がある。"
+        },
+        "see_also": [
+          {
+            "@id": "https://toyokeizai.net/articles/-/936037",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "52045960",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "なぜ、起業家がつくった「神山まるごと高専」はロボット教材を選んだのか？ DX教育の最前線と学生の変化 情報教育 教育 ロボット 理系 なぜ、起業家がつくった「神山まるごと高専」はロボット教材を選んだのか？ DX教育の最前線と学生の変化"
+        },
+        "publisher": {
+          "ja": "ニューマンアカデミー"
+        },
+        "event": {
+          "ja": "こども教育総合研究所"
+        },
+        "publication_date": "2025-10-20",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "徳島県に2023年春に開校した「神山まるごと高専」は、全国的に注目を集める新しい高等専門学校です。特徴は、起業家が設立した全寮制の学校であること。カリキュラムの柱には、テクノロジー・デザイン・起業家精神を据え、未来の社会を自ら切り開く人材を育成しています。\n\n そのような同校が導入したのが、ヒューマンアカデミージュニアが提供するロボット博士養成講座「ロボプロ（ロボティクスプロフェッサーコース）」です。ロボプロは、ロボット工学・プログラミング・AI・数学的理論などを総合的に学べる長期カリキュラムで、大学・研究機関レベルの内容を体験できるのが特徴。基礎から応用まで段階的に学習できるので、知識を知識のままで終わらせず、現実の課題や社会のニーズに応用できる力と、答えのない問いに挑みながら新しい価値を探ろうとする姿勢を養うことができます。\n\n実際に神山まるごと高専の授業にロボプロを取り入れたところ、学生にどのような変化が生まれ、先生方はどのような手応えを感じたのでしょうか。神山まるごと高専の実務家教員・竹迫良範先生と、広報担当・大西栄樹さんに詳しく伺いました。"
+        },
+        "see_also": [
+          {
+            "@id": "https://kids.athuman.com/cecoe/articles/000294/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "52300792",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "「コトを起こす力」高専で 個性重視発想力育む"
+        },
+        "publisher": {
+          "ja": "読売新聞"
+        },
+        "publication_date": "2025-07-19",
+        "location": {
+          "ja": "連載企画「起業のチカラ」第４部「特別編」"
+        },
+        "media_coverage_type": "paper",
+        "description": {
+          "ja": "徳島県神山町にある 神山まるごと高等専門学校 は、実践中心の教育で「コトを起こす力」を育む新しい高専として注目されている。ロボットを自作・制御する授業など、教員の講義は最小限に抑え、試行錯誤を通じた学びを重視。失敗に向き合う姿勢を大切にする教育方針を掲げ、竹迫良範 教授（リクルート 在籍）らが指導する。\n\n同校は2023年開校で、デザイン・エンジニアリング学科のみを設置。テクノロジー、デザイン、起業家精神を一体的に学び、起業や新規事業創出を主眼に置く。構想は理事長・寺田親弘氏の発案で、地方創生の文脈やシリコンバレーの経験が背景にある。\n\n運営面では、富士通、ソニー、ソフトバンク など11社が計110億円を出資・寄付。基金により学生の学費は実質無償化され、企業と学生が協働して新規事業を考える課外活動も用意されている。自然と一体化した校舎環境と企業連携を強みに、次世代の起業人材育成を目指す学校像が描かれている。"
+        },
+        "see_also": [
+          {
+            "@id": "https://www.yomiuri.co.jp/local/chubu/feature/CO075560/20250718-OYTAT50021/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "52045948",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "“身近なツール”で社会を変える！ 神山まるごと高専×LINEが生む新たな学びの可能性"
+        },
+        "publisher": {
+          "ja": "LINEヤフー"
+        },
+        "event": {
+          "ja": "LINE API Use Case"
+        },
+        "publication_date": "2025-04-07",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "徳島県にある神山まるごと高専では、テクノロジー×デザイン×起業家精神をカリキュラムの三本柱に、学生が“モノをつくる力で、コトを起こす”ための学びを実践しています。二年生のプログラミング演習ⅡでLINEチャットボット開発のテーマを取り入れ、身近な課題に挑むなか、LINEヤフーは授業設計や審査員としてサポート。学生の教育だけにとどまらず、LINEヤフーのプラットフォーム活用の可能性が広がりました。本授業で芽生えた「LINE×教育」の新たな可能性を、神山まるごと高専の事例からご紹介します。神山まるごと高専 デザイン・エンジニアリング学科 プログラミング授業担当スタッフの竹迫 良範氏と今回サポートを行った、LINEヤフー株式会社 サステナブルソサイエティチーム 黒田 望氏にお話を伺いました。"
+        },
+        "see_also": [
+          {
+            "@id": "https://lineapiusecase.com/ja/column/kamiyama.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "52917474",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "リクルートが明かす事業創出の仕組み、目玉はデータ組織370人と提案制度「Ring」"
+        },
+        "publisher": {
+          "ja": "日経BP 総合研究所 イノベーションICTラボ"
+        },
+        "event": {
+          "ja": "日経クロステック"
+        },
+        "publication_date": "2024-11-05",
+        "location": {
+          "ja": "新技術を使いこなす、DXの手段に振り回されないための要諦 第1回「ITイノベーターズ会議2024年9月」報告"
+        },
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "「技術が急速に進歩する今、世の中が変化するスピードは思ったより速い。昨日の勝者が明日の敗者になってしまうこともあり得る」――。こう語るのは、リクルートのアドバンスドテクノロジーラボ所長を務める竹迫良範氏だ。2024年9月20日開催の「ITイノベーターズ会議」（日経クロステック主催）で「リクルートのDX戦略、生成AI・最新技術活用を推進する体制作り」と題した基調講演で竹迫氏は、同社における事業変革のポイントを明かした。"
+        },
+        "see_also": [
+          {
+            "@id": "https://xtech.nikkei.com/atcl/nxt/column/18/02996/103000001/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "55118957",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "AIの進歩で「仕事をしなくてもいい時代」は本当に来るのか？ 林要氏×今井翔太氏×竹迫良範氏が語る“これからの労働”と“AIの最終形態”"
+        },
+        "publisher": {
+          "ja": "ログミー"
+        },
+        "event": {
+          "ja": "ログミーBusiness"
+        },
+        "publication_date": "2024-05-16",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "『生成AIで世界はこう変わる』著者・今井氏、GROOVE X株式会社・創業者／CEOの林氏、ログミーTechアンバサダー・竹迫氏は、AI活用の現状と、AI時代に選ばれるエンジニアになるために求められる「人間力」について話しました。"
+        },
+        "see_also": [
+          {
+            "@id": "https://logmi.jp/main/technology/330532",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46432288",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "AI時代に必要なのは“ありのままの自分”！？選ばれるエンジニアになるために求められる「人間力」とは"
+        },
+        "event": {
+          "ja": "ログミーTech"
+        },
+        "publication_date": "2024-05-09",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "『生成AIで世界はこう変わる』著者・今井氏、GROOVE X株式会社・創業者／CEOの林氏、ログミーTechアンバサダー・竹迫氏は、AI活用の現状と、AI時代に選ばれるエンジニアになるために求められる「人間力」について話しました。全7回。"
+        },
+        "see_also": [
+          {
+            "@id": "https://logmi.jp/tech/articles/330510",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46332563",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "海外の｢ホワイトハッカー育成｣は何が凄いのか？強化すべきは産官学の｢人材育成エコシステム｣"
+        },
+        "writer_myself": "myself",
+        "event": {
+          "ja": "東洋経済オンライン"
+        },
+        "publication_date": "2024-04-30",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "日本のホワイトハッカー人材のレベルは年々高くなっているものの、十数万人とも言われるセキュリティ人材の不足を補うまでには至っていない。一方、海外には参考にすべき先進的な取り組みが見られる。世界の好事例から、日本のホワイトハッカー育成において強化すべき点を探っていきたい。"
+        },
+        "see_also": [
+          {
+            "@id": "https://toyokeizai.net/articles/-/748637",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46317492",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "日本の｢ホワイトハッカー｣育成に不可欠な視点"
+        },
+        "writer_myself": "myself",
+        "event": {
+          "ja": "東洋経済オンライン"
+        },
+        "publication_date": "2024-03-31",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "日本のホワイトハッカーのレベルは年々高くなっているが、どのような人材育成が奏功しているのか。日本の主な育成の場を紹介しながら、今後の課題や育成のあり方について考えたい。"
+        },
+        "see_also": [
+          {
+            "@id": "https://toyokeizai.net/articles/-/743487",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "50353129",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "「“わからなくてもまずはやってみる”ができる人は成長できる」 未経験エンジニアが“活躍できるエンジニア”になるために必要な考え方"
+        },
+        "publisher": {
+          "ja": "ログミーTech"
+        },
+        "publication_date": "2023-07-03",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "ITエンジニア不足が叫ばれている今、すぐに活躍できるエンジニアの教育は急務です。では、どのような教育をすれば、エンジニアはすぐに活躍できるのでしょうか？ エンジニア教育の大切さと必要性を、社内でエンジニア教育にあたっているリクルート社の竹迫良範氏と、3カ月の教育で活躍できる派遣エンジニアを輩出しているラクスパートナーズ社の取締役である森大介氏に、それぞれの立場からエンジニア教育について対談していただきました。全2回。後半は、エンジニア教育の難しさと生成AIとの付き合い方について。"
+        },
+        "see_also": [
+          {
+            "@id": "https://logmi.jp/brandtopics/328787",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "50353127",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "“エンジニア経験の長さ”に惑わされるな 森大介氏×竹迫良範氏が語る、本当に活躍できるエンジニアの育て方"
+        },
+        "publisher": {
+          "ja": "ログミーTech"
+        },
+        "publication_date": "2023-06-30",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "ITエンジニア不足が叫ばれている今、すぐに活躍できるエンジニアの教育は急務です。では、どのような教育をすれば、エンジニアはすぐに活躍できるのでしょうか？ エンジニア教育の大切さと必要性を、社内でエンジニア教育にあたっているリクルート社の竹迫良範氏と、3カ月の教育で活躍できる派遣エンジニアを輩出しているラクスパートナーズ社の取締役である森大介氏に、それぞれの立場からエンジニア教育について対談していただきました。全2回。前半は、エンジニアにとって必要なスキルと、リクルート社、ラクスパートナーズ社におけるエンジニア教育について。"
+        },
+        "see_also": [
+          {
+            "@id": "https://logmi.jp/brandtopics/328786",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46317510",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "恐れずに「アウェイに飛び込め」ー ソフトウェアエンジニアが活躍できる場所づくりに私が挑む理由"
+        },
+        "event": {
+          "ja": "Findy Engineer Lab"
+        },
+        "publication_date": "2023-02-21",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "Webアプリケーション開発の初期にプログラミング言語Perlのコミュニティで代表を務め、Webセキュリティの領域でも活動し、今でもブログで技術的な投稿をしながら、未踏事業やセキュリティ・キャンプといった若手エンジニアの育成にも積極的に取り組んでいます。むしろ自分が手を動かしてプロダクトを作り上げるより、誰かが自由に手を動かせる環境作りにこそ熱心であるようにも見えます。\n経験したことのない仕事に誘われたら基本的に断らないと語る竹迫さんが、頼まれたアウェイな機会をどのように生かして活動の幅を広げてきたのか。そして人材育成のみならず、オープンソースの開発や発表といったアウトプット活動を長年にわたって地道に続けているのはなぜか。懐かしいShibuya.pmのさらに前から現在の取り組みまで、長く広くお話をうかがいました。"
+        },
+        "see_also": [
+          {
+            "@id": "https://findy-code.io/engineer-lab/takesako-recruit",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46307268",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "セキュリティコンテスト「セクコン」事務局の竹迫よしのりさん"
+        },
+        "event": {
+          "ja": "J-WAVE TOKYO MORNING RADIO"
+        },
+        "publication_date": "2017-01-09",
+        "media_coverage_type": "media_report"
+      },
+      {
+        "id": "46321037",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "セキュリティ職人からプロフェッショナルへ！SECCON 実行委員長 竹迫 良範 氏"
+        },
+        "event": {
+          "ja": "NetIB-News"
+        },
+        "publication_date": "2016-03-09",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "情報通信研究機構（NICT）の統計によると、2014年に日本の官公庁・企業・大学に仕掛けられたサイバー攻撃は256億6,000万件で、13年の128億8,000万件と比較して倍増した。一方、世界の注目を集めたロンドン五輪ではサイバー攻撃は２億回を超え、東京五輪ではその10倍以上になることが推定されている。いよいよサイバー攻撃に備える国や企業の演習が活発化してきた。そして今、セキュリティの現場では「セキュリティ職人」ではなく、いかなる場合でも結果を出せる「プロフェッショナル人材」が求められている。\n 以上のような環境下で、関係者が注目する日本最大規模のCTF大会「SECCON 2015決勝大会」（１月30日・31日の２日間）が東京電機大学（東京都足立区）で開催された。遠藤利明五輪担当大臣も視察に訪れ、開会式で挨拶し、参加者に熱いエールを送った。\n SECCON実行委員長、竹迫良範氏（（株）リクルートマーケティングパートナーズ 技術フェロー）に聞いた。"
+        },
+        "see_also": [
+          {
+            "@id": "https://www.data-max.co.jp/article/9503",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "55259064",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "CTO対談 技術部門の責任者の仕事とは？どんなエンジニアに仲間になって欲しいと思っているのか？"
+        },
+        "publisher": {
+          "ja": "リクルートマーケティングパートナーズ"
+        },
+        "publication_date": "2015-12",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "竹迫はリクルートマーケティングパートナーズ（RMP）の技術フェローとして、エンジニア組織の強化と採用力の向上に取り組んだ。技術情報の発信を通じて社外での認知度を高めるとともに、社内ではエンジニアが能力を発揮できる環境づくりを推進。特に、技術者の専門性を正当に評価する仕組みや、納得感のあるキャリアパスの整備に力を入れ、組織の拡大を支える人事・育成制度の改善に取り組んだ。\nリクルートに参画した背景には、同社が長年にわたって新規事業を生み出し、多くの起業家を輩出してきた企業文化への関心があった。技術だけでなく、事業創出の仕組みや組織運営を実践的に学び、将来の新たな挑戦につなげたいと考えた。\nQuipper共同創業者・CTOの中野正智氏との対談では、ロンドン・マニラ・東京の3拠点が一体となって開発を進めるグローバルな組織運営や、CTOが担う役割について議論。両者は、指示を待つのではなく、自ら課題を発見し、問題を設定して解決まで実行する自主性をエンジニアに求める点で一致。また、開発者自身がユーザーと向き合い、現場で得た気づきをプロダクトの改善につなげる姿勢を重視。"
+        },
+        "see_also": [
+          {
+            "@id": "https://web.archive.org/web/20190203163727/http://www.recruit-mp.co.jp/recruit/engineer/cto.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46306372",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "サイバー安保「穴」どうふさぐ"
+        },
+        "event": {
+          "ja": "読売新聞朝刊"
+        },
+        "publication_date": "2015-10-31",
+        "location": {
+          "ja": "解説 論点スペシャル"
+        },
+        "media_coverage_type": "paper"
+      },
+      {
+        "id": "46320487",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "サイバー攻撃「標的型」拡大"
+        },
+        "publisher": {
+          "ja": "テレビ東京"
+        },
+        "event": {
+          "ja": "ワールドビジネスサテライト"
+        },
+        "publication_date": "2015-06-10",
+        "media_coverage_type": "media_report",
+        "description": {
+          "ja": "セキュリティを担う人材育成も急務です。毎年開催されるＳＥＣＣＯＮはコンピュータプログラムに対する攻撃や防御などを競うハッキング競技会です。実行委員長の竹迫さんは競技会を通じて正義のハッカー＝ホワイトハッカーの育成につなげたいといいます。ホワイトハッカーの役割は標的型ウイルスの解析や対策で、企業の研究員から大学生まで有志が集まり最新ウイルスの研究を行っています。"
+        }
+      },
+      {
+        "id": "46320511",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "ハッキングの「サイバー甲子園」開催、若い人材が暗黒面へ堕ちぬよう表舞台のキャリアパス創出"
+        },
+        "event": {
+          "ja": "INTERNET Watch"
+        },
+        "publication_date": "2015-06-09",
+        "media_coverage_type": "internet",
+        "see_also": [
+          {
+            "@id": "https://internet.watch.impress.co.jp/docs/news/706128.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "48191725",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "正義のハッカー育成 ウイルス作り敵を知る"
+        },
+        "event": {
+          "ja": "日本経済新聞"
+        },
+        "publication_date": "2015-06-07",
+        "media_coverage_type": "paper",
+        "description": {
+          "ja": "スクリーンには地雷が隠れるマスを探すゲーム「マインスイーパ」の画面が映し出された。竹迫良範（たけさこ・よしのり、38）がプログラムを動かしてわずか3秒で地雷を特定すると、東京工業高等専門学校（東京都八王子市）の学生からどよめきが起こった。4月、全国約60校の高専をインターネット中継した竹迫の講演会。プログラムは各マスに地雷がある確率を自動で計算するよう組み上げられている。「ハッキングもこの応用..."
+        },
+        "see_also": [
+          {
+            "@id": "https://www.nikkei.com/article/DGKKZO87794050X00C15A6CC1000/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46306918",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "ハッカー大会「SECCON」を世界大会に育てた竹迫良範さん37"
+        },
+        "event": {
+          "ja": "読売新聞"
+        },
+        "publication_date": "2015-02-21",
+        "location": {
+          "ja": "全国紙朝刊2面「顔」"
+        },
+        "media_coverage_type": "paper"
+      },
+      {
+        "id": "46323353",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "そもそもCTFって何ですか。"
+        },
+        "event": {
+          "ja": "読売プレミアム有料版COME ONギモン特集"
+        },
+        "publication_date": "2015-02-20",
+        "media_coverage_type": "paper",
+        "description": {
+          "ja": "Q)2月に東京で世界のハッカーが集まり、CTF大会「SECCON2014」決勝戦が開かれ、話題となりましたが、そもそもCTFって何ですか。"
+        }
+      },
+      {
+        "id": "46342753",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "できないことは全部やる。できる依頼は断る――竹迫良範氏インタビュー"
+        },
+        "event": {
+          "ja": "アイティメディア ＠IT"
+        },
+        "publication_date": "2012-10-23",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "「OSSコミュニティに参加したいけれど、どうしたらいいか分からない」「中が見えにくいので不安」……OSSコミュニティの“中の人”へインタビューし、OSSコミュニティをもっと身近に感じてほしい。[深見嘉明，慶應義塾大学大学院]"
+        },
+        "see_also": [
+          {
+            "@id": "https://atmarkit.itmedia.co.jp/ait/articles/1210/23/news153_2.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46320450",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "密着“正統派ハッカー”育成する大会とは"
+        },
+        "publisher": {
+          "ja": "テレビ西日本"
+        },
+        "event": {
+          "ja": "FNNスーパーニュース"
+        },
+        "publication_date": "2012-02-23",
+        "media_coverage_type": "media_report"
+      },
+      {
+        "id": "46307303",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "日本の情報セキュリティは大丈夫か？正義のハッカーを育てるには"
+        },
+        "publisher": {
+          "ja": "NHKラジオ第一放送"
+        },
+        "event": {
+          "ja": "ニュースここ一番！"
+        },
+        "publication_date": "2012-02-21",
+        "media_coverage_type": "media_report"
+      },
+      {
+        "id": "46320545",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "「正義のハッカー」育成、初の全国CTF大会"
+        },
+        "event": {
+          "ja": "読売新聞"
+        },
+        "publication_date": "2012-02-15",
+        "media_coverage_type": "paper",
+        "see_also": [
+          {
+            "@id": "https://web.archive.org/web/20120215094913/http://www.yomiuri.co.jp/national/news/20120215-OYT1T00609.htm",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "52951248",
+        "display": "disclosed",
+        "major_achievement": false,
+        "media_coverage_title": {
+          "ja": "友人の竹迫良範君の翻訳。"
+        },
+        "publisher": {
+          "ja": "Audrey Tang (唐鳳)"
+        },
+        "event": {
+          "ja": "鳳"
+        },
+        "publication_date": "2010-05-06",
+        "media_coverage_type": "internet",
+        "description": {
+          "ja": "台湾のハッカーであり後にデジタル担当大臣となる Audrey Tang（唐鳳） が、自身のアイデンティティとハッカー文化の関係を社会学・心理学の枠組みで考察したエッセイの日本語訳です。\n\n友人の竹迫良範君の翻訳。\n\nはじめに\n\n私は OSDC.tw 2010 開催中に、多面的解釈が含まれる自分自身の社会的同一性（ポリモーフィズム型アイデンティティ）とハッカー集団の社会緊張理論との相関関係について考えていました。\n\n（もしも今まであなたが自分のアイデンティティについて一度も悩んだりしたことがなかったのなら、このブログのエントリーは読み飛ばしてハッキング作業に戻ってください:-)）\n\n以下の図は、社会がアノミー状態に陥ると「同調」以外の逸脱行動が発生することを示唆したマートンの緊張理論を表しています：\n\nこの図をau自身のタグ付けに当てはめて考えてみると、今までauはたくさんの軸（ジェンダー、性別、年齢、倫理など）の中心線上にいるということをはっきり主張していたのですが、その中心が本当は何を意味しているのか今まで無意識の深層にあった解釈がいくつか見えてきました。\n\n1. 図中の同調・革新・儀礼主義・逃避主義を四分割する中心は：D&Dの属性（アライメント）で言うところの「真なる中立」としても知られています。\n2. 図の右上、文化的目標を承認し制度的手段を拒否する「革新」の中心は：デザイナーが開拓する領域としても知られています。\n3. 図の右下の欄外、文化的目標も制度的手段のいずれも拒否して新しい価値を主張する「反抗」の中心には：一風変わった異才なる偉才、日本で言うところの「天才」がいます。\n4. すべての図の中心にいるのは：中国の古典文学では「仙人」として知られている、人里離れた山に住む賢者です。\n\n答えはいつも同じように上記のどれでもあるというわけではありません。\n\n知っての通りこれは文化的価値観の衝突の問題です：台湾の文化的価値観と手段は欧米とはだいぶ違います。\n\n具体的な例として、欧米では、坊主頭の人は「毅然としていて」「成功したやり手で」「しっかり安定している」ことを連想しますが、台湾では「崇高で」「博識で教養があり」「おとなしく従順である」ことを連想します。\n\nしたがって、坊主頭の女性（尼さん）をこの辺の街の路地で見かけたとしてもそれは非常に普通のことで全く驚くことはなく、むしろ禿げ頭の男性の方がまれな方なのです。\n\n私の精神分析医である葉先生の勧めによって、私たちが安心してハッキング作業に戻ることができるよう、認知再構成を試みます。\n\n台湾の文化的環境は「中華」と名付けられています。\n\n- 「中」の文化的目標は「中間」「中道」「中庸」を意味しています。\n- 「華」の制度的手段は「最良の模範」「優雅な様式」「多様性」を意味しています。\n\nこのような文化圏にいる限り、差延評価や関数プログラミングが大好きなアスペルガー症候群（余再帰的高機能性自閉芸術家）である私は、図の左上隅ではただの「阿呆」として扱われてしまうのです。\n\n- 私の主な防衛機制は、行動ベースの対処として知られている「昇華」です。\n - わかりやすく言うと、満たされない攻撃欲求を感じたとしても、現在の社会で認められるような価値のある別の目標にすぐに目を向けて、ひたすらそれに熱中することによって自己の欲求を昇華します。\n- 私の主な共同体感情は、心理学の用語で「取り入れ」とも知られている別名「服従」です。\n - わかりやすく言うと、憂鬱になったときは自分自身を受け入れてもらうために、周囲の環境に自分の行動を合わせて社会に取り入り他人に容認してもらうようにします。\n- わかりました。それでは、auのことをこれからどう呼べばいいでしょうか？\n - auの正式な呼び名はもちろんauです。\n- じゃあ、普段の日常でauのことを呼びたい場合は？\n - もしもあなたが私の行動に関与したくて、ちょっと気がかりになって、異性として感じ、あなたが一人前の男になった気がするのであれば、私のことを「彼女」と呼ぶのがお互いにとって良いきっかけになるでしょう。\n- あなたの司法的同一性はどうなっていますか？\n - 私の新しいパスポートの漢字名は「唐鳳」で英字名は「Audrey Tang」です。\n- 性ホルモンのバランスはどう維持しているのでしょうか？\n - 普段は自分の体に流れているアンドロゲンと同じぐらいになるように自分のエストロゲンの量を調整するか、もしくはどちらもしないかです。\n - これは遺伝子型とホルモンの環境要因との相互作用により、とても興味深い特質表現が生まれます。\n- 自律神経のバランスはどう維持しているのでしょうか？\n - 昔は長らく移行対象がなかったので（到達可能性の全網羅の結果によって）立て続けに自律神経のバランスを崩していましたが、今は安心毛布があるのでかなり安定しています。\n - Socialtextの資金援助について感謝申し上げます。私の収入の90%は自分の安心毛布のために費やされ、生活の質を向上させることができました。\n- 安心毛布のために金銭的に困ることはもうないと思いますが、あなたがSocialtextのコーディングを続けるモチベーションは何でしょうか？\n - 私は自分の英作文の能力をもっと向上させたいと思っています。\n - Socialtextは国際色あふれる著名なプログラマたちによって設立・運営・コーディングされており、彼らの指導のもとで研究活動ができることに感謝しています。\n- あなたが最近来ている黒い衣服は一体どうしたのですか？\n - この黒い衣服の名前は「海青」と言います。李白（唐代の詩仙）が高麗楽を描写した詩「優雅に踊る広い袖 鳥のように海東から来たかしら」（李太白集 巻6より）から来ています。\n - これは唐王朝時代の伝統的な衣装です。\n- 唐王朝時代の何がそれほど魅力的なのですか？\n - 唐代には、最先端の通信プロトコル（筆談）および、CPANのような包括的なアーカイブネットワーク（全唐詩）がありました。\n - CJKV圏のハッカーたちが解釈のバランスを保ちつつお互いに文化形成を行なっていたときだったなんて、それってとっても素晴らしいことだと思いませんか？:-)"
+        },
+        "see_also": [
+          {
+            "@id": "https://web.archive.org/web/20100609184323/https://pugs.blogs.com/audrey/2010/05/%E5%8F%8B%E4%BA%BA%E3%81%AE%E7%AB%B9%E8%BF%AB%E8%89%AF%E7%AF%84%E5%90%9B%E3%81%AE%E7%BF%BB%E8%A8%B3.html",
+            "label": "url"
+          }
+        ]
+      }
+    ],
+    "academic_contribution": [
+      {
+        "id": "46321411",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "人工知能エレクトロニクス(AIE)卓越大学院プログラム 外部評価委員"
+        },
+        "academic_contribution_type": "review",
+        "academic_contribution_roles": [
+          "review"
+        ],
+        "promoter": {
+          "ja": "東北大学"
+        },
+        "from_event_date": "2023-04",
+        "to_event_date": "2025-03",
+        "see_also": [
+          {
+            "@id": "https://www.aie.tohoku.ac.jp/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "50353146",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "夏のプログラミング・シンポジウム 2024「スペース × プログラミング」幹事"
+        },
+        "academic_contribution_type": "competition_etc",
+        "academic_contribution_roles": [
+          "planning_etc"
+        ],
+        "promoter": {
+          "ja": "情報処理学会"
+        },
+        "from_event_date": "2024-09-21",
+        "description": {
+          "ja": "今回の夏のプログラミング・シンポジウムでは「スペース × プログラミング」というテーマで発表を募集します．スペースに関するものであればどんな分野のテーマでも歓迎します．メモリを節約する省スペースプログラミングやコードゴルフ，こだわりの研究スペースの作り方，人工衛星で使われるソフトウェアの開発ノウハウ，大規模な宇宙データ解析の話など，多彩な専門家の発表が議論の導火線となることを期待しています．最密充填問題や組版の字間計算アルゴリズムに関する話題もスペースに関係していると言えるでしょう．ショート発表枠も用意しているので，短いプレゼンテーションでも，あなたの周りのスペースに関する現実の問題をどのように解決しているか，ぜひご紹介いただければと思います．"
+        },
+        "see_also": [
+          {
+            "@id": "https://prosym.org/sprosym2024/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46321392",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "サイバーセキュリティ人材育成事業(K-SEC) 外部評価委員"
+        },
+        "academic_contribution_type": "review",
+        "academic_contribution_roles": [
+          "review"
+        ],
+        "promoter": {
+          "ja": "国立高等専門学校機構"
+        },
+        "from_event_date": "2019",
+        "to_event_date": "2024",
+        "see_also": [
+          {
+            "@id": "https://www.kosen-k.go.jp/Portals/0/K-SEC/",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46322221",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "第84回全国大会 2N Web・データベース基盤技術 座長"
+        },
+        "academic_contribution_type": "competition_etc",
+        "academic_contribution_roles": [
+          "panel_chair_etc"
+        ],
+        "promoter": {
+          "ja": "情報処理学会"
+        },
+        "from_event_date": "2022-03-03",
+        "see_also": [
+          {
+            "@id": "https://www.ipsj.or.jp/event/taikai/84/ipsj_web2022/html/program/program3.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46321375",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "情報セキュリティ人材育成事業(K-SEC) 外部評価委員"
+        },
+        "academic_contribution_type": "review",
+        "academic_contribution_roles": [
+          "review"
+        ],
+        "promoter": {
+          "ja": "国立高等専門学校機構"
+        },
+        "from_event_date": "2017",
+        "to_event_date": "2018",
+        "see_also": [
+          {
+            "@id": "https://www.nisc.go.jp/pdf/council/cs/jinzai/wg2/dai03/03shiryou06.pdf",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46321329",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "マルウェア対策研究人材育成ワークショップ2017プログラム委員,座長"
+        },
+        "academic_contribution_type": "competition_etc",
+        "academic_contribution_roles": [
+          "planning_etc",
+          "panel_chair_etc",
+          "peer_review"
+        ],
+        "promoter": {
+          "ja": "情報処理学会コンピュータセキュリティ研究会(CSEC)"
+        },
+        "from_event_date": "2017",
+        "see_also": [
+          {
+            "@id": "https://www.iwsec.org/mws/2017/committee.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46321296",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "マルウェア対策研究人材育成ワークショップ2016プログラム委員,座長"
+        },
+        "academic_contribution_type": "competition_etc",
+        "academic_contribution_roles": [
+          "planning_etc",
+          "panel_chair_etc",
+          "peer_review"
+        ],
+        "promoter": {
+          "ja": "情報処理学会コンピュータセキュリティ研究会(CSEC)"
+        },
+        "from_event_date": "2016",
+        "see_also": [
+          {
+            "@id": "https://www.iwsec.org/mws/2016/committee.html",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46321282",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "コンピュータセキュリティシンポジウム2014実行委員,CSS×2.0実行委員長"
+        },
+        "academic_contribution_type": "competition_etc",
+        "academic_contribution_roles": [
+          "planning_etc"
+        ],
+        "promoter": {
+          "ja": "情報処理学会コンピュータセキュリティ研究会(CSEC)"
+        },
+        "from_event_date": "2014",
+        "description": {
+          "ja": "CSS 2014／MWS 2014 では，キャンドルスターセッション (CSS×2.0) を10月22日(水)の夕刻に開催します． CSS×2.0 とはいわゆるライトニングトークセッションのことで，論文募集・研究成果速報・海外動向・問題提起などの「硬い」内容から，研究の失敗談・ユーモア／その他の「柔らかい」内容まで，幅広いトークが繰り広げられます．"
+        },
+        "see_also": [
+          {
+            "@id": "https://www.iwsec.org/css/2014/css2.htm",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46321255",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "夏のプログラミング・シンポジウム 2013「ビューティフルデータ」幹事"
+        },
+        "academic_contribution_type": "competition_etc",
+        "academic_contribution_roles": [
+          "planning_etc"
+        ],
+        "promoter": {
+          "ja": "情報処理学会"
+        },
+        "from_event_date": "2013-08-25",
+        "description": {
+          "ja": "社会で集められるデータ量の増大に伴い大規模データ処理の重要性が高まってきていますが、そのためのプログラミングは複雑で面倒で困難なものになりつつあります。ただ数値を足し算するだけであっても、データ量がテラバイト・ペタバイト級になると、決して簡単ではありません。特にビジネスの現場では大規模データ蓄積のため分散ストレージが当たり前のように使われています。その結果、たかが足し算であっても分散処理フレームワークを用いたプログラミングを行わざるをえず、さらに高度な収集、蓄積、加工、分析、可視化の各種データ処理においては泥臭くもなります。そこで、今回の夏のプログラミングシンポジウムでは、「ビューティフルデータ」というテーマで発表を募集します。大規模データ解析の現場の話、分散システム研究者からの最新技術紹介、話題のデータサイエンティストからの事例紹介、など、多彩な専門家の発表が議論の導火線となるよう期待しています。"
+        },
+        "see_also": [
+          {
+            "@id": "https://github.com/prosym/prosym2013summer/blob/master/cfp.md",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46322209",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "第17回年次大会E5不自然言語処理 枠に収まらない言語表現の処理 座長"
+        },
+        "academic_contribution_type": "competition_etc",
+        "academic_contribution_roles": [
+          "panel_chair_etc"
+        ],
+        "promoter": {
+          "ja": "言語処理学会"
+        },
+        "from_event_date": "2011-03-10",
+        "see_also": [
+          {
+            "@id": "https://www.anlp.jp/proceedings/annual_meeting/2011/html/program.html#E5",
+            "label": "url"
+          }
+        ]
+      },
+      {
+        "id": "46339561",
+        "display": "disclosed",
+        "major_achievement": false,
+        "academic_contribution_title": {
+          "ja": "未来予測ディスカッション～ICTとグリーン・健康～"
+        },
+        "academic_contribution_type": "academic_research",
+        "academic_contribution_roles": [
+          "academic_research_planning"
+        ],
+        "promoter": {
+          "ja": "文部科学省 科学技術政策研究所 科学技術動向研究センター"
+        },
+        "from_event_date": "2010-02-23",
+        "description": {
+          "ja": "開催趣旨\n\n温室効果ガスによる地球温暖化、世界的なエネルギー資源の枯渇や水・食料不足が世界的規模の問題が懸念され、一方、日本国内では少子高齢化社会がかつてない速度で進行しています。環境負荷の低い過去のライフスタイルに戻るという考え方もありますが、持続的な経済成長なくして社会基盤の整備や公共サービスの充実は望めません。しかし、経済的成長を支えていた国内産業は新興国の台頭など国際競争の激化によりかつての優位性を失いつつあり、産業構造のみならず社会的構造の変革が求められています。1990年代以降のInternetや携帯電話の普及により我々の生活は大きく変化し，例えば、ICTを利用することで、以下のような商品やサービスが登場しています。\n\n健康 × ICT = Wii Fit\n漁業 × ICT = 船上とれたてオークション\n\nまた、欧州では国境を越えた医療サービスや、安全性だけなく環境負荷まで含めた世界的なフードトレーサビリティを実現するための枠組みが検討されています。このように、社会基\n盤や公共サービスはICTの応用分野として有望な市場とみなすこともできます。 そこで、今回は、ICTとグリーン(環境、エネルギー、資源、水・食糧など)、健康・医療を中心に、具体的には、\n\n健康 × ICT = ○○\nグリーン × ICT = ○○\n○○ × ICT = 少子高齢化社内における○○\n\nといった組み合わせによる、社会的な課題の解決や新規サービスの創出など20〜30年度の未来について考えていきたいと思います。"
+        }
+      }
+    ]
+  },
+  "games": [
+    {
+      "id": "hexagon-3d",
+      "title": "Hexagon 3D",
+      "year": 2026,
+      "url": "https://hexagon3d.win/",
+      "description": {
+        "ja": "3Dリズムアクションゲーム"
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "id": "tanpo-pops",
+      "title": "TANPO POPS",
+      "year": 2026,
+      "description": {
+        "ja": "刺身の上にたんぽぽを乗せるリズムゲーム"
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "id": "ten-chi-ku",
+      "title": "天地空 — 雅楽ことはじめ",
+      "year": 2026,
+      "description": {
+        "ja": "雅楽の演奏を体験するゲーム"
+      },
+      "review_status": "needs_review"
+    }
+  ],
+  "support": {
+    "enabled": false,
+    "title": {
+      "ja": "ゲーム開発を応援する",
+      "en": "Support indie game development"
+    },
+    "payment_links": [],
+    "review_status": "needs_review"
+  }
+}
