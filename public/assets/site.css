@@ -135,11 +135,13 @@ body{min-height:100vh}
 
 /* Creator's notes */
 .page:has(.support-story) { max-width: clamp(1180px, 84vw, 2200px) }
-.support-story {
+:root {
   --paper: #f9fbfff2;
   --heading: #101d3b;
   --copy: #30405b;
   --rule: #14285826;
+}
+.support-story, .portfolio, .page > .policy {
   color: var(--copy);
   background: var(--paper);
   border: 1px solid #ffffff70;
@@ -149,7 +151,7 @@ body{min-height:100vh}
   line-height: 1.82;
   --gutter: clamp(20px, 3vw, 78px);
 }
-[data-theme=dark] .support-story {
+html[data-theme=dark] {
   --paper: #0b172ef2;
   --heading: #f6f9ff;
   --copy: #ccd8eb;
@@ -187,14 +189,8 @@ body{min-height:100vh}
 }
 .appeal h2 { margin-top: 0; margin-bottom: .4em }
 .appeal p + p { margin-top: .2em }
-.tip {
-  display: inline-flex; align-items: center; justify-content: center;
-  gap: .6em; border-radius: 2em; font-weight: 700; color: white;
-  background: #144ac4; padding: .85em 1.6em; white-space: nowrap;
-  box-shadow: 0 .4em 1em #144ac432;
-}
-.tip svg { width: 1.25em; height: 1.25em; fill: currentColor }
-.tip:hover { background: #10399b }
+.kofi { display: inline-flex; justify-content: center; flex: none }
+.kofi:hover { filter: brightness(1.08) }
 @media (max-width: 940px) {
   .features { grid-template-columns: 1fr; gap: 2em }
   .feature:first-child { padding: 0; border: none }
@@ -203,4 +199,102 @@ body{min-height:100vh}
   .appeal { flex-direction: column; align-items: stretch }
   .page:has(.support-story) { max-width: 760px; padding: 16px 12px }
   .support-story h2 { font-size: 1.23em }
+}
+
+/* Portfolio and reading layouts */
+.page { max-width: clamp(1180px, 84vw, 2200px) }
+.portfolio, .page > .policy { padding: var(--gutter) }
+.page > .policy { max-width: 70em; overflow-wrap: anywhere }
+.page > .policy > :is(p,ul) { max-width: 48em }
+.page > .policy table { border-color: var(--rule) }
+.page > .policy :is(td,th) { border-color: var(--rule); padding: .9em }
+.page > .policy th { color: var(--heading); background: #6788cd0f }
+.page > .policy h1, .portfolio :is(.hero,.page-heading) h1 {
+  color: var(--heading); font-size: clamp(29px,3vw,68px);
+  line-height: 1.22; margin: 0; letter-spacing: -.035em; text-wrap: balance;
+}
+.portfolio .hero > div { width: 100% }
+.portfolio .hero p { font-size: 1em; color: var(--copy); margin-top: .5em }
+.portfolio .hero { padding-bottom: 1.6em; border-bottom: 1px solid var(--rule); margin-bottom: 1.5em }
+.hero-links a {
+  display: inline-flex; align-items: center; gap: .45em; font-size: .9em;
+  font-weight: 600; padding: .48em .9em; border-radius: 2em;
+  color: var(--heading); border: 1px solid var(--rule); background: var(--panel);
+}
+.hero-links a:hover, .shortcut:hover { color: var(--accent); border-color: var(--accent) }
+.hero-links svg { width: 1em; height: 1em }
+.portfolio .page-heading { margin-bottom: 1.65em }
+.portfolio :is(h2,h3) { color: var(--heading) }
+.portfolio h2, .page > .policy h2 { font-size: 1.4em; line-height: 1.4 }
+.portfolio .games { gap: 1.2em }
+.portfolio .home-section { margin-bottom: 2em }
+.game-card { border: 1px solid var(--rule); border-radius: 1em; box-shadow: 0 .3em 1em #14285809 }
+.game-art img { transition: transform .35s ease }
+.game-card:hover .game-art img { transform: scale(1.04) }
+.game-card .game-info { padding: 1em 1.15em; gap: .4em }
+.game-card h3 { font-size: 1.22em; line-height: 1.3 }
+.game-card p { font-size: .92em; color: var(--copy); line-height: 1.65 }
+.game-foot a, .record-links { font-size: .9em }
+.portfolio :is(.date,.status,.count,.filter-count) { font-size: .82em; color: var(--copy) }
+.portfolio .group { margin-bottom: 2em }
+.portfolio .group:last-child { margin-bottom: 0 }
+.portfolio .group-title { padding-bottom: .7em; border-color: var(--rule) }
+.portfolio .records { display: grid; background: none; border: none; border-radius: 0 }
+.portfolio .record {
+  border: none; border-bottom: 1px solid var(--rule); padding: 1.1em 0;
+  grid-template-columns: 6em minmax(0,1fr); gap: .6em;
+}
+.portfolio .record .date { color: var(--accent); padding-top: .2em }
+.record .record-title { font-size: 1em; line-height: 1.55 }
+.record .record-meta { font-size: .9em; color: var(--copy); margin-top: .4em }
+.portfolio .filters:has(> output:only-child) { display: none }
+.portfolio .about-panel, .about-panel .support-panel { background: none; border: none; padding: 0 }
+.about-panel .support-panel p { color: var(--copy) }
+.portfolio .shortcut { padding: .95em; gap: .6em; line-height: 1.4; border-radius: .85em }
+.portfolio .shortcut strong { font-size: .94em }
+.portfolio .shortcut > svg:first-child { width: 1.4em; height: 1.4em; color: var(--accent) }
+.portfolio .game-detail { max-width: none }
+.game-detail .game-art { border: none }
+.game-detail p { font-size: 1.15em; margin-block: 0 1em }
+.gateway { width: min(92%, 55em); font-size: clamp(16px,1.1vw,26px) }
+.gateway h1 { font-size: 2.4em; text-wrap: balance }
+.gateway .gateway-link { padding: 1.2em }
+.gateway-link strong { font-size: 1.12em }
+.gateway-link span { font-size: .95em }
+@media (min-width: 960px) {
+  .gateway-links { grid-template-columns: repeat(2,1fr) }
+  .portfolio .hero > div {
+    display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 1em;
+  }
+  .hero .hero-links { grid-column: 2; grid-row: 1/3; margin: 0 }
+  .portfolio .records { grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: var(--gutter) }
+  .portfolio .shortcuts { grid-template-columns: repeat(5,minmax(0,1fr)) }
+  .portfolio .shortcut > svg:last-child { display: none }
+  .portfolio .game-detail {
+    display: grid; grid-template-columns: 55% minmax(0,1fr);
+    column-gap: var(--gutter); grid-template-rows: 1fr 1fr;
+  }
+  .game-detail .game-art { grid-row: 1/3 }
+  .game-detail p { align-self: end }
+  .game-detail .hero-links { align-self: start; margin: 0 }
+  .page > .policy:has(h2) {
+    display: grid; grid-template-columns: 29% minmax(0,1fr); column-gap: var(--gutter);
+  }
+  .page > .policy > h1 { grid-column: 1; grid-row: 1; font-size: 1.8em }
+  .page > .policy > :not(h1) { grid-column: 2 }
+  .page > .policy > :nth-child(2) { grid-row: 1; margin-top: 0 }
+  .page > .policy > :is(p,ul) { margin-block: .45em }
+}
+@media (max-width: 959px) {
+  .game-detail .game-art { margin-bottom: 1.35em }
+  .page:not(:has(.support-story)) { padding: 16px 12px }
+  .portfolio .hero-links { gap: .45em }
+  .portfolio .hero-links a { font-size: .83em }
+}
+@media (max-width: 680px) {
+  .portfolio .record { grid-template-columns: minmax(0,1fr); gap: .25em }
+  .portfolio .games { grid-template-columns: 1fr }
+  .portfolio .shortcut { font-size: .9em; padding: .8em }
+  .portfolio .shortcut > svg:last-child { display: none }
+  .page > .policy :is(td,th) { padding: .5em }
 }

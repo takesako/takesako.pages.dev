@@ -1,5 +1,6 @@
 """Build the localized static portfolio. Python 3.12+; no network needed."""
 from pathlib import Path
+import hashlib
 import content as c
 import policies
 import json, os, html, re, base64, mimetypes, shutil
@@ -79,8 +80,8 @@ def content(l,p,preview=False):
    art = ''.join(f'<a href="{href(l,"arcade/"+slug,preview)}" aria-label="{e(game_title(l,GAMES[slug]))}">{game_art(GAMES[slug],l)}</a>' for slug in slugs)
    return f'<section class="feature"><div class="covers">{art}</div>{paragraphs(text)}</section>'
   stories = feature(rhythm, ('hexagon3d','tanpopops')) + feature('## '+gagaku, ('tenchiku',))
-  signature = f'<p class="creator">{author} <span class="site-logo" aria-hidden="true"></span><strong>takesako</strong></p>'
-  button = f'<a class="tip" href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer">{icon("heart")}{label}</a>'
+  signature = f'<p class="creator" style="display:flex;align-items:center;white-space:nowrap;gap:.4em">{author} <span class="site-logo" aria-hidden="true"></span><strong>takesako</strong></p>'
+  button = f'<a class="kofi" href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;width:auto;max-width:100%" alt="{label}"></a>'
   return f'<article class="support-story">{h}<div class="features">{stories}</div>{signature}<section class="appeal"><div>{paragraphs(appeal)}</div>{button}</section></article>'
  return c.content(l,p,preview)
 def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
@@ -99,7 +100,10 @@ def shell(l,p,preview=False):
  pages=''
  for k in PAGES if preview else [p]:
   pa=f' data-preview-page="{k}" data-title="{e(name(l,k))} | takesako"'+(' hidden' if k!='home' else '') if preview else ''
-  pages+=f'<div class="page"{pa}>{content(l,k,preview)}{footer(l,preview)}</div>'
+  body=content(l,k,preview)
+  if k not in policies.LABELS and k!='support':
+   body=f'<div class="portfolio">{body}</div>'
+  pages+=f'<div class="page"{pa}>{body}{footer(l,preview)}</div>'
  # One content tree; PNG is a single CSS background, only on large screens.
  return f'<div class="site-shell"{attrs}><div class="desktop-stage"><div class="screen-canvas">{topbar(l,p,preview)}<main class="viewport" id="main-{l}">{pages}</main></div></div></div>'
 
@@ -120,10 +124,11 @@ def structured(l,p):
   if c.safeurl(g.get('url')):game['sameAs']=[g['url']]
   data['mainEntity']=game
  return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False).replace('<','\\u003c')+'</script>'
-HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/brand/favicon.ico"><link rel="stylesheet" href="/assets/site.css?v=6"><script src="/assets/appearance.js"></script>'
+STYLE=(PUBLIC/'assets/site.css').read_bytes()
+STYLE_NAME='site-'+hashlib.sha256(STYLE).hexdigest()[:12]+'.css'
+HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/brand/favicon.ico"><link rel="stylesheet" href="/assets/'+STYLE_NAME+'"><script src="/assets/appearance.js"></script>'
 def make(l,p):
- head = HEAD.replace('site.css?v=6', 'site.css?v=7') if p=='support' else HEAD
- return f'<!doctype html><html lang="{l}"><head>{head}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=5" defer></script></body></html>'
+ return f'<!doctype html><html lang="{l}"><head>{HEAD}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=5" defer></script></body></html>'
 def gateway(p):
  title='takesako' if p=='home' else e(name('en',p))
  links=''.join(f'<a class="gateway-link" href="{path(l,p)}" data-choose-lang="{l}" lang="{l}" hreflang="{l}"><strong>{"日本語" if l=="ja" else "English"}</strong><span>{e(name(l,p))}</span>{icon("arrow")}</a>' for l in LANGS)
@@ -148,6 +153,7 @@ def build_preview():
  (ROOT/'preview.html').write_text(preview,encoding='utf-8')
 
 if __name__=='__main__':
+ (PUBLIC/'assets'/STYLE_NAME).write_bytes(STYLE)
  for l in LANGS:
   for p in PAGES:write_page(path(l,p),make(l,p))
  for p in PAGES:write_page(path('',p),gateway(p))
