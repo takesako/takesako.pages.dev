@@ -105,7 +105,19 @@ def shell(l,p,preview=False):
    body=f'<div class="portfolio">{body}</div>'
   pages+=f'<div class="page"{pa}>{body}{footer(l,preview)}</div>'
  # One content tree; PNG is a single CSS background, only on large screens.
- return f'<div class="site-shell"{attrs}><div class="desktop-stage"><div class="screen-canvas">{topbar(l,p,preview)}<main class="viewport" id="main-{l}">{pages}</main></div></div></div>'
+ labels=tr(l, ('閉じる','最小化','拡大・復元','ウィンドウを戻す'), ('Close','Minimize','Zoom or restore','Restore window'))
+ controls=''.join(f'<button type="button" title="{label}" aria-label="{label}">{symbol}</button>' for label,symbol in zip(labels,'×−⤢'))
+ shortcuts=''.join(f'<a href="{href(l,key,preview)}">{icon(PAGES[key][2])}{name(l,key)}</a>' for key in MENU if key!='home')
+ return f"""<div class="site-shell"{attrs}><div class="desktop-stage"><div class="screen-canvas">
+ {topbar(l,p,preview)}
+ <div class="desk">
+  <nav class="launchers" hidden>{shortcuts}</nav>
+  <button class="resume" hidden><span class="site-logo"></span>{labels[3]}</button>
+  <div class="frame">
+   <div class="rail" hidden>{controls}</div>
+   <main class="viewport" id="main-{l}">{pages}</main>
+  </div>
+ </div></div></div></div>"""
 
 DESC={'home':('竹迫良範のポートフォリオ。ゲーム、研究、開発、教育、業績。','Yoshinori Takesako’s portfolio: games, research, development, education and publications.'),'arcade':('竹迫良範の自作ゲーム一覧。','Independent games by Yoshinori Takesako.'),'lab':('竹迫良範の研究・開発・作品。','Research, development and projects by Yoshinori Takesako.'),'library':('竹迫良範の論文、書籍、講演、メディア掲載。','Papers, books, talks and media coverage by Yoshinori Takesako.'),'classroom':('竹迫良範の教育活動と担当授業。','Teaching and educational activities by Yoshinori Takesako.'),'chronicle':('竹迫良範の活動年表。','A timeline of Yoshinori Takesako’s activities.'),'now':('竹迫良範の最近の活動。','Recent activities by Yoshinori Takesako.'),'support':('個人ゲーム開発への任意支援。','Voluntary support for independent game development.'),'about':('竹迫良範のプロフィール、経歴、学歴、受賞。','Yoshinori Takesako’s profile, career, education and awards.')}
 DESC.update(policies.LABELS)
@@ -128,11 +140,11 @@ STYLE=(PUBLIC/'assets/site.css').read_bytes()
 STYLE_NAME='site-'+hashlib.sha256(STYLE).hexdigest()[:12]+'.css'
 HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/brand/favicon.ico"><link rel="stylesheet" href="/assets/'+STYLE_NAME+'"><script src="/assets/appearance.js"></script>'
 def make(l,p):
- return f'<!doctype html><html lang="{l}"><head>{HEAD}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=5" defer></script></body></html>'
+ return f'<!doctype html><html lang="{l}"><head>{HEAD}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=8" defer></script></body></html>'
 def gateway(p):
  title='takesako' if p=='home' else e(name('en',p))
  links=''.join(f'<a class="gateway-link" href="{path(l,p)}" data-choose-lang="{l}" lang="{l}" hreflang="{l}"><strong>{"日本語" if l=="ja" else "English"}</strong><span>{e(name(l,p))}</span>{icon("arrow")}</a>' for l in LANGS)
- return f'<!doctype html><html lang="en"><head>{HEAD}{metadata("",p)}</head><body><main class="gateway" data-gateway><span class="site-logo" aria-hidden="true"></span><h1>{title}</h1><div class="gateway-links">{links}</div>{policy_nav("en",neutral=True)}</main><script src="/assets/site.js?v=5" defer></script><script src="/assets/locale.js" defer></script></body></html>'
+ return f'<!doctype html><html lang="en"><head>{HEAD}{metadata("",p)}</head><body><main class="gateway" data-gateway><span class="site-logo" aria-hidden="true"></span><h1>{title}</h1><div class="gateway-links">{links}</div>{policy_nav("en",neutral=True)}</main><script src="/assets/site.js?v=8" defer></script><script src="/assets/locale.js" defer></script></body></html>'
 def write_page(url,doc):
  dest=PUBLIC/url.lstrip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(doc,encoding='utf-8')
 

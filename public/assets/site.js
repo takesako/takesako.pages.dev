@@ -30,3 +30,49 @@ if(document.body.dataset.preview==='true'){
 }
 
 (()=>{const root=document.documentElement;let saved;try{saved=localStorage.getItem('takesako-wallpaper')}catch{};function apply(value){root.dataset.wallpaper=value;document.querySelectorAll('[data-wallpaper]').forEach(el=>el.value=value)}apply(saved||'grid');document.addEventListener('change',e=>{if(e.target.matches('[data-wallpaper]')){apply(e.target.value);try{localStorage.setItem('takesako-wallpaper',e.target.value)}catch{}}})})();
+
+for (const shell of document.querySelectorAll('.site-shell')) {
+  const frame = shell.querySelector('.frame');
+  const rail = frame.querySelector('.rail');
+  const launchers = shell.querySelector('.launchers');
+  const resume = shell.querySelector('.resume');
+  const [closeButton, minimizeButton, zoomButton] = rail.querySelectorAll('button');
+
+  function reveal() {
+    frame.hidden = false;
+    resume.hidden = launchers.hidden = true;
+  }
+
+  function hide(minimize) {
+    frame.hidden = true;
+    resume.hidden = !minimize;
+    launchers.hidden = minimize;
+    (minimize ? resume : launchers.firstElementChild).focus();
+  }
+
+  function zoom() {
+    zoomButton.setAttribute('aria-pressed', String(frame.classList.toggle('large')));
+  }
+
+  rail.hidden = false;
+  closeButton.onclick = () => hide(false);
+  minimizeButton.onclick = () => hide(true);
+  zoomButton.onclick = zoom;
+  rail.ondblclick = event => {
+    if (event.target === rail) zoom();
+  };
+  resume.onclick = () => {
+    reveal();
+    minimizeButton.focus();
+  };
+  shell.addEventListener('click', event => {
+    if (event.target.closest('a[href]')) reveal();
+  });
+  window.addEventListener('hashchange', reveal);
+  window.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !shell.hidden) {
+      reveal();
+      if (frame.classList.contains('large')) zoom();
+    }
+  });
+}

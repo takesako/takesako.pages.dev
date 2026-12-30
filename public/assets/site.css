@@ -298,3 +298,62 @@ html[data-theme=dark] {
   .portfolio .shortcut > svg:last-child { display: none }
   .page > .policy :is(td,th) { padding: .5em }
 }
+
+/* Titleless desktop window */
+
+.screen-canvas {background:var(--page-gradient);isolation:isolate}
+@media(max-width:900px),(max-height:630px){
+ .desktop-stage .screen-canvas{height:100dvh;min-height:0;overflow:hidden;max-height:100dvh}
+}
+.desk{flex:1;min-height:0;position:relative;display:grid;place-items:center}
+.frame{position:absolute;inset:4% 5%;display:flex;flex-direction:column;border-radius:clamp(15px,1.45vw,32px);overflow:hidden;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(28px) saturate(135%);box-shadow:0 24px 68px -14px #09144455,0 4px 12px #00133920,0 0 0 1px #10245525;border:1px solid #ffffff80;transition:inset .24s,border-radius .24s}
+[data-theme=dark] .frame{border-color:#ffffff38;box-shadow:0 25px 75px #0007}
+.frame.large{inset:0;border-radius:0}
+.frame .rail{display:flex;align-items:center;gap:9px;padding:0 1.55vw;height:clamp(38px,3vw,62px);flex:none;background:linear-gradient(100deg,#8292c823,#adc5ff12);border-bottom:1px solid var(--rule);user-select:none}
+.rail button{font:700 12px/1 system-ui;display:grid;place-items:center;width:clamp(13px,1vw,20px);aspect-ratio:1;border:0;border-radius:50%;padding:0;box-shadow:inset 0 0 0 1px #0001;color:transparent}
+.rail:hover button,.rail button:focus-visible{color:#221922bb}
+.screen-canvas .frame .viewport{background:transparent;overflow:auto;scrollbar-gutter:auto;scrollbar-width:thin;scrollbar-color:#8999af70 transparent}
+.frame .viewport .page{padding:0;max-width:none;width:100%}
+.frame .page>:is(.portfolio,.policy,.support-story){background:none;box-shadow:none;border:none;border-radius:0;max-width:none;--gutter:clamp(20px,3.1vw,72px)}
+.frame .page .footer{margin:0 3vw;padding:1em 0 1.8em;align-items:center}
+.frame .policy-links{margin:.3em 0}
+.frame .portfolio .hero{padding-bottom:1.25em;margin-bottom:1.2em}
+.frame .portfolio{padding-top:2vw}
+.frame .game-card{box-shadow:0 6px 22px #3343860e}
+.frame .game-info{padding:.85em 1em}
+.frame .hero-links a{background:color-mix(in srgb,var(--panel) 58%,transparent)}
+.frame .game-card:hover{box-shadow:0 8px 24px #22367524}
+.launchers{display:flex;justify-content:center;flex-wrap:wrap;gap:1.25em;max-width:90%;padding:1.4em;border:1px solid #ffffff69;background:#ffffff29;border-radius:26px;box-shadow:0 12px 46px #0a235622}
+.launchers a{display:grid;justify-items:center;gap:.55em;font-weight:600;font-size:clamp(13px,1vw,22px)}
+.launchers svg,.resume .site-logo{height:3.7em;width:3.7em;background:var(--panel);padding:.9em;border-radius:1.05em;box-shadow:0 4px 12px #152c492b;color:var(--ink)}
+.resume{position:absolute;bottom:5%;display:flex;gap:10px;align-items:center;padding:10px 20px;border:1px solid #ffffff90;background:var(--paper);border-radius:18px;color:var(--ink);font:600 16px system-ui}
+.resume .site-logo{background:currentColor;width:24px;height:24px}
+@media(max-width:720px){
+ .frame{inset:1.6% 2%}.frame .rail{padding-left:16px;gap:13px}.rail button{width:16px}
+ .frame .portfolio{padding-top:20px}.frame .page .footer{align-items:start;margin-inline:20px}
+ .launchers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:12px}
+}
+
+.rail button:nth-child(1) { background: #ff6058 }
+.rail button:nth-child(2) { background: #ffbd44 }
+.rail button:nth-child(3) { background: #28c840 }
+.rail button { flex: none; padding: 0; min-height: 0 }
+.frame .viewport { min-width: 0 }
+.frame .portfolio .games, .frame .portfolio .records { min-width: 0 }
+@media (min-width:901px) and (min-height:631px) {
+  /* Match the frame alpha so the shade ends at the edge of the chassis. */
+  .desktop-stage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 3;
+    background: linear-gradient(transparent 68.5%, rgb(5 10 24 / 18%) 72%, rgb(5 10 24 / 35%) 92%);
+    mask: url('/assets/images/macbook-frame.png') center/100% 100% no-repeat;
+  }
+}
+@media (prefers-reduced-motion: reduce) { .frame { transition: none } }
+@media print {
+  .desktop-stage::before, .rail, .resume, .launchers { display: none !important }
+  .desk, .desk .frame { display: block !important; position: static; overflow: visible; box-shadow: none }
+}
