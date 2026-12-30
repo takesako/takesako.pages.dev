@@ -63,7 +63,14 @@ def content(l,p,preview=False):
   g=GAMES[p.split('/')[1]];play=c.ext(g['url'],tr(l,'ゲームを遊ぶ','Play game')) if c.safeurl(g.get('url')) else f'<span class="status">{tr(l,"開発中","In development")}</span>'
   return f'<div class="breadcrumbs"><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></div>'+h+f'<article class="game-detail"><div class="game-art">{game_art(g,l)}</div><p>{e(game_desc(l,g))}</p><div class="hero-links">{play}<a href="{href(l,"support",preview)}">{name(l,"support")}</a></div></article>'
  if p=='support':
-  return h+f'<section class="support-panel"><p>{tr(l,"個人で制作しているゲームの開発を応援するためのページです。","Support my independent game development.")}</p><p>{tr(l,"支援は開発環境、素材制作、サーバー運用、動作検証に活用する予定です。","Support is intended to cover development tools, assets, hosting and testing.")}</p><p>{tr(l,"支援の受付は準備中です。現在、決済はできません。","Support payments are not yet available.")}</p><div class="hero-links"><a href="{href(l,"arcade",preview)}">{tr(l,"ゲームを見る","View games")}{icon("arrow")}</a></div></section>'
+  source = ROOT / 'source' / tr(l, 'support.md', 'support.en.md')
+  story, appeal = source.read_text().strip().split('\n\n---\n\n')
+  def paragraphs(section):
+   return ''.join(f'<p>{e(paragraph)}</p>' for paragraph in section.split('\n\n'))
+  author = tr(l, '制作者', 'Created by')
+  label = tr(l, 'Ko-fiでtakesakoを支援する', 'Support takesako on Ko-fi')
+  button = f'<a href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer" aria-label="{label}"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;max-width:100%" alt="{label}"></a>'
+  return h+f'<article class="policy">{paragraphs(story)}<p>{author} <span class="site-logo" style="display:inline-block;width:1.3em;height:1.3em;vertical-align:middle" aria-hidden="true"></span> takesako</p><hr>{paragraphs(appeal)}{button}</article>'
  if p=='now':
   items=sorted([(k,r) for k in c.S for r in c.S[k] if c.date(r).startswith('2026')],key=lambda item:c.date(item[1]),reverse=True)[:12]
   return h+games(l,preview)+f'<section class="group"><div class="group-title"><h2>{tr(l,"2026年の活動","2026 activities")}</h2></div><div class="records">'+''.join(c.record(l,k,r,True) for k,r in items)+'</div></section>'
