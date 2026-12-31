@@ -93,6 +93,19 @@ def content(l,p,preview=False):
     <p><strong>{availability}</strong></p><p>{devices}</p>
     <div class="hero-links">{play}<a href="{href(l,'support',preview)}">{support}</a></div>
    </article>"""
+ if p=='arcade/hexagon3d':
+  game=GAMES['hexagon3d']
+  lead=tr(l,'150 BPMのビートに乗って、回転するコースの全10セクターを進む3Dリズムアクション。','A 3D rhythm-action game where you navigate all 10 sectors of a rotating course to a 150 BPM beat.')
+  course=tr(l,'三角形から六角形へ、コースの形が変化するたびに、壁の配置や抜け道の見え方も変わります。','From triangles to hexagons, each change in the shape of the course gives you a new set of walls and gaps to read.')
+  rhythm=tr(l,'ビートを聴きながら次の抜け道を見つけ、タイミングを合わせて壁をかわしましょう。リズムをつかむほど、回転するコースの先を読みやすくなります。','Listen to the beat, spot the next opening, and time your move to slip past the wall. Once you find the rhythm, it gets easier to read what’s coming around the course.')
+  play=c.ext(game['url'],tr(l,'▶ 今すぐ遊ぶ','▶ Play now'))
+  support=tr(l,'♥ 応援する','♥ Support')
+  return f"""<div class="breadcrumbs"><a href="{href(l,'arcade',preview)}">{name(l,'arcade')}</a></div>{h}
+   <article>
+    <div class="game-art">{game_art(game,l)}</div>
+    <p><strong>{lead}</strong></p><p>{course}</p><p>{rhythm}</p>
+    <div class="hero-links">{play}<a href="{href(l,'support',preview)}">{support}</a></div>
+   </article>"""
  if p=='arcade/tenchiku':
   g=GAMES['tenchiku']
   lead=tr(l,'お正月によく耳にする雅楽の「越殿楽」を自分で演奏できる音ゲー「天地空」です。','Play Etenraku, a gagaku piece often heard in Japan at New Year, in the rhythm game TEN・CHI・KU.')
