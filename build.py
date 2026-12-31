@@ -65,6 +65,34 @@ def content(l,p,preview=False):
  if p=='home':return home(l,preview)
  h=f'<header class="page-heading"><h1>{e(name(l,p))}</h1></header>'
  if p=='arcade':return h+games(l,preview,False)+support_link(l,preview)
+ if p=='arcade/tanpopops':
+  subtitle=tr(l,'刺身の上に タンポポを','Put a Dandelion on the Sashimi')
+  tagline=tr(l,'刺身をなぞって、自分だけの音楽を作ろう。','Trace the sashimi and make music of your own.')
+  description=tr(l, (
+   '次々と流れてくる刺身のトレイをなぞって、指を離す。ビートに合わせてタンポポがのり、ひとつひとつの作業が音楽に変わっていく、新感覚のリズムゲームです。',
+   '始まりはシンプルなバスドラム。作業の効率が上がるほど、音が重なり、リズムが変化し、あなただけのダンスミュージックが生まれます。',
+   'テクノ、ハウス、トランス、ドラムンベースなど、14種類の音楽ジャンルを収録。工場を強化しながら全国32の港を巡り、各地の名産品をモチーフにした海鮮ボスに挑みましょう。',
+   '仕事に夢中になっているうちに、いつの間にか自分が音楽を奏でている。そんな体験を目指して制作しました。',
+  ), (
+   'Trace the trays of sashimi as they pass by, then lift your finger. Dandelions land on the beat, turning each task into part of the music in this rhythm game.',
+   'It starts with a simple kick drum. As you get more efficient, sounds layer up and rhythms change until you’re making your own dance music.',
+   'Explore 14 genres, including techno, house, trance, and drum and bass. Upgrade your factory, visit 32 ports across Japan, and take on seafood bosses inspired by local specialties.',
+   'I wanted to capture the moment when you’re so absorbed in the work that you suddenly realize you’re playing music.',
+  ))
+  paragraphs=''.join(f'<p>{e(line)}</p>' for line in description)
+  availability=tr(l,'期間限定・ブラウザ版無料公開中','Free to play in your browser for a limited time')
+  devices=tr(l,'PC・スマートフォン・タブレット対応｜インストール不要','Play on PC, smartphone, or tablet. No installation required.')
+  play=c.ext('https://tanpopops.takesako.com/',tr(l,'▶ 今すぐ遊ぶ','▶ Play now'))
+  support=tr(l,'♥ 制作を応援する','♥ Support development')
+  image='/assets/games/tanpo-pops-facebook.jpg'
+  return f"""<div class="breadcrumbs"><a href="{href(l,'arcade',preview)}">{name(l,'arcade')}</a></div>{h}
+   <article>
+    <h2>{subtitle}</h2>
+    <img src="{image}" alt="TANPO POPS" width="1200" height="630" style="display:block;width:100%;max-width:1200px;height:auto;border-radius:1em">
+    <p><strong>{tagline}</strong></p>{paragraphs}
+    <p><strong>{availability}</strong></p><p>{devices}</p>
+    <div class="hero-links">{play}<a href="{href(l,'support',preview)}">{support}</a></div>
+   </article>"""
  if p.startswith('arcade/'):
   g=GAMES[p.split('/')[1]];play=c.ext(g['url'],tr(l,'ゲームを遊ぶ','Play game')) if c.safeurl(g.get('url')) else f'<span class="status">{tr(l,"開発中","In development")}</span>'
   return f'<div class="breadcrumbs"><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></div>'+h+f'<article class="game-detail"><div class="game-art">{game_art(g,l)}</div><p>{e(game_desc(l,g))}</p><div class="hero-links">{play}<a href="{href(l,"support",preview)}">{name(l,"support")}</a></div></article>'
@@ -178,6 +206,7 @@ def build_preview():
   f=PUBLIC/s.lstrip('/');return 'data:'+mimetypes.guess_type(f)[0]+';base64,'+base64.b64encode(f.read_bytes()).decode()
  for g in GAMES.values():
   a=game_image(g); ident=g['id']; raw=raw.replace(f'<img src="{a}" alt="" width="400" height="225" decoding="async">',f'<span class="preview-game-art art-{ident}" aria-hidden="true"></span>');assets[ident]=uri(a)
+ raw=raw.replace('/assets/games/tanpo-pops-facebook.jpg',uri('/assets/games/tanpo-pops-facebook.jpg'))
  for a in ['/assets/images/macbook-frame.png','/assets/brand/logo.svg']:
   css=css.replace(a,uri(a))
  css+='\n.preview-game-art{display:block;width:100%;height:100%;background-size:cover;background-position:center;}'+''.join(f'.art-{k}{{background-image:url("{v}")}}' for k,v in assets.items())
