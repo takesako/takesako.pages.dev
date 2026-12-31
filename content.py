@@ -22,7 +22,7 @@ CATS={
 'presentations':('講演・発表','Talks','presentation_title',['presenters','event']),
 'teaching_experience':('担当授業','Teaching','subject_name',['institution_name']),
 'association_memberships':('所属学協会','Memberships','academic_society_name',[]),
-'works':('開発・作品','Projects','work_title',['location']),
+'works':('ソフトウェア','Software','work_title',['location']),
 'media_coverage':('メディア掲載','Media','media_coverage_title',['publisher','event']),
 'academic_contribution':('学術貢献活動','Academic contributions','academic_contribution_title',['promoter'])}
 ICONS={'home':'<path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/>','gamepad':'<path d="M7 7h10a4 4 0 0 1 4 3l1 6a3 3 0 0 1-5 2l-2-2H9l-2 2a3 3 0 0 1-5-2l1-6a4 4 0 0 1 4-3Z"/><path d="M6 12h5m-2.5-2.5v5M15 11h.01M18 14h.01"/>','lab':'<path d="M9 3h6m-5 0v7l-6 10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1l-6-10V3M7 16h10"/>','book':'<path d="M4 4h6a3 3 0 0 1 2 1 3 3 0 0 1 2-1h6v15h-6a3 3 0 0 0-2 1 3 3 0 0 0-2-1H4zM12 5v15"/>','school':'<path d="m2 9 10-5 10 5-10 5zm4 3v6l6 3 6-3v-6m4-3v7"/>','clock':'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>','activity':'<path d="M3 12h4l3-7 4 14 3-7h4"/>','heart':'<path d="M12 21 3.8 13A5.2 5.2 0 0 1 11 5.5l1 1 1-1A5.2 5.2 0 0 1 20.2 13Z"/>','user':'<circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/>','external':'<path d="M13 5h6v6m0-6-9 9m9 0v5H5V5h5"/>','arrow':'<path d="M5 12h14m-6-6 6 6-6 6"/>','search':'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'}
@@ -108,8 +108,7 @@ def content(l,p,preview):
  h=heading(l,p)
  if p=='arcade':return h+games(l)
  if p=='lab':
-  tags=''.join(f'<section class="group"><div class="group-title"><h2>{label(l,c)}</h2><span class="count">{len(S[c])}</span></div><div class="tags">'+''.join(f'<span class="tag" data-record-id="{e(r["id"])}">{e(val(r[CATS[c][2]],l))}</span>' for r in S[c])+'</div></section>' for c in ('research_areas','research_interests'))
-  return h+filtered(l,['works'])+tags
+  return h+filtered(l,['works'])
  if p=='library':return h+filtered(l,['published_papers','misc','books_etc','presentations','media_coverage'])
  if p=='classroom':return h+filtered(l,['teaching_experience','academic_contribution'])
  if p=='about':

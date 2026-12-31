@@ -277,13 +277,7 @@ html[data-theme=dark] {
   .game-detail .game-art { grid-row: 1/3 }
   .game-detail p { align-self: end }
   .game-detail .hero-links { align-self: start; margin: 0 }
-  .page > .policy:has(h2) {
-    display: grid; grid-template-columns: 29% minmax(0,1fr); column-gap: var(--gutter);
-  }
-  .page > .policy > h1 { grid-column: 1; grid-row: 1; font-size: 1.8em }
-  .page > .policy > :not(h1) { grid-column: 2 }
-  .page > .policy > :nth-child(2) { grid-row: 1; margin-top: 0 }
-  .page > .policy > :is(p,ul) { margin-block: .45em }
+
 }
 @media (max-width: 959px) {
   .game-detail .game-art { margin-bottom: 1.35em }
@@ -357,3 +351,19 @@ html[data-theme=dark] {
   .desktop-stage::before, .rail, .resume, .launchers { display: none !important }
   .desk, .desk .frame { display: block !important; position: static; overflow: visible; box-shadow: none }
 }
+
+.frame .rail { position: relative }
+.window-title {
+  position: absolute;
+  inset-inline: clamp(80px, 8vw, 150px);
+  margin: 0;
+  text-align: center;
+  font-size: clamp(12px, 1vw, 22px);
+  font-weight: 650;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.frame .page > .policy > :first-child { margin-top: 0 }

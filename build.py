@@ -14,7 +14,7 @@ LANGS=('ja','en')
 # Keep the canonical slugs stable, even when display names change.
 RETIRED=('chronicle','now')
 PAGES={key:value for key,value in c.PAGES.items() if key not in RETIRED}
-PAGES.update({'arcade':('ゲーム','Arcade','gamepad'),'lab':('研究・開発','Research','lab'),'library':('業績','Publications','book'),'about':('プロフィール','About','user')})
+PAGES.update({'arcade':('ゲーム','Arcade','gamepad'),'lab':('開発','Development','lab'),'library':('業績','Publications','book'),'about':('プロフィール','About','user')})
 SLUGS={'hexagon-3d':'hexagon3d','tanpo-pops':'tanpopops','ten-chi-ku':'tenchiku'}
 # UI translations added separately; publication titles retain their original language when no translation is supplied.
 GAME_EN={'hexagon-3d':('Hexagon 3D','A 3D rhythm action game.'),'tanpo-pops':('TANPO POPS','A rhythm game about placing edible chrysanthemums on sashimi.'),'ten-chi-ku':('TEN・CHI・KU','A game for experiencing gagaku, Japanese court music.')}
@@ -147,7 +147,7 @@ def content(l,p,preview=False):
 def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
 
 def topbar(l,p,preview=False):
- nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(tr(l,"応援","Support") if k=="support" else tr(l,"開発","Research") if k=="lab" else tr(l,"経歴","About") if k=="about" else name(l,k))}</a>' for k in MENU)
+ nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(tr(l,"応援","Support") if k=="support" else tr(l,"開発","Development") if k=="lab" else tr(l,"経歴","About") if k=="about" else name(l,k))}</a>' for k in MENU)
  links=''.join(f'<a href="{href(a,p,preview)}" lang="{a}" hreflang="{a}" data-lang-link="{a}"'+(' aria-current="true"' if a==l else '')+f'>{a.upper()}</a>' for a in LANGS)
  return f'<header class="topbar"><a class="brand" href="{href(l,"home",preview)}" aria-label="{tr(l,"ホーム","Home")}"><span class="site-logo" aria-hidden="true"></span></a><nav class="menu" aria-label="{tr(l,"カテゴリ","Categories")}">{nav}</nav><div class="settings"><label class="theme-wrap"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M8 2a6 6 0 0 0 0 12Z" fill="currentColor"/></svg><select data-theme-picker aria-label="{tr(l,"外観","Appearance")}"><option value="system">{tr(l,"自動","Auto")}</option><option value="light">{tr(l,"ライト","Light")}</option><option value="dark">{tr(l,"ダーク","Dark")}</option></select></label><nav class="lang" aria-label="{tr(l,"言語","Language")}">{links}</nav><time class="clock" lang="{l}"></time></div></header>'
 
@@ -158,9 +158,17 @@ def footer(l,preview=False):return f'<footer class="footer">{policy_nav(l,previe
 def shell(l,p,preview=False):
  attrs=f' data-preview-shell="{l}"'+(' hidden' if l=='en' else '') if preview else ''
  pages=''
+ window_titles=[]
  for k in PAGES if preview else [p]:
   pa=f' data-preview-page="{k}" data-title="{e(name(l,k))} | takesako"'+(' hidden' if k!='home' else '') if preview else ''
   body=content(l,k,preview)
+  heading=re.search(r'<h1\b[^>]*>(.*?)</h1>',body)
+  title=heading.group(1)
+  body=body[:heading.start()]+body[heading.end():]
+  body=body.replace('<header class="page-heading"></header>','')
+  title_attrs=f' data-window-title="{k}"' if preview else ''
+  invisible=' hidden' if preview and k!=p else ''
+  window_titles.append(f'<h1 class="window-title"{title_attrs}{invisible}>{title}</h1>')
   if k not in policies.LABELS and k!='support':
    body=f'<div class="portfolio">{body}</div>'
   pages+=f'<div class="page"{pa}>{body}{footer(l,preview)}</div>'
@@ -174,7 +182,7 @@ def shell(l,p,preview=False):
   <nav class="launchers" hidden>{shortcuts}</nav>
   <button class="resume" hidden><span class="site-logo"></span>{labels[3]}</button>
   <div class="frame">
-   <div class="rail" hidden>{controls}</div>
+   <div class="rail">{controls}{"".join(window_titles)}</div>
    <main class="viewport" id="main-{l}">{pages}</main>
   </div>
  </div></div></div></div>"""
@@ -200,11 +208,11 @@ STYLE=(PUBLIC/'assets/site.css').read_bytes()
 STYLE_NAME='site-'+hashlib.sha256(STYLE).hexdigest()[:12]+'.css'
 HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/brand/favicon.ico"><link rel="stylesheet" href="/assets/'+STYLE_NAME+'"><script src="/assets/appearance.js"></script>'
 def make(l,p):
- return f'<!doctype html><html lang="{l}"><head>{HEAD}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=8" defer></script></body></html>'
+ return f'<!doctype html><html lang="{l}"><head>{HEAD}{metadata(l,p)}{structured(l,p)}</head><body>{shell(l,p)}<script src="/assets/site.js?v=9" defer></script></body></html>'
 def gateway(p):
  title='takesako' if p=='home' else e(name('en',p))
  links=''.join(f'<a class="gateway-link" href="{path(l,p)}" data-choose-lang="{l}" lang="{l}" hreflang="{l}"><strong>{"日本語" if l=="ja" else "English"}</strong><span>{e(name(l,p))}</span>{icon("arrow")}</a>' for l in LANGS)
- return f'<!doctype html><html lang="en"><head>{HEAD}{metadata("",p)}</head><body><main class="gateway" data-gateway><span class="site-logo" aria-hidden="true"></span><h1>{title}</h1><div class="gateway-links">{links}</div>{policy_nav("en",neutral=True)}</main><script src="/assets/site.js?v=8" defer></script><script src="/assets/locale.js" defer></script></body></html>'
+ return f'<!doctype html><html lang="en"><head>{HEAD}{metadata("",p)}</head><body><main class="gateway" data-gateway><span class="site-logo" aria-hidden="true"></span><h1>{title}</h1><div class="gateway-links">{links}</div>{policy_nav("en",neutral=True)}</main><script src="/assets/site.js?v=9" defer></script><script src="/assets/locale.js" defer></script></body></html>'
 def write_page(url,doc):
  dest=PUBLIC/url.lstrip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(doc,encoding='utf-8')
 
