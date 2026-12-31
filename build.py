@@ -82,7 +82,27 @@ def content(l,p,preview=False):
   stories = feature(rhythm, ('hexagon3d','tanpopops')) + feature('## '+gagaku, ('tenchiku',))
   signature = f'<p class="creator" style="display:flex;align-items:center;white-space:nowrap;gap:.4em">{author} <span class="site-logo" aria-hidden="true"></span><strong>takesako</strong></p>'
   button = f'<a class="kofi" href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;width:auto;max-width:100%" alt="{label}"></a>'
-  return f'<article class="support-story">{h}<div class="features">{stories}</div>{signature}<section class="appeal"><div>{paragraphs(appeal)}</div>{button}</section></article>'
+  intro, feedback, donations = appeal.split('\n\n### ')
+  def subsection(text):
+   title, body = text.split('\n\n', 1)
+   return f'<h3>{e(title)}</h3>{paragraphs(body)}'
+  form = tr(l, '感想・ご要望を送る', 'Send feedback')
+  ofuse = tr(l, 'OFUSEで応援する', 'Support on OFUSE')
+  return f"""<article class="support-story">{h}<div class="features">{stories}</div>{signature}
+   <section class="appeal" style="display:block">
+    {paragraphs(intro)}
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24em),1fr));gap:var(--gutter)">
+     <section>{subsection(feedback)}
+      <div class="hero-links"><a href="https://forms.gle/6PHP7RGvxSw1pkhAA" target="_blank" rel="noopener noreferrer">{form}{icon("arrow")}</a></div>
+     </section>
+     <section>{subsection(donations)}
+      <div class="hero-links" style="align-items:center">
+       <a href="https://ofuse.me/d3e73d21" target="_blank" rel="noopener noreferrer">{ofuse}{icon("arrow")}</a>
+       {button}
+      </div>
+     </section>
+    </div>
+   </section></article>"""
  return c.content(l,p,preview)
 def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
 
