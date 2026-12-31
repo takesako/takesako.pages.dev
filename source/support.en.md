@@ -18,7 +18,7 @@ I hope the sounds you make here leave you curious to hear a live performance som
 
 ---
 
-## Support the games
+## Support
 
 TEN・CHI・KU, Hexagon 3D, and TANPO POPS are all free to play.
 

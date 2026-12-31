@@ -22,8 +22,8 @@ GAMES={SLUGS[g['id']]:g for g in c.P['games'] if g['id'] in SLUGS}
 for slug,g in GAMES.items():
  title= c.val(g['title'],'ja'); en,desc=GAME_EN[g['id']]
  PAGES['arcade/'+slug]=(title,en,'gamepad')
-MENU=[key for key in c.PAGES if key not in RETIRED]
-PAGES['support']=('開発を応援する','Support Development','heart')
+MENU=[key for key in c.PAGES if key not in (*RETIRED, 'support')]+['support']
+PAGES['support']=('応援する','Support','heart')
 PAGES.update({slug: (*labels, "book") for slug, labels in policies.LABELS.items()})
 c.PAGES=PAGES
 c.name=lambda l,p:PAGES[p][0 if l=='ja' else 1]
@@ -40,12 +40,13 @@ def game_title(l,g):return c.val(g['title'],'ja') if l=='ja' else GAME_EN[g['id'
 def game_desc(l,g):return c.val(g['description'],'ja') if l=='ja' else GAME_EN[g['id']][1]
 def game_image(g):return '/assets/games/'+{'hexagon-3d':'hexagon3d-social.png','tanpo-pops':'tanpo-pops-facebook.jpg','ten-chi-ku':'tenchiku-social.jpg'}[g['id']]
 def game_art(g,l):return f'<img src="{game_image(g)}" alt="" width="1200" height="630" decoding="async">'
-def games(l,preview=False,heading=True):
+def games(l,preview=False,heading=True,play_to_detail=False):
  cards=[]
  for slug,g in GAMES.items():
   detail=href(l,'arcade/'+slug,preview)
   title=e(game_title(l,g)); desc=e(game_desc(l,g))
   link=c.ext(g['url'],tr(l,'遊ぶ','Play')) if c.safeurl(g.get('url')) else f'<span class="status">{tr(l,"開発中","In development")}</span>'
+  if play_to_detail:link=f'<a href="{detail}">{tr(l,"遊ぶ","Play")}</a>'
   cards.append(f'<article class="game-card"><a class="game-art" href="{detail}" aria-label="{title}">{game_art(g,l)}</a><div class="game-info"><h3><a href="{detail}">{title}</a></h3><p>{desc}</p><div class="game-foot"><span class="date">{e(g.get("year",""))}</span>{link}</div></div></article>')
  return '<section class="home-section">'+(f'<div class="section-head"><h2><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></h2></div>' if heading else '')+'<div class="games">'+''.join(cards)+'</div></section>'
 
@@ -55,10 +56,10 @@ def recent(l):
 
 def home(l,preview):
  title=tr(l,'竹迫 良範','Yoshinori TAKESAKO')
- aff=tr(l,'株式会社リクルート / 神山まるごと高等専門学校','Recruit Co., Ltd. / Kamiyama Marugoto College')
+ aff=tr(l,'徳島県神山町に移住し高専でプログラミングを教えています。','I moved to Kamiyama, Tokushima, where I teach programming at Kamiyama Marugoto College.')
  hero=f'<section class="hero"><div><h1>{title}</h1><p>{aff}</p><div class="hero-links">{c.ext("https://github.com/takesako","GitHub")}{c.ext(c.P["source"]["url"],"researchmap")}{c.ext("https://x.com/takesako","X (@takesako)")}</div></div></section>'
- tiles=''.join(f'<a class="shortcut" href="{href(l,p,preview)}">{icon(PAGES[p][2])}<strong>{name(l,p)}</strong>{icon("arrow")}</a>' for p in ('lab','library','classroom','support','about'))
- return hero+games(l,preview)+recent(l)+f'<section class="home-section"><div class="shortcuts">{tiles}</div></section>'
+ tiles=''.join(f'<a class="shortcut" href="{href(l,p,preview)}">{icon(PAGES[p][2])}<strong>{name(l,p)}</strong>{icon("arrow")}</a>' for p in ('lab','library','classroom','about','support'))
+ return hero+games(l,preview,play_to_detail=True)+recent(l)+f'<section class="home-section"><div class="shortcuts">{tiles}</div></section>'
 
 def content(l,p,preview=False):
  if p in policies.LABELS:return policies.render(l,p)
@@ -83,7 +84,7 @@ def content(l,p,preview=False):
   availability=tr(l,'期間限定・ブラウザ版無料公開中','Free to play in your browser for a limited time')
   devices=tr(l,'PC・スマートフォン・タブレット対応｜インストール不要','Play on PC, smartphone, or tablet. No installation required.')
   play=c.ext('https://tanpopops.takesako.com/',tr(l,'▶ 今すぐ遊ぶ','▶ Play now'))
-  support=tr(l,'♥ 制作を応援する','♥ Support development')
+  support=tr(l,'♥ 応援する','♥ Support')
   return f"""<div class="breadcrumbs"><a href="{href(l,'arcade',preview)}">{name(l,'arcade')}</a></div>{h}
    <article>
     <h2>{subtitle}</h2>
@@ -98,7 +99,7 @@ def content(l,p,preview=False):
   instruments=tr(l,'笙・篳篥・龍笛の三管、楽琵琶・楽箏の両絃、鞨鼓・楽太鼓・鉦鼓の三鼓から、好きな楽器を選べます。','Choose from three winds (shō, hichiriki, and ryūteki), two strings (gaku-biwa and gaku-sō), and three percussion instruments (kakko, gadaiko, and shōko).')
   practice=tr(l,'お手本を聴き、譜面に沿って音を出しながら、音取から「越天楽」へ。楽器ごとの音色や演奏の違いをブラウザで体験できます。','Listen to a demonstration, then follow the score and play your way from the netori prelude into Etenraku. Discover how the instruments sound and how each is played, right in your browser.')
   play=c.ext('https://tenchiku.takesako.com/',tr(l,'▶ 今すぐ遊ぶ','▶ Play now'))
-  support=tr(l,'♥ 制作を応援する','♥ Support development')
+  support=tr(l,'♥ 応援する','♥ Support')
   return f"""<div class="breadcrumbs"><a href="{href(l,'arcade',preview)}">{name(l,'arcade')}</a></div>{h}
    <article>
     <div class="game-art">{game_art(g,l)}</div>
@@ -144,10 +145,10 @@ def content(l,p,preview=False):
     </div>
    </section></article>"""
  return c.content(l,p,preview)
-def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
+def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"応援する","Support")}</strong>{icon("arrow")}</a>'
 
 def topbar(l,p,preview=False):
- nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(tr(l,"応援","Support") if k=="support" else tr(l,"開発","Development") if k=="lab" else tr(l,"経歴","About") if k=="about" else name(l,k))}</a>' for k in MENU)
+ nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(tr(l,"開発","Development") if k=="lab" else tr(l,"経歴","About") if k=="about" else name(l,k))}</a>' for k in MENU)
  links=''.join(f'<a href="{href(a,p,preview)}" lang="{a}" hreflang="{a}" data-lang-link="{a}"'+(' aria-current="true"' if a==l else '')+f'>{a.upper()}</a>' for a in LANGS)
  return f'<header class="topbar"><a class="brand" href="{href(l,"home",preview)}" aria-label="{tr(l,"ホーム","Home")}"><span class="site-logo" aria-hidden="true"></span></a><nav class="menu" aria-label="{tr(l,"カテゴリ","Categories")}">{nav}</nav><div class="settings"><label class="theme-wrap"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M8 2a6 6 0 0 0 0 12Z" fill="currentColor"/></svg><select data-theme-picker aria-label="{tr(l,"外観","Appearance")}"><option value="system">{tr(l,"自動","Auto")}</option><option value="light">{tr(l,"ライト","Light")}</option><option value="dark">{tr(l,"ダーク","Dark")}</option></select></label><nav class="lang" aria-label="{tr(l,"言語","Language")}">{links}</nav><time class="clock" lang="{l}"></time></div></header>'
 

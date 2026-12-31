@@ -77,8 +77,15 @@ def games(l):
 
 def record(l,c,r,compact=False):
  titlev=r.get(CATS[c][2]); title=val(titlev,l); meta=' · '.join(filter(None,[val(r.get(k),l) for k in CATS[c][3]])); orig=f'<span class="lang-original">{tr(l,"原文","Original")}</span>' if missing(titlev,l) else ''
- linkhtml='';
- if safeurl(r.get('url')): linkhtml=f'<div class="record-links">{ext(r["url"],tr(l,"リンク","Link"))}</div>'
+ urls = [r.get('url')]
+ urls.extend(link.get('@id') for link in r.get('see_also', [])
+             if not link.get('label', '').endswith('_image'))
+ for field in ('content', 'description', 'summary'):
+  for language in LANGS:
+   urls.extend(url.rstrip('.,;:!?') for url in
+               re.findall(r"""https?://[^\s<>"'（）「」。，、]+""", val(r.get(field), language)))
+ links = ''.join(ext(url, urlsplit(url).hostname) for url in dict.fromkeys(urls) if safeurl(url))
+ linkhtml = f'<div class="record-links">{links}</div>' if links else ''
  details=''
  if not compact:
   text=' '.join(filter(None,[val(r.get('content'),l),val(r.get('description'),l),val(r.get('summary'),l)]))
