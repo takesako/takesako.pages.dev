@@ -97,7 +97,7 @@ def content(l,p,preview=False):
      </section>
      <section>{subsection(donations)}
       <div class="hero-links" style="align-items:center">
-       <a href="https://ofuse.me/d3e73d21" target="_blank" rel="noopener noreferrer">{ofuse}{icon("arrow")}</a>
+       <a href="https://ofuse.me/takesako" target="_blank" rel="noopener noreferrer">{ofuse}{icon("arrow")}</a>
        {button}
       </div>
      </section>
@@ -107,7 +107,7 @@ def content(l,p,preview=False):
 def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"ゲーム開発を応援する","Support game development")}</strong>{icon("arrow")}</a>'
 
 def topbar(l,p,preview=False):
- nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(tr(l,"応援","Support") if k=="support" else name(l,k))}</a>' for k in MENU)
+ nav=''.join(f'<a href="{href(l,k,preview)}" data-page-link="{k}"'+(' aria-current="page"' if k==(p.split('/')[0]) else '')+f'>{e(tr(l,"応援","Support") if k=="support" else tr(l,"開発","Research") if k=="lab" else tr(l,"経歴","About") if k=="about" else name(l,k))}</a>' for k in MENU)
  links=''.join(f'<a href="{href(a,p,preview)}" lang="{a}" hreflang="{a}" data-lang-link="{a}"'+(' aria-current="true"' if a==l else '')+f'>{a.upper()}</a>' for a in LANGS)
  return f'<header class="topbar"><a class="brand" href="{href(l,"home",preview)}" aria-label="{tr(l,"ホーム","Home")}"><span class="site-logo" aria-hidden="true"></span></a><nav class="menu" aria-label="{tr(l,"カテゴリ","Categories")}">{nav}</nav><div class="settings"><label class="theme-wrap"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M8 2a6 6 0 0 0 0 12Z" fill="currentColor"/></svg><select data-theme-picker aria-label="{tr(l,"外観","Appearance")}"><option value="system">{tr(l,"自動","Auto")}</option><option value="light">{tr(l,"ライト","Light")}</option><option value="dark">{tr(l,"ダーク","Dark")}</option></select></label><nav class="lang" aria-label="{tr(l,"言語","Language")}">{links}</nav><time class="clock" lang="{l}"></time></div></header>'
 
