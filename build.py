@@ -151,11 +151,11 @@ def content(l,p,preview=False):
      {button}
     </div>
    </section>
+   <div class="features">{stories}</div>
    <section class="support-feedback">
     {paragraphs('## '+feedback)}
     <div class="hero-links"><a href="https://forms.gle/6PHP7RGvxSw1pkhAA" target="_blank" rel="noopener noreferrer">{form}{icon("arrow")}</a></div>
    </section>
-   <div class="features">{stories}</div>
    {signature}
   </article>"""
  return c.content(l,p,preview)
