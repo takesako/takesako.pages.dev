@@ -95,16 +95,20 @@ def content(l,p,preview=False):
    </article>"""
  if p=='arcade/tenchiku':
   g=GAMES['tenchiku']
-  lead=tr(l,'雅楽の八つの楽器に触れて、「越殿楽」を演奏してみよう。','Explore eight gagaku instruments and try playing Etenraku.')
+  lead=tr(l,'お正月によく耳にする雅楽の「越殿楽」を自分で演奏できる音ゲー「天地空」です。','Play Etenraku, a gagaku piece often heard in Japan at New Year, in the rhythm game TEN・CHI・KU.')
   instruments=tr(l,'笙・篳篥・龍笛の三管、楽琵琶・楽箏の両絃、鞨鼓・楽太鼓・鉦鼓の三鼓から、好きな楽器を選べます。','Choose from three winds (shō, hichiriki, and ryūteki), two strings (gaku-biwa and gaku-sō), and three percussion instruments (kakko, gadaiko, and shōko).')
   practice=tr(l,'お手本を聴き、譜面に沿って音を出しながら、音取から「越殿楽」へ。楽器ごとの音色や演奏の違いをブラウザで体験できます。','Listen to a demonstration, then follow the score and play your way from the netori prelude into Etenraku. Discover how the instruments sound and how each is played, right in your browser.')
+  devices=tr(l,'スマホ・PC・タブレット対応。インストール不要。期間限定で無料公開中です。','Play on smartphones, PCs, and tablets. No installation required. Free for a limited time.')
+  story_file=ROOT/'source'/tr(l,'tenchiku.md','tenchiku.en.md')
+  story=''.join(f'<p>{e(paragraph)}</p>' for paragraph in story_file.read_text(encoding='utf-8').strip().split('\n\n'))
   play=c.ext('https://tenchiku.takesako.com/',tr(l,'▶ 今すぐ遊ぶ','▶ Play now'))
   support=tr(l,'♥ 応援する','♥ Support')
   return f"""<div class="breadcrumbs"><a href="{href(l,'arcade',preview)}">{name(l,'arcade')}</a></div>{h}
    <article>
     <div class="game-art">{game_art(g,l)}</div>
-    <p><strong>{lead}</strong></p><p>{instruments}</p><p>{practice}</p>
+    <p><strong>{lead}</strong></p><p>{instruments}</p><p>{practice}</p><p>{devices}</p>
     <div class="hero-links">{play}<a href="{href(l,'support',preview)}">{support}</a></div>
+    <section><h2>{tr(l,"制作記","Development notes")}</h2>{story}</section>
    </article>"""
  if p.startswith('arcade/'):
   g=GAMES[p.split('/')[1]];play=c.ext(g['url'],tr(l,'ゲームを遊ぶ','Play game')) if c.safeurl(g.get('url')) else f'<span class="status">{tr(l,"開発中","In development")}</span>'
