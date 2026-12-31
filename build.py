@@ -38,8 +38,8 @@ def name(l,p):return c.name(l,p)
 def icon(n):return c.icon(n)
 def game_title(l,g):return c.val(g['title'],'ja') if l=='ja' else GAME_EN[g['id']][0]
 def game_desc(l,g):return c.val(g['description'],'ja') if l=='ja' else GAME_EN[g['id']][1]
-def game_image(g):return '/assets/games/'+g['id']+'.svg'
-def game_art(g,l):return f'<img src="{game_image(g)}" alt="" width="400" height="225" decoding="async">'
+def game_image(g):return '/assets/games/'+{'hexagon-3d':'hexagon3d-social.png','tanpo-pops':'tanpo-pops-facebook.jpg','ten-chi-ku':'tenchiku-social.jpg'}[g['id']]
+def game_art(g,l):return f'<img src="{game_image(g)}" alt="" width="1200" height="630" decoding="async">'
 def games(l,preview=False,heading=True):
  cards=[]
  for slug,g in GAMES.items():
@@ -84,13 +84,25 @@ def content(l,p,preview=False):
   devices=tr(l,'PC・スマートフォン・タブレット対応｜インストール不要','Play on PC, smartphone, or tablet. No installation required.')
   play=c.ext('https://tanpopops.takesako.com/',tr(l,'▶ 今すぐ遊ぶ','▶ Play now'))
   support=tr(l,'♥ 制作を応援する','♥ Support development')
-  image='/assets/games/tanpo-pops-facebook.jpg'
   return f"""<div class="breadcrumbs"><a href="{href(l,'arcade',preview)}">{name(l,'arcade')}</a></div>{h}
    <article>
     <h2>{subtitle}</h2>
-    <img src="{image}" alt="TANPO POPS" width="1200" height="630" style="display:block;width:100%;max-width:1200px;height:auto;border-radius:1em">
+    <div class="game-art">{game_art(GAMES["tanpopops"],l)}</div>
     <p><strong>{tagline}</strong></p>{paragraphs}
     <p><strong>{availability}</strong></p><p>{devices}</p>
+    <div class="hero-links">{play}<a href="{href(l,'support',preview)}">{support}</a></div>
+   </article>"""
+ if p=='arcade/tenchiku':
+  g=GAMES['tenchiku']
+  lead=tr(l,'雅楽の八つの楽器に触れて、「越天楽」を演奏してみよう。','Explore eight gagaku instruments and try playing Etenraku.')
+  instruments=tr(l,'笙・篳篥・龍笛の三管、楽琵琶・楽箏の両絃、鞨鼓・楽太鼓・鉦鼓の三鼓から、好きな楽器を選べます。','Choose from three winds (shō, hichiriki, and ryūteki), two strings (gaku-biwa and gaku-sō), and three percussion instruments (kakko, gadaiko, and shōko).')
+  practice=tr(l,'お手本を聴き、譜面に沿って音を出しながら、音取から「越天楽」へ。楽器ごとの音色や演奏の違いをブラウザで体験できます。','Listen to a demonstration, then follow the score and play your way from the netori prelude into Etenraku. Discover how the instruments sound and how each is played, right in your browser.')
+  play=c.ext('https://tenchiku.takesako.com/',tr(l,'▶ 今すぐ遊ぶ','▶ Play now'))
+  support=tr(l,'♥ 制作を応援する','♥ Support development')
+  return f"""<div class="breadcrumbs"><a href="{href(l,'arcade',preview)}">{name(l,'arcade')}</a></div>{h}
+   <article>
+    <div class="game-art">{game_art(g,l)}</div>
+    <p><strong>{lead}</strong></p><p>{instruments}</p><p>{practice}</p>
     <div class="hero-links">{play}<a href="{href(l,'support',preview)}">{support}</a></div>
    </article>"""
  if p.startswith('arcade/'):
@@ -205,8 +217,7 @@ def build_preview():
  def uri(s):
   f=PUBLIC/s.lstrip('/');return 'data:'+mimetypes.guess_type(f)[0]+';base64,'+base64.b64encode(f.read_bytes()).decode()
  for g in GAMES.values():
-  a=game_image(g); ident=g['id']; raw=raw.replace(f'<img src="{a}" alt="" width="400" height="225" decoding="async">',f'<span class="preview-game-art art-{ident}" aria-hidden="true"></span>');assets[ident]=uri(a)
- raw=raw.replace('/assets/games/tanpo-pops-facebook.jpg',uri('/assets/games/tanpo-pops-facebook.jpg'))
+  a=game_image(g); ident=g['id']; raw=raw.replace(f'<img src="{a}" alt="" width="1200" height="630" decoding="async">',f'<span class="preview-game-art art-{ident}" aria-hidden="true"></span>');assets[ident]=uri(a)
  for a in ['/assets/images/macbook-frame.png','/assets/brand/logo.svg']:
   css=css.replace(a,uri(a))
  css+='\n.preview-game-art{display:block;width:100%;height:100%;background-size:cover;background-position:center;}'+''.join(f'.art-{k}{{background-image:url("{v}")}}' for k,v in assets.items())

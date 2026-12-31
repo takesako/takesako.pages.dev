@@ -5243,6 +5243,7 @@
     {
       "id": "tanpo-pops",
       "title": "TANPO POPS",
+      "url": "https://tanpopops.takesako.com/",
       "year": 2026,
       "description": {
         "ja": "刺身の上にたんぽぽを乗せるリズムゲーム"
@@ -5251,7 +5252,8 @@
     },
     {
       "id": "ten-chi-ku",
-      "title": "天地空 — 雅楽ことはじめ",
+      "title": "天地空 | 雅楽事始め",
+      "url": "https://tenchiku.takesako.com/",
       "year": 2026,
       "description": {
         "ja": "雅楽の演奏を体験するゲーム"
