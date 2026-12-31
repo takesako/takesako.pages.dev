@@ -164,9 +164,10 @@ html[data-theme=dark] {
 .support-story h2 { margin: 1em 0 .7em; font-size: 1.38em; letter-spacing: -.025em }
 .support-story p { margin: 0; font-size: inherit; color: inherit; line-height: inherit }
 .support-story p + p { margin-top: .9em }
-.features { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); padding-inline: var(--gutter) }
-.feature:first-child { padding-right: calc(var(--gutter) * .8); border-right: 1px solid var(--rule) }
-.feature:last-child { padding-left: calc(var(--gutter) * .8) }
+.features { display: grid; gap: 2em; padding-inline: var(--gutter) }
+.feature + .feature { border-top: 1px solid var(--rule); padding-top: 2em }
+.support-feedback { padding: 1.8em var(--gutter) }
+.support-feedback h2 { margin-top: 0 }
 .covers { display: flex; gap: .36em; aspect-ratio: 3.65; border-radius: .8em; overflow: hidden }
 .covers a { flex: 1; min-width: 0; overflow: hidden; position: relative }
 .covers a:focus-visible { outline-offset: -4px }
@@ -184,19 +185,14 @@ html[data-theme=dark] {
 .appeal {
   background: linear-gradient(115deg,#5075ef16,#27c6ce17);
   border-top: 1px solid var(--rule);
-  display: flex; align-items: center; gap: var(--gutter);
-  padding: 1.8em var(--gutter); justify-content: space-between;
+  padding: 1.8em var(--gutter);
 }
 .appeal h2 { margin-top: 0; margin-bottom: .4em }
 .appeal p + p { margin-top: .2em }
 .kofi { display: inline-flex; justify-content: center; flex: none }
 .kofi:hover { filter: brightness(1.08) }
 @media (max-width: 940px) {
-  .features { grid-template-columns: 1fr; gap: 2em }
-  .feature:first-child { padding: 0; border: none }
-  .feature:last-child { padding: 0 }
   .covers { aspect-ratio: 3.2 }
-  .appeal { flex-direction: column; align-items: stretch }
   .page:has(.support-story) { max-width: 760px; padding: 16px 12px }
   .support-story h2 { font-size: 1.23em }
 }

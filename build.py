@@ -132,35 +132,32 @@ def content(l,p,preview=False):
   def paragraphs(section):
    return ''.join((f'<h2>{e(paragraph[3:])}</h2>' if paragraph.startswith('## ') else f'<p>{e(paragraph)}</p>') for paragraph in section.split('\n\n'))
   author = tr(l, '制作者', 'Created by')
-  label = tr(l, 'Ko-fiで応援する', 'Support takesako on Ko-fi')
+  label = tr(l, 'Ko-fiで応援する', 'Buy me a coffee on Ko-fi')
   rhythm, gagaku = story.split('\n\n## ')
   def feature(text, slugs):
    art = ''.join(f'<a href="{href(l,"arcade/"+slug,preview)}" aria-label="{e(game_title(l,GAMES[slug]))}">{game_art(GAMES[slug],l)}</a>' for slug in slugs)
    return f'<section class="feature"><div class="covers">{art}</div>{paragraphs(text)}</section>'
-  stories = feature(rhythm, ('hexagon3d','tanpopops')) + feature('## '+gagaku, ('tenchiku',))
+  stories = feature('## '+gagaku, ('tenchiku',)) + feature(rhythm, ('hexagon3d','tanpopops'))
   signature = f'<p class="creator" style="display:flex;align-items:center;white-space:nowrap;gap:.4em">{author} <span class="site-logo" aria-hidden="true"></span><strong>takesako</strong></p>'
   button = f'<a class="kofi" href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;width:auto;max-width:100%" alt="{label}"></a>'
-  intro, feedback, donations = appeal.split('\n\n### ')
-  def subsection(text):
-   title, body = text.split('\n\n', 1)
-   return f'<h3>{e(title)}</h3>{paragraphs(body)}'
+  donations, feedback = appeal.split('\n\n## ', 1)
   form = tr(l, '感想・ご要望を送る', 'Send feedback')
   ofuse = tr(l, 'OFUSEで応援する', 'Support on OFUSE')
-  return f"""<article class="support-story">{h}<div class="features">{stories}</div>{signature}
-   <section class="appeal" style="display:block">
-    {paragraphs(intro)}
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24em),1fr));gap:var(--gutter)">
-     <section>{subsection(feedback)}
-      <div class="hero-links"><a href="https://forms.gle/6PHP7RGvxSw1pkhAA" target="_blank" rel="noopener noreferrer">{form}{icon("arrow")}</a></div>
-     </section>
-     <section>{subsection(donations)}
-      <div class="hero-links" style="align-items:center">
-       <a href="https://ofuse.me/takesako" target="_blank" rel="noopener noreferrer">{ofuse}{icon("arrow")}</a>
-       {button}
-      </div>
-     </section>
+  return f"""<article class="support-story">{h}
+   <section class="appeal">
+    {paragraphs(donations)}
+    <div class="hero-links" style="align-items:center">
+     <a href="https://ofuse.me/takesako" target="_blank" rel="noopener noreferrer">{ofuse}{icon("arrow")}</a>
+     {button}
     </div>
-   </section></article>"""
+   </section>
+   <section class="support-feedback">
+    {paragraphs('## '+feedback)}
+    <div class="hero-links"><a href="https://forms.gle/6PHP7RGvxSw1pkhAA" target="_blank" rel="noopener noreferrer">{form}{icon("arrow")}</a></div>
+   </section>
+   <div class="features">{stories}</div>
+   {signature}
+  </article>"""
  return c.content(l,p,preview)
 def support_link(l,preview):return f'<a class="shortcut support-link" href="{href(l,"support",preview)}">{icon("heart")}<strong>{tr(l,"応援する","Support")}</strong>{icon("arrow")}</a>'
 

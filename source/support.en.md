@@ -18,22 +18,18 @@ I hope the sounds you make here leave you curious to hear a live performance som
 
 ---
 
-## Support
+## Make a donation
 
 TEN・CHI・KU, Hexagon 3D, and TANPO POPS are all free to play.
 
-I’d like to keep developing each game with the help of feedback from everyone who plays it.
+If you’ve enjoyed any of the games, I’d be grateful for your support.
 
-### Share your feedback and suggestions
+Donations are entirely optional. They help me maintain and improve these games and create new ones.
+
+## Feedback and suggestions
 
 I’d love to hear what you thought of the games, what you’d like to see changed, or any bugs you’ve found. Messages of encouragement are always welcome, as is advice on how gagaku is performed and how I’ve represented it in the game.
 
 I’ll use your feedback to improve these games and create new ones. Even a short note about your experience means a lot to me.
 
 You can send a message anonymously.
-
-### Make a donation
-
-If you’ve enjoyed any of the games, I’d be grateful for your support.
-
-Donations are entirely optional. They help me maintain and improve these games and create new ones.
