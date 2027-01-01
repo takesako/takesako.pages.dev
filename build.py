@@ -134,10 +134,11 @@ def content(l,p,preview=False):
   author = tr(l, '制作者', 'Created by')
   label = tr(l, 'Ko-fiで応援する', 'Buy me a coffee on Ko-fi')
   rhythm, gagaku = story.split('\n\n## ')
-  def feature(text, slugs):
-   art = ''.join(f'<a href="{href(l,"arcade/"+slug,preview)}" aria-label="{e(game_title(l,GAMES[slug]))}">{game_art(GAMES[slug],l)}</a>' for slug in slugs)
-   return f'<section class="feature"><div class="covers">{art}</div>{paragraphs(text)}</section>'
-  stories = feature('## '+gagaku, ('tenchiku',)) + feature(rhythm, ('hexagon3d','tanpopops'))
+  covers = ''.join(
+   f'<a href="{href(l,"arcade/"+slug,preview)}" aria-label="{e(game_title(l,GAMES[slug]))}">{game_art(GAMES[slug],l)}</a>'
+   for slug in ('tenchiku', 'hexagon3d', 'tanpopops')
+  )
+  stories = ''.join(f'<section class="feature">{paragraphs(text)}</section>' for text in ('## '+gagaku, rhythm))
   signature = f'<p class="creator" style="display:flex;align-items:center;white-space:nowrap;gap:.4em">{author} <span class="site-logo" aria-hidden="true"></span><strong>takesako</strong></p>'
   button = f'<a class="kofi" href="https://ko-fi.com/J2Y52DFNG2" target="_blank" rel="noopener noreferrer"><img src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" height="36" style="height:36px;width:auto;max-width:100%" alt="{label}"></a>'
   donations, feedback = appeal.split('\n\n## ', 1)
@@ -151,6 +152,7 @@ def content(l,p,preview=False):
      {button}
     </div>
    </section>
+   <div class="support-gallery"><div class="covers">{covers}</div></div>
    <div class="features">{stories}</div>
    <section class="support-feedback">
     {paragraphs('## '+feedback)}
