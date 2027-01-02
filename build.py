@@ -128,10 +128,17 @@ def content(l,p,preview=False):
    gallery+=f'<figure style="margin:0"><a href="{src}" target="_blank" rel="noopener"><img src="{src}" width="1600" height="900" loading="lazy" decoding="async" alt="{e(caption)}" style="display:block;width:100%;height:auto;border-radius:12px"></a><figcaption style="padding-top:.5em;font-size:.92em">{e(caption)}</figcaption></figure>'
   gallery+='</div>'
   url='https://tenchiku.takesako.com/'
-  video=c.ext('https://www.youtube.com/watch?v=s87zEfkyb1A',tr(l,'YouTubeで見る','Watch on YouTube'))
-  listing=c.ext('https://freegame-mugen.jp/browser/game_17270.html',tr(l,'フリーゲーム夢現','Freegame Mugen'))
-  actions=f'<div class="hero-links" style="display:flex;flex-wrap:wrap;gap:.6em">{play}{video}{listing}<a href="{href(l,"support",preview)}">{support}</a></div><p style="overflow-wrap:anywhere">{c.ext(url,url)}</p>'
-  article=(ROOT/'source'/f'tenchiku.{l}.html').read_text(encoding='utf-8').format(actions=actions,gallery=gallery,story=story)
+  actions=f'<div class="hero-links" style="display:flex;flex-wrap:wrap;gap:.6em">{play}<a href="{href(l,"support",preview)}">{support}</a></div><p style="overflow-wrap:anywhere"><a href="{url}" target="_blank" rel="noopener noreferrer">{url}</a></p>'
+  video_title=tr(l,'ゲーム紹介動画','Game trailer')
+  media=f"""<section><h2>{video_title}</h2>
+   <iframe title="{video_title}" src="https://www.youtube-nocookie.com/embed/s87zEfkyb1A" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="display:block;width:100%;max-width:960px;aspect-ratio:16/9;height:auto;border:0;border-radius:12px"></iframe>
+   <p><a href="https://www.youtube.com/watch?v=s87zEfkyb1A" target="_blank" rel="noopener noreferrer">{tr(l,'YouTubeで見る','Watch on YouTube')}</a></p></section>
+   <section><h2>{tr(l,'掲載先','Where to find the game')}</h2>
+   <ul style="overflow-wrap:anywhere">
+    <li>{tr(l,'フリーゲーム夢現','Freegame Mugen')} · <a href="https://freegame-mugen.jp/browser/game_17270.html" target="_blank" rel="noopener noreferrer">{tr(l,'天地空の作品ページ','Game listing')}</a></li>
+    <li>X（@takesako） · <a href="https://x.com/takesako/status/2138667202132009187" target="_blank" rel="noopener noreferrer">{tr(l,'天地空の紹介投稿','Announcement post')}</a></li>
+   </ul></section>"""
+  article=(ROOT/'source'/f'tenchiku.{l}.html').read_text(encoding='utf-8').format(actions=actions,gallery=gallery,media=media,story=story)
   return f'<div class="breadcrumbs"><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></div>{h}<article>{article}</article>'
  if p.startswith('arcade/'):
   g=GAMES[p.split('/')[1]];play=c.ext(g['url'],tr(l,'ゲームを遊ぶ','Play game')) if c.safeurl(g.get('url')) else f'<span class="status">{tr(l,"開発中","In development")}</span>'
