@@ -22,6 +22,7 @@ GAMES={SLUGS[g['id']]:g for g in c.P['games'] if g['id'] in SLUGS}
 for slug,g in GAMES.items():
  title= c.val(g['title'],'ja'); en,desc=GAME_EN[g['id']]
  PAGES['arcade/'+slug]=(title,en,'gamepad')
+PAGES["arcade/tenchiku"]=("天地空（てんちくう）| 雅楽事始め","TEN・CHI・KU | An Introduction to Gagaku","gamepad")
 MENU=[key for key in c.PAGES if key not in (*RETIRED, 'support')]+['support']
 PAGES['support']=('応援する','Support','heart')
 PAGES.update({slug: (*labels, "book") for slug, labels in policies.LABELS.items()})
@@ -107,22 +108,31 @@ def content(l,p,preview=False):
     <div class="hero-links">{play}<a href="{href(l,'support',preview)}">{support}</a></div>
    </article>"""
  if p=='arcade/tenchiku':
-  g=GAMES['tenchiku']
-  lead=tr(l,'お正月によく耳にする雅楽の「越殿楽」を自分で演奏できる音ゲー「天地空」です。','Play Etenraku, a gagaku piece often heard in Japan at New Year, in the rhythm game TEN・CHI・KU.')
-  instruments=tr(l,'笙・篳篥・龍笛の三管、楽琵琶・楽箏の両絃、鞨鼓・楽太鼓・鉦鼓の三鼓から、好きな楽器を選べます。','Choose from three winds (shō, hichiriki, and ryūteki), two strings (gaku-biwa and gaku-sō), and three percussion instruments (kakko, gadaiko, and shōko).')
-  practice=tr(l,'お手本を聴き、譜面に沿って音を出しながら、音取から「越殿楽」へ。楽器ごとの音色や演奏の違いをブラウザで体験できます。','Listen to a demonstration, then follow the score and play your way from the netori prelude into Etenraku. Discover how the instruments sound and how each is played, right in your browser.')
-  devices=tr(l,'スマホ・PC・タブレット対応。インストール不要。期間限定で無料公開中です。','Play on smartphones, PCs, and tablets. No installation required. Free for a limited time.')
   story_file=ROOT/'source'/tr(l,'tenchiku.md','tenchiku.en.md')
   story=''.join(f'<p>{e(paragraph)}</p>' for paragraph in story_file.read_text(encoding='utf-8').strip().split('\n\n'))
   play=c.ext('https://tenchiku.takesako.com/',tr(l,'▶ 今すぐ遊ぶ','▶ Play now'))
   support=tr(l,'♥ 応援する','♥ Support')
-  return f"""<div class="breadcrumbs"><a href="{href(l,'arcade',preview)}">{name(l,'arcade')}</a></div>{h}
-   <article>
-    <div class="game-art">{game_art(g,l)}</div>
-    <p><strong>{lead}</strong></p><p>{instruments}</p><p>{practice}</p><p>{devices}</p>
-    <div class="hero-links">{play}<a href="{href(l,'support',preview)}">{support}</a></div>
-    <section><h2>{tr(l,"制作記","Development notes")}</h2>{story}</section>
-   </article>"""
+  captions=tr(l,[
+   '天地空（てんちくう）八つの楽器を選択','龍笛（りゅうてき）夜空を舞う龍と回し',
+   '篳篥（ひちりき）山々を飛び越える舞人','笙（しょう）鳳凰と奏する天上の和音',
+   '楽箏（がくそう）十三本の絃をなぞる','楽琵琶（がくびわ）右手だけで掻撥に挑戦',
+   '三鼓（さんこ）鞨鼓の高速連打に挑戦','一緒に合奏　八つの楽器が響き合う'],[
+   'TEN・CHI・KU · Choose from eight instruments','Ryūteki · Follow the dragon through a melodic turn in the night sky',
+   'Hichiriki · A dancer leaps over the mountains','Shō · Play heavenly chords with a phoenix',
+   'Gaku-sō · Trace the thirteen strings','Gaku-biwa · Sweep the strings with just your right hand',
+   'Percussion · Try a rapid roll on the kakko','Ensemble · Hear all eight instruments together'])
+  gallery='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.4rem 1rem">'
+  for i,caption in enumerate(captions,1):
+   src=f'/assets/games/tenchiku/{i:02}.webp'
+   if preview:src='data:image/webp;base64,'+base64.b64encode((PUBLIC/src[1:]).read_bytes()).decode()
+   gallery+=f'<figure style="margin:0"><a href="{src}" target="_blank" rel="noopener"><img src="{src}" width="1600" height="900" loading="lazy" decoding="async" alt="{e(caption)}" style="display:block;width:100%;height:auto;border-radius:12px"></a><figcaption style="padding-top:.5em;font-size:.92em">{e(caption)}</figcaption></figure>'
+  gallery+='</div>'
+  url='https://tenchiku.takesako.com/'
+  video=c.ext('https://www.youtube.com/watch?v=s87zEfkyb1A',tr(l,'YouTubeで見る','Watch on YouTube'))
+  listing=c.ext('https://freegame-mugen.jp/browser/game_17270.html',tr(l,'フリーゲーム夢現','Freegame Mugen'))
+  actions=f'<div class="hero-links" style="display:flex;flex-wrap:wrap;gap:.6em">{play}{video}{listing}<a href="{href(l,"support",preview)}">{support}</a></div><p style="overflow-wrap:anywhere">{c.ext(url,url)}</p>'
+  article=(ROOT/'source'/f'tenchiku.{l}.html').read_text(encoding='utf-8').format(actions=actions,gallery=gallery,story=story)
+  return f'<div class="breadcrumbs"><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></div>{h}<article>{article}</article>'
  if p.startswith('arcade/'):
   g=GAMES[p.split('/')[1]];play=c.ext(g['url'],tr(l,'ゲームを遊ぶ','Play game')) if c.safeurl(g.get('url')) else f'<span class="status">{tr(l,"開発中","In development")}</span>'
   return f'<div class="breadcrumbs"><a href="{href(l,"arcade",preview)}">{name(l,"arcade")}</a></div>'+h+f'<article class="game-detail"><div class="game-art">{game_art(g,l)}</div><p>{e(game_desc(l,g))}</p><div class="hero-links">{play}<a href="{href(l,"support",preview)}">{name(l,"support")}</a></div></article>'
